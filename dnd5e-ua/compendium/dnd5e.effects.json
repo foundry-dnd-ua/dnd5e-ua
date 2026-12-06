@@ -1,0 +1,21 @@
+{
+ "label": "Активні ефекти",
+ "entries": {},
+ "folders": {
+  "Ability Check & Save Advantage": "Перевага на перевірки й рятівні кидки",
+  "Ability Check & Save Disadvantage": "Перешкода на перевірки й рятівні кидки",
+  "Ability Check Advantage": "Перевага на перевірки характеристик",
+  "Ability Check Disadvantage": "Перешкода на перевірки характеристик",
+  "Ability Save Advantage": "Перевага на рятівні кидки",
+  "Ability Save Disadvantage": "Перешкода на рятівні кидки",
+  "Condition Immunities": "Імунітет до станів",
+  "Conditions": "Стани",
+  "Damage Immunities": "Імунітет до ушкоджень",
+  "Damage Resistances": "Опір ушкодженням",
+  "Damage Vulnerabilities": "Вразливість до ушкоджень",
+  "Skill Advantage": "Перевага на навички",
+  "Skill Disadvantage": "Перешкода на навички",
+  "Speeds": "Швидкості",
+  "Spells": "Закляття"
+ }
+}

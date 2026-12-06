@@ -1,0 +1,27 @@
+{
+ "label": "Предмети (SRD)",
+ "entries": {
+  "wjHtGnd05SPdURqE": {
+   "name": "Ліхтар із заслінкою"
+  }
+ },
+ "folders": {
+  "Ammunition": "Боєприпаси",
+  "Armor": "Броня",
+  "Container": "Контейнери",
+  "Equipment": "Спорядження",
+  "Equipment Packs": "Набори спорядження",
+  "Food": "Їжа",
+  "Loot": "Здобич",
+  "Poison": "Отрути",
+  "Potion": "Зілля",
+  "Ring": "Персні",
+  "Rod": "Жезли",
+  "Scroll": "Сувої",
+  "Spellcasting Focus": "Фокуси чаклування",
+  "Tool": "Інструменти",
+  "Trinket": "Дрібнички",
+  "Wand": "Палички",
+  "Weapon": "Зброя"
+ }
+}

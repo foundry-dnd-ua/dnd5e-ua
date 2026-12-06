@@ -1,0 +1,21 @@
+{
+ "label": "Раси (SRD)",
+ "entries": {},
+ "folders": {
+  "Dragonborn": "Драконороджений",
+  "Dragonborn Features": "Риси драконороджених",
+  "Dwarf": "Дворф",
+  "Dwarf Features": "Риси дворфів",
+  "Elf": "Ельф",
+  "Elf Features": "Риси ельфів",
+  "Gnome": "Гном",
+  "Gnome Features": "Риси гномів",
+  "Halfling": "Півмірок",
+  "Halfling Features": "Риси півмірків",
+  "Human": "Людина",
+  "Orc": "Орк",
+  "Orc Features": "Риси орків",
+  "Tiefling": "Тифлінг",
+  "Tiefling Features": "Риси тифлінгів"
+ }
+}

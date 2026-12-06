@@ -1,0 +1,18 @@
+{
+ "label": "Походження персонажів",
+ "entries": {},
+ "folders": {
+  "Backgrounds": "Передісторії",
+  "Dragonborn": "Драконороджений",
+  "Dwarf": "Дворф",
+  "Elf": "Ельф",
+  "Gnome": "Гном",
+  "Goliath": "Голіаф",
+  "Halfling": "Півмірок",
+  "Human": "Людина",
+  "Orc": "Орк",
+  "Species": "Види",
+  "Tiefling": "Тифлінг",
+  "Traits": "Риси"
+ }
+}

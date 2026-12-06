@@ -1,0 +1,21 @@
+{
+ "label": "Монстри (SRD)",
+ "entries": {},
+ "folders": {
+  "Aberration": "Аберації",
+  "Beast": "Звірі",
+  "Celestial": "Небожителі",
+  "Construct": "Конструкти",
+  "Dragon": "Дракони",
+  "Elemental": "Стихійники",
+  "Fey": "Феї",
+  "Fiend": "Погань",
+  "Giant": "Велети",
+  "Humanoid": "Гуманоїди",
+  "Monstrosity": "Чудовиська",
+  "Ooze": "Твані",
+  "Plant": "Рослини",
+  "Summons": "Прикликані істоти",
+  "Undead": "Невмерлі"
+ }
+}

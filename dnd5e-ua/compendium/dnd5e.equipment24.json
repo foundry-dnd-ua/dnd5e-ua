@@ -157,7 +157,7 @@
   },
   "phbtulAlchemists": {
    "name": "Приладдя алхіміка",
-   "description": "<p class=\"phb-meta\"><strong>Характеристика:</strong> інтелект</p><p class=\"phb-meta\"><strong>Використання:</strong> розпізнати речовину (КС 15) або розпалити вогонь (КС 15)</p><p class=\"phb-meta\"><strong>Виготовлення:</strong> @UUID[Compendium.dnd-players-handbook.equipment.Item.phbagAcid0000000]{кислота}, @UUID[Compendium.dnd-players-handbook.equipment.Item.phbagAlchemistsF]{алхімічний вогонь}, @UUID[Compendium.dnd-players-handbook.equipment.Item.phbagComponentPo]{мішечок компонентів}, @UUID[Compendium.dnd-players-handbook.equipment.Item.phbagOil00000000]{олія}, @UUID[Compendium.dnd-players-handbook.equipment.Item.phbagPaper000000]{папір}, @UUID[Compendium.dnd-players-handbook.equipment.Item.phbagPerfume0000]{парфуми}</p>"
+   "description": "<p class=\"phb-meta\"><strong>Характеристика:</strong> інтелект</p><p class=\"phb-meta\"><strong>Використання:</strong> розпізнати речовину (КС 15) або розпалити вогонь (КС 15)</p><p class=\"phb-meta\"><strong>Виготовлення:</strong> @UUID[Compendium.dnd5e.equipment24.Item.phbagAcid0000000]{кислота}, @UUID[Compendium.dnd5e.equipment24.Item.phbagAlchemistsF]{алхімічний вогонь}, @UUID[Compendium.dnd5e.equipment24.Item.phbagComponentPo]{мішечок компонентів}, @UUID[Compendium.dnd5e.equipment24.Item.phbagOil00000000]{олія}, @UUID[Compendium.dnd5e.equipment24.Item.phbagPaper000000]{папір}, @UUID[Compendium.dnd5e.equipment24.Item.phbagPerfume0000]{парфуми}</p>"
   },
   "phbmusBagpipes00": {
    "name": "Волинка",
@@ -173,7 +173,7 @@
   },
   "phbtulBrewersSup": {
    "name": "Приладдя пивовара",
-   "description": "<p class=\"phb-meta\"><strong>Характеристика:</strong> інтелект</p><p class=\"phb-meta\"><strong>Використання:</strong> виявити отруєний напій (КС 15) або розпізнати алкоголь (КС 10)</p><p class=\"phb-meta\"><strong>Виготовлення:</strong> @UUID[Compendium.dnd-players-handbook.equipment.Item.phbagAntitoxin00]{протиотрута}</p>",
+   "description": "<p class=\"phb-meta\"><strong>Характеристика:</strong> інтелект</p><p class=\"phb-meta\"><strong>Використання:</strong> виявити отруєний напій (КС 15) або розпізнати алкоголь (КС 10)</p><p class=\"phb-meta\"><strong>Виготовлення:</strong> @UUID[Compendium.dnd5e.equipment24.Item.phbagAntitoxin00]{протиотрута}</p>",
    "activities": {
     "3OFmxXtcOkeG70rl": {
      "name": "Виявлення отруєного напою"
@@ -185,7 +185,7 @@
   },
   "phbtulCalligraph": {
    "name": "Приладдя каліграфа",
-   "description": "<p class=\"phb-meta\"><strong>Характеристика:</strong> спритність</p><p class=\"phb-meta\"><strong>Використання:</strong> написати текст із вигадливими розчерками, що захищають від підробки (КС 15)</p><p class=\"phb-meta\"><strong>Виготовлення:</strong> @UUID[Compendium.dnd-players-handbook.equipment.Item.phbagInk00000000]{чорнило}, <em>Сувій закляття</em></p>"
+   "description": "<p class=\"phb-meta\"><strong>Характеристика:</strong> спритність</p><p class=\"phb-meta\"><strong>Використання:</strong> написати текст із вигадливими розчерками, що захищають від підробки (КС 15)</p><p class=\"phb-meta\"><strong>Виготовлення:</strong> @UUID[Compendium.dnd5e.equipment24.Item.phbagInk00000000]{чорнило}, <em>Сувій закляття</em></p>"
   },
   "phbgstPlayingcar": {
    "name": "Гральні карти",
@@ -201,7 +201,7 @@
   },
   "phbtulCarpenters": {
    "name": "Інструменти теслі",
-   "description": "<p class=\"phb-meta\"><strong>Характеристика:</strong> сила</p><p class=\"phb-meta\"><strong>Використання:</strong> наглухо забити або виважити двері чи контейнер (КС 20)</p><p class=\"phb-meta\"><strong>Виготовлення:</strong> @UUID[Compendium.dnd-players-handbook.equipment.Item.phbwepClub000000]{палиця}, @UUID[Compendium.dnd-players-handbook.equipment.Item.phbwepGreatclub0]{дубина}, @UUID[Compendium.dnd-players-handbook.equipment.Item.phbwepQuartersta]{бойовий посох}, @UUID[Compendium.dnd-players-handbook.equipment.Item.phbagBarrel00000]{бочка}, @UUID[Compendium.dnd-players-handbook.equipment.Item.phbagChest000000]{скриня}, @UUID[Compendium.dnd-players-handbook.equipment.Item.phbagLadder00000]{драбина}, @UUID[Compendium.dnd-players-handbook.equipment.Item.phbagPole0000000]{жердина}, @UUID[Compendium.dnd5e.items.Item.srTRzwTfWKO5opOo]{переносний таран}, @UUID[Compendium.dnd-players-handbook.equipment.Item.phbagTorch000000]{смолоскип}</p>",
+   "description": "<p class=\"phb-meta\"><strong>Характеристика:</strong> сила</p><p class=\"phb-meta\"><strong>Використання:</strong> наглухо забити або виважити двері чи контейнер (КС 20)</p><p class=\"phb-meta\"><strong>Виготовлення:</strong> @UUID[Compendium.dnd5e.equipment24.Item.phbwepClub000000]{палиця}, @UUID[Compendium.dnd5e.equipment24.Item.phbwepGreatclub0]{дубина}, @UUID[Compendium.dnd5e.equipment24.Item.phbwepQuartersta]{бойовий посох}, @UUID[Compendium.dnd5e.equipment24.Item.phbagBarrel00000]{бочка}, @UUID[Compendium.dnd5e.equipment24.Item.phbagChest000000]{скриня}, @UUID[Compendium.dnd5e.equipment24.Item.phbagLadder00000]{драбина}, @UUID[Compendium.dnd5e.equipment24.Item.phbagPole0000000]{жердина}, @UUID[Compendium.dnd5e.items.Item.srTRzwTfWKO5opOo]{переносний таран}, @UUID[Compendium.dnd5e.equipment24.Item.phbagTorch000000]{смолоскип}</p>",
    "activities": {
     "FA1LisaMRSw353K6": {
      "name": "Запечатування чи виламування"
@@ -210,7 +210,7 @@
   },
   "phbtulCartograph": {
    "name": "Інструменти картографа",
-   "description": "<p class=\"phb-meta\"><strong>Характеристика:</strong> мудрість</p><p class=\"phb-meta\"><strong>Використання:</strong> накреслити карту невеликої місцевості (КС 15)</p><p class=\"phb-meta\"><strong>Виготовлення:</strong> @UUID[Compendium.dnd-players-handbook.equipment.Item.phbagMap00000000]{карта}</p>",
+   "description": "<p class=\"phb-meta\"><strong>Характеристика:</strong> мудрість</p><p class=\"phb-meta\"><strong>Використання:</strong> накреслити карту невеликої місцевості (КС 15)</p><p class=\"phb-meta\"><strong>Виготовлення:</strong> @UUID[Compendium.dnd5e.equipment24.Item.phbagMap00000000]{карта}</p>",
    "activities": {
     "Q3W6zdSkQt4HEpX8": {
      "name": "Складання карти"
@@ -231,7 +231,7 @@
   },
   "phbtulCobblersTo": {
    "name": "Інструменти шевця",
-   "description": "<p class=\"phb-meta\"><strong>Характеристика:</strong> спритність</p><p class=\"phb-meta\"><strong>Використання:</strong> переробити взуття так, щоб його власник мав перевагу на наступну перевірку спритності (Акробатика) (КС 10)</p><p class=\"phb-meta\"><strong>Виготовлення:</strong> @UUID[Compendium.dnd-players-handbook.equipment.Item.phbagClimbersKit]{набір скелелаза}</p>",
+   "description": "<p class=\"phb-meta\"><strong>Характеристика:</strong> спритність</p><p class=\"phb-meta\"><strong>Використання:</strong> переробити взуття так, щоб його власник мав перевагу на наступну перевірку спритності (Акробатика) (КС 10)</p><p class=\"phb-meta\"><strong>Виготовлення:</strong> @UUID[Compendium.dnd5e.equipment24.Item.phbagClimbersKit]{набір скелелаза}</p>",
    "activities": {
     "dnvBdyoNniSVN9Ky": {
      "name": "Переробка взуття"
@@ -240,7 +240,7 @@
   },
   "phbtulCooksUtens": {
    "name": "Кухарське начиння",
-   "description": "<p class=\"phb-meta\"><strong>Характеристика:</strong> мудрість</p><p class=\"phb-meta\"><strong>Використання:</strong> поліпшити смак страви (КС 10) або виявити зіпсовану чи отруєну їжу (КС 15)</p><p class=\"phb-meta\"><strong>Виготовлення:</strong> @UUID[Compendium.dnd-players-handbook.equipment.Item.phbagRations0000]{сухий пайок}</p>",
+   "description": "<p class=\"phb-meta\"><strong>Характеристика:</strong> мудрість</p><p class=\"phb-meta\"><strong>Використання:</strong> поліпшити смак страви (КС 10) або виявити зіпсовану чи отруєну їжу (КС 15)</p><p class=\"phb-meta\"><strong>Виготовлення:</strong> @UUID[Compendium.dnd5e.equipment24.Item.phbagRations0000]{сухий пайок}</p>",
    "activities": {
     "CxQN6WZyRt5IGrNj": {
      "name": "Покращення смаку"
@@ -264,7 +264,7 @@
   },
   "phbtulDisguiseKi": {
    "name": "Набір для маскування",
-   "description": "<p class=\"phb-meta\"><strong>Характеристика:</strong> харизма</p><p class=\"phb-meta\"><strong>Використання:</strong> нанести грим (КС 10)</p><p class=\"phb-meta\"><strong>Виготовлення:</strong> @UUID[Compendium.dnd-players-handbook.equipment.Item.phbagCostume0000]{костюм}</p>",
+   "description": "<p class=\"phb-meta\"><strong>Характеристика:</strong> харизма</p><p class=\"phb-meta\"><strong>Використання:</strong> нанести грим (КС 10)</p><p class=\"phb-meta\"><strong>Виготовлення:</strong> @UUID[Compendium.dnd5e.equipment24.Item.phbagCostume0000]{костюм}</p>",
    "activities": {
     "SgFQStIx3w0ADo05": {
      "name": "Нанесення гриму"
@@ -321,7 +321,7 @@
   },
   "phbtulGlassblowe": {
    "name": "Інструменти склодува",
-   "description": "<p class=\"phb-meta\"><strong>Характеристика:</strong> інтелект</p><p class=\"phb-meta\"><strong>Використання:</strong> з'ясувати, що містилося в скляному предметі за останні 24 години (КС 15)</p><p class=\"phb-meta\"><strong>Виготовлення:</strong> @UUID[Compendium.dnd5e.items.Item.HZp69hhyNZUUCipF]{скляна пляшка}, @UUID[Compendium.dnd-players-handbook.equipment.Item.phbagMagnifyingG]{збільшувальне скло}, @UUID[Compendium.dnd-players-handbook.equipment.Item.phbagSpyglass100]{підзорна труба}, @UUID[Compendium.dnd-players-handbook.equipment.Item.phbagVial0000000]{флакон}</p>",
+   "description": "<p class=\"phb-meta\"><strong>Характеристика:</strong> інтелект</p><p class=\"phb-meta\"><strong>Використання:</strong> з'ясувати, що містилося в скляному предметі за останні 24 години (КС 15)</p><p class=\"phb-meta\"><strong>Виготовлення:</strong> @UUID[Compendium.dnd5e.items.Item.HZp69hhyNZUUCipF]{скляна пляшка}, @UUID[Compendium.dnd5e.equipment24.Item.phbagMagnifyingG]{збільшувальне скло}, @UUID[Compendium.dnd5e.equipment24.Item.phbagSpyglass100]{підзорна труба}, @UUID[Compendium.dnd5e.equipment24.Item.phbagVial0000000]{флакон}</p>",
    "activities": {
     "Ah1G0WFrQCrH8Ct4": {
      "name": "Визначення колишнього вмісту"
@@ -330,7 +330,7 @@
   },
   "phbtulHerbalismK": {
    "name": "Набір травника",
-   "description": "<p class=\"phb-meta\"><strong>Характеристика:</strong> інтелект</p><p class=\"phb-meta\"><strong>Використання:</strong> розпізнати рослину (КС 10)</p><p class=\"phb-meta\"><strong>Виготовлення:</strong> @UUID[Compendium.dnd-players-handbook.equipment.Item.phbagAntitoxin00]{протиотрута}, @UUID[Compendium.dnd-players-handbook.equipment.Item.phbagCandle00000]{свічка}, @UUID[Compendium.dnd-players-handbook.equipment.Item.phbagHealersKit0]{набір цілителя}, @UUID[Compendium.dnd-players-handbook.equipment.Item.phbagPotionofHea]{зілля зцілення}</p>",
+   "description": "<p class=\"phb-meta\"><strong>Характеристика:</strong> інтелект</p><p class=\"phb-meta\"><strong>Використання:</strong> розпізнати рослину (КС 10)</p><p class=\"phb-meta\"><strong>Виготовлення:</strong> @UUID[Compendium.dnd5e.equipment24.Item.phbagAntitoxin00]{протиотрута}, @UUID[Compendium.dnd5e.equipment24.Item.phbagCandle00000]{свічка}, @UUID[Compendium.dnd5e.equipment24.Item.phbagHealersKit0]{набір цілителя}, @UUID[Compendium.dnd5e.equipment24.Item.phbagPotionofHea]{зілля зцілення}</p>",
    "activities": {
     "EEn8IAiinlOlAluN": {
      "name": "Розпізнання рослини"
@@ -360,7 +360,7 @@
   },
   "phbtulLeatherwor": {
    "name": "Інструменти шкіряника",
-   "description": "<p class=\"phb-meta\"><strong>Характеристика:</strong> спритність</p><p class=\"phb-meta\"><strong>Використання:</strong> нанести візерунок на шкіряний виріб (КС 10)</p><p class=\"phb-meta\"><strong>Виготовлення:</strong> @UUID[Compendium.dnd-players-handbook.equipment.Item.phbwepSling00000]{праща}, @UUID[Compendium.dnd-players-handbook.equipment.Item.phbwepWhip000000]{батіг}, @UUID[Compendium.dnd-players-handbook.equipment.Item.phbarmHideArmor0]{обладунок зі шкур}, @UUID[Compendium.dnd-players-handbook.equipment.Item.phbarmLeatherArm]{шкіряний обладунок}, @UUID[Compendium.dnd-players-handbook.equipment.Item.phbarmStuddedLea]{клепаний шкіряний обладунок}, @UUID[Compendium.dnd-players-handbook.equipment.Item.phbagBackpack000]{рюкзак}, @UUID[Compendium.dnd5e.items.Item.eJtPBiZtr2pp6ynt]{футляр для болтів}, @UUID[Compendium.dnd-players-handbook.equipment.Item.phbagCaseMaporSc]{футляр для карт і сувоїв}, @UUID[Compendium.dnd-players-handbook.equipment.Item.phbagParchment00]{пергамент}, @UUID[Compendium.dnd-players-handbook.equipment.Item.phbagPouch000000]{мішечок}, @UUID[Compendium.dnd-players-handbook.equipment.Item.phbagQuiver00000]{сагайдак}, @UUID[Compendium.dnd-players-handbook.equipment.Item.phbagWaterskin00]{бурдюк}</p>",
+   "description": "<p class=\"phb-meta\"><strong>Характеристика:</strong> спритність</p><p class=\"phb-meta\"><strong>Використання:</strong> нанести візерунок на шкіряний виріб (КС 10)</p><p class=\"phb-meta\"><strong>Виготовлення:</strong> @UUID[Compendium.dnd5e.equipment24.Item.phbwepSling00000]{праща}, @UUID[Compendium.dnd5e.equipment24.Item.phbwepWhip000000]{батіг}, @UUID[Compendium.dnd5e.equipment24.Item.phbarmHideArmor0]{обладунок зі шкур}, @UUID[Compendium.dnd5e.equipment24.Item.phbarmLeatherArm]{шкіряний обладунок}, @UUID[Compendium.dnd5e.equipment24.Item.phbarmStuddedLea]{клепаний шкіряний обладунок}, @UUID[Compendium.dnd5e.equipment24.Item.phbagBackpack000]{рюкзак}, @UUID[Compendium.dnd5e.items.Item.eJtPBiZtr2pp6ynt]{футляр для болтів}, @UUID[Compendium.dnd5e.equipment24.Item.phbagCaseMaporSc]{футляр для карт і сувоїв}, @UUID[Compendium.dnd5e.equipment24.Item.phbagParchment00]{пергамент}, @UUID[Compendium.dnd5e.equipment24.Item.phbagPouch000000]{мішечок}, @UUID[Compendium.dnd5e.equipment24.Item.phbagQuiver00000]{сагайдак}, @UUID[Compendium.dnd5e.equipment24.Item.phbagWaterskin00]{бурдюк}</p>",
    "activities": {
     "9GMvXIRK14ghlLel": {
      "name": "Нанесення візерунка"
@@ -393,7 +393,7 @@
   },
   "phbtulMasonsTool": {
    "name": "Інструменти каменяра",
-   "description": "<p class=\"phb-meta\"><strong>Характеристика:</strong> сила</p><p class=\"phb-meta\"><strong>Використання:</strong> вибити знак або отвір у камені (КС 10)</p><p class=\"phb-meta\"><strong>Виготовлення:</strong> @UUID[Compendium.dnd-players-handbook.equipment.Item.phbagBlockandTac]{поліспаст}</p>",
+   "description": "<p class=\"phb-meta\"><strong>Характеристика:</strong> сила</p><p class=\"phb-meta\"><strong>Використання:</strong> вибити знак або отвір у камені (КС 10)</p><p class=\"phb-meta\"><strong>Виготовлення:</strong> @UUID[Compendium.dnd5e.equipment24.Item.phbagBlockandTac]{поліспаст}</p>",
    "activities": {
     "fEjYUIHLH9OahqE8": {
      "name": "Вибивання символу чи отвору"
@@ -435,7 +435,7 @@
   },
   "phbtulPoisonersK": {
    "name": "Набір отруйника",
-   "description": "<p class=\"phb-meta\"><strong>Характеристика:</strong> інтелект</p><p class=\"phb-meta\"><strong>Використання:</strong> виявити отруєний предмет (КС 10)</p><p class=\"phb-meta\"><strong>Виготовлення:</strong> @UUID[Compendium.dnd-players-handbook.equipment.Item.phbagPoisonBasic]{проста отрута}</p>",
+   "description": "<p class=\"phb-meta\"><strong>Характеристика:</strong> інтелект</p><p class=\"phb-meta\"><strong>Використання:</strong> виявити отруєний предмет (КС 10)</p><p class=\"phb-meta\"><strong>Виготовлення:</strong> @UUID[Compendium.dnd5e.equipment24.Item.phbagPoisonBasic]{проста отрута}</p>",
    "activities": {
     "LLPutFBLFtMUNR0H": {
      "name": "Виявлення отруєного предмета"
@@ -444,7 +444,7 @@
   },
   "phbtulPottersToo": {
    "name": "Інструменти гончаря",
-   "description": "<p class=\"phb-meta\"><strong>Характеристика:</strong> інтелект <strong>Вага:</strong> 3 фн</p><p class=\"phb-meta\"><strong>Використання:</strong> з'ясувати, що містилося в керамічному предметі за останні 24 години (КС 15)</p><p class=\"phb-meta\"><strong>Виготовлення:</strong> @UUID[Compendium.dnd-players-handbook.equipment.Item.phbagJug00000000]{глек}, @UUID[Compendium.dnd-players-handbook.equipment.Item.phbagLamp0000000]{лампа}</p>",
+   "description": "<p class=\"phb-meta\"><strong>Характеристика:</strong> інтелект <strong>Вага:</strong> 3 фн</p><p class=\"phb-meta\"><strong>Використання:</strong> з'ясувати, що містилося в керамічному предметі за останні 24 години (КС 15)</p><p class=\"phb-meta\"><strong>Виготовлення:</strong> @UUID[Compendium.dnd5e.equipment24.Item.phbagJug00000000]{глек}, @UUID[Compendium.dnd5e.equipment24.Item.phbagLamp0000000]{лампа}</p>",
    "activities": {
     "Wf4qq2yDYECwuUBG": {
      "name": "Визначення колишнього вмісту"
@@ -465,7 +465,7 @@
   },
   "phbtulSmithsTool": {
    "name": "Інструменти коваля",
-   "description": "<p class=\"phb-meta\"><strong>Характеристика:</strong> сила</p><p class=\"phb-meta\"><strong>Використання:</strong> виважити двері чи контейнер (КС 20)</p><p class=\"phb-meta\"><strong>Виготовлення:</strong> будь-яка зброя ближнього бою (крім палиці, дубини, бойового посоха й батога), середні обладунки (крім обладунку зі шкур), важкі обладунки, @UUID[Compendium.dnd-players-handbook.equipment.Item.phbagBallBearing]{металеві кульки}, @UUID[Compendium.dnd-players-handbook.equipment.Item.phbagBucket00000]{відро}, @UUID[Compendium.dnd-players-handbook.equipment.Item.phbagCaltrops000]{залізні колючки}, @UUID[Compendium.dnd-players-handbook.equipment.Item.phbagChain000000]{ланцюг}, @UUID[Compendium.dnd-players-handbook.equipment.Item.phbagCrowbar0000]{лом}, @UUID[Compendium.dnd-players-handbook.equipment.Item.phbamoBulletsFir]{кулі для вогнепальної зброї}, @UUID[Compendium.dnd-players-handbook.equipment.Item.phbagGrapplingHo]{абордажний гак}, @UUID[Compendium.dnd5e.items.Item.M8xM8BLK4tpUayEE]{залізний казанок}, @UUID[Compendium.dnd-players-handbook.equipment.Item.phbagSpikesIron0]{залізні кілки}, @UUID[Compendium.dnd-players-handbook.equipment.Item.phbamoBulletsSli]{кулі для пращі}</p>",
+   "description": "<p class=\"phb-meta\"><strong>Характеристика:</strong> сила</p><p class=\"phb-meta\"><strong>Використання:</strong> виважити двері чи контейнер (КС 20)</p><p class=\"phb-meta\"><strong>Виготовлення:</strong> будь-яка зброя ближнього бою (крім палиці, дубини, бойового посоха й батога), середні обладунки (крім обладунку зі шкур), важкі обладунки, @UUID[Compendium.dnd5e.equipment24.Item.phbagBallBearing]{металеві кульки}, @UUID[Compendium.dnd5e.equipment24.Item.phbagBucket00000]{відро}, @UUID[Compendium.dnd5e.equipment24.Item.phbagCaltrops000]{залізні колючки}, @UUID[Compendium.dnd5e.equipment24.Item.phbagChain000000]{ланцюг}, @UUID[Compendium.dnd5e.equipment24.Item.phbagCrowbar0000]{лом}, @UUID[Compendium.dnd5e.equipment24.Item.phbamoBulletsFir]{кулі для вогнепальної зброї}, @UUID[Compendium.dnd5e.equipment24.Item.phbagGrapplingHo]{абордажний гак}, @UUID[Compendium.dnd5e.items.Item.M8xM8BLK4tpUayEE]{залізний казанок}, @UUID[Compendium.dnd5e.equipment24.Item.phbagSpikesIron0]{залізні кілки}, @UUID[Compendium.dnd5e.equipment24.Item.phbamoBulletsSli]{кулі для пращі}</p>",
    "activities": {
     "NkpANzY0LKUz2Vm0": {
      "name": "Виламування"
@@ -483,7 +483,7 @@
   },
   "phbtulTinkersToo": {
    "name": "Інструменти механіка",
-   "description": "<p class=\"phb-meta\"><strong>Характеристика:</strong> спритність</p><p class=\"phb-meta\"><strong>Використання:</strong> зібрати з брухту крихітний предмет, який розпадеться через 1 хвилину (КС 20)</p><p class=\"phb-meta\"><strong>Виготовлення:</strong> @UUID[Compendium.dnd-players-handbook.equipment.Item.phbwepMusket0000]{мушкет}, @UUID[Compendium.dnd-players-handbook.equipment.Item.phbwepPistol0000]{пістолет}, @UUID[Compendium.dnd-players-handbook.equipment.Item.phbagBell0000000]{дзвіночок}, @UUID[Compendium.dnd5e.items.Item.UkWdyJYQTfVX2cJW]{спрямований ліхтар}, @UUID[Compendium.dnd-players-handbook.equipment.Item.phbagFlask000000]{фляга}, @UUID[Compendium.dnd5e.items.Item.wjHtGnd05SPdURqE]{ліхтар із заслінкою}, @UUID[Compendium.dnd-players-handbook.equipment.Item.phbagHuntingTrap]{капкан}, @UUID[Compendium.dnd-players-handbook.equipment.Item.phbagLock0000000]{замок}, @UUID[Compendium.dnd-players-handbook.equipment.Item.phbagManacles000]{кайданки}, @UUID[Compendium.dnd-players-handbook.equipment.Item.phbagMirror00000]{дзеркало}, @UUID[Compendium.dnd-players-handbook.equipment.Item.phbagShovel00000]{лопата}, @UUID[Compendium.dnd-players-handbook.equipment.Item.phbagSignalWhist]{сигнальний свисток}, @UUID[Compendium.dnd-players-handbook.equipment.Item.phbagTinderbox00]{кресало}</p>",
+   "description": "<p class=\"phb-meta\"><strong>Характеристика:</strong> спритність</p><p class=\"phb-meta\"><strong>Використання:</strong> зібрати з брухту крихітний предмет, який розпадеться через 1 хвилину (КС 20)</p><p class=\"phb-meta\"><strong>Виготовлення:</strong> @UUID[Compendium.dnd5e.equipment24.Item.phbwepMusket0000]{мушкет}, @UUID[Compendium.dnd5e.equipment24.Item.phbwepPistol0000]{пістолет}, @UUID[Compendium.dnd5e.equipment24.Item.phbagBell0000000]{дзвіночок}, @UUID[Compendium.dnd5e.items.Item.UkWdyJYQTfVX2cJW]{спрямований ліхтар}, @UUID[Compendium.dnd5e.equipment24.Item.phbagFlask000000]{фляга}, @UUID[Compendium.dnd5e.items.Item.wjHtGnd05SPdURqE]{ліхтар із заслінкою}, @UUID[Compendium.dnd5e.equipment24.Item.phbagHuntingTrap]{капкан}, @UUID[Compendium.dnd5e.equipment24.Item.phbagLock0000000]{замок}, @UUID[Compendium.dnd5e.equipment24.Item.phbagManacles000]{кайданки}, @UUID[Compendium.dnd5e.equipment24.Item.phbagMirror00000]{дзеркало}, @UUID[Compendium.dnd5e.equipment24.Item.phbagShovel00000]{лопата}, @UUID[Compendium.dnd5e.equipment24.Item.phbagSignalWhist]{сигнальний свисток}, @UUID[Compendium.dnd5e.equipment24.Item.phbagTinderbox00]{кресало}</p>",
    "activities": {
     "JSVBIHDQAhgJf1jV": {
      "name": "Збирання крихітного предмета"
@@ -504,7 +504,7 @@
   },
   "phbtulWeaversToo": {
    "name": "Інструменти ткача",
-   "description": "<p class=\"phb-meta\"><strong>Характеристика:</strong> спритність</p><p class=\"phb-meta\"><strong>Використання:</strong> залатати дірку в одязі (КС 10) або вишити крихітний візерунок (КС 10)</p><p class=\"phb-meta\"><strong>Виготовлення:</strong> @UUID[Compendium.dnd-players-handbook.equipment.Item.phbarmPaddedArmo]{стьобаний обладунок}, @UUID[Compendium.dnd-players-handbook.equipment.Item.phbagBasket00000]{кошик}, @UUID[Compendium.dnd-players-handbook.equipment.Item.phbagBedroll0000]{спальник}, @UUID[Compendium.dnd-players-handbook.equipment.Item.phbagBlanket0000]{ковдра}, @UUID[Compendium.dnd-players-handbook.equipment.Item.phbagClothesFine]{вишуканий одяг}, @UUID[Compendium.dnd-players-handbook.equipment.Item.phbagNet00000000]{сіть}, @UUID[Compendium.dnd-players-handbook.equipment.Item.phbagRobe0000000]{мантія}, @UUID[Compendium.dnd-players-handbook.equipment.Item.phbagRope0000000]{мотузка}, @UUID[Compendium.dnd-players-handbook.equipment.Item.phbagSack0000000]{мішок}, @UUID[Compendium.dnd-players-handbook.equipment.Item.phbagString00000]{бечівка}, @UUID[Compendium.dnd-players-handbook.equipment.Item.phbagTent0000000]{намет}, @UUID[Compendium.dnd-players-handbook.equipment.Item.phbagClothesTrav]{дорожній одяг}</p>",
+   "description": "<p class=\"phb-meta\"><strong>Характеристика:</strong> спритність</p><p class=\"phb-meta\"><strong>Використання:</strong> залатати дірку в одязі (КС 10) або вишити крихітний візерунок (КС 10)</p><p class=\"phb-meta\"><strong>Виготовлення:</strong> @UUID[Compendium.dnd5e.equipment24.Item.phbarmPaddedArmo]{стьобаний обладунок}, @UUID[Compendium.dnd5e.equipment24.Item.phbagBasket00000]{кошик}, @UUID[Compendium.dnd5e.equipment24.Item.phbagBedroll0000]{спальник}, @UUID[Compendium.dnd5e.equipment24.Item.phbagBlanket0000]{ковдра}, @UUID[Compendium.dnd5e.equipment24.Item.phbagClothesFine]{вишуканий одяг}, @UUID[Compendium.dnd5e.equipment24.Item.phbagNet00000000]{сіть}, @UUID[Compendium.dnd5e.equipment24.Item.phbagRobe0000000]{мантія}, @UUID[Compendium.dnd5e.equipment24.Item.phbagRope0000000]{мотузка}, @UUID[Compendium.dnd5e.equipment24.Item.phbagSack0000000]{мішок}, @UUID[Compendium.dnd5e.equipment24.Item.phbagString00000]{бечівка}, @UUID[Compendium.dnd5e.equipment24.Item.phbagTent0000000]{намет}, @UUID[Compendium.dnd5e.equipment24.Item.phbagClothesTrav]{дорожній одяг}</p>",
    "activities": {
     "UccmCl9KzcTB4zGS": {
      "name": "Лагодження чи шиття"
@@ -513,7 +513,7 @@
   },
   "phbtulWoodcarver": {
    "name": "Інструменти різьбяра",
-   "description": "<p class=\"phb-meta\"><strong>Характеристика:</strong> спритність</p><p class=\"phb-meta\"><strong>Використання:</strong> вирізьбити візерунок на дереві (КС 10)</p><p class=\"phb-meta\"><strong>Виготовлення:</strong> @UUID[Compendium.dnd-players-handbook.equipment.Item.phbwepClub000000]{палиця}, @UUID[Compendium.dnd-players-handbook.equipment.Item.phbwepGreatclub0]{дубина}, @UUID[Compendium.dnd-players-handbook.equipment.Item.phbwepQuartersta]{бойовий посох}, далекобійна зброя (крім пістолета, мушкета й пращі), магічний фокус, @UUID[Compendium.dnd-players-handbook.equipment.Item.phbamoArrows0000]{стріли}, @UUID[Compendium.dnd-players-handbook.equipment.Item.phbamoBolts00000]{болти}, друїдський фокус, @UUID[Compendium.dnd-players-handbook.equipment.Item.phbagInkPen00000]{перо}, @UUID[Compendium.dnd-players-handbook.equipment.Item.phbamoNeedles000]{голки}</p>",
+   "description": "<p class=\"phb-meta\"><strong>Характеристика:</strong> спритність</p><p class=\"phb-meta\"><strong>Використання:</strong> вирізьбити візерунок на дереві (КС 10)</p><p class=\"phb-meta\"><strong>Виготовлення:</strong> @UUID[Compendium.dnd5e.equipment24.Item.phbwepClub000000]{палиця}, @UUID[Compendium.dnd5e.equipment24.Item.phbwepGreatclub0]{дубина}, @UUID[Compendium.dnd5e.equipment24.Item.phbwepQuartersta]{бойовий посох}, далекобійна зброя (крім пістолета, мушкета й пращі), магічний фокус, @UUID[Compendium.dnd5e.equipment24.Item.phbamoArrows0000]{стріли}, @UUID[Compendium.dnd5e.equipment24.Item.phbamoBolts00000]{болти}, друїдський фокус, @UUID[Compendium.dnd5e.equipment24.Item.phbagInkPen00000]{перо}, @UUID[Compendium.dnd5e.equipment24.Item.phbamoNeedles000]{голки}</p>",
    "activities": {
     "BUtZN2MAxVTxHX0S": {
      "name": "Вирізання візерунка"
@@ -5446,6 +5446,984 @@
      "name": "Спрацювання (17–20)"
     }
    }
+  },
+  "1NwTdI5LHEH5WThq": {
+   "name": "Ковдра",
+   "description": "<p>Поки ви загорнуті в ковдру, ви маєте перевагу на рятівні кидки проти сильного холоду (див. @UUID[Compendium.dnd5e.content24.JournalEntry.dmgDmsToolbox000.JournalEntryPage.xgLA30rErlkjIPAK]{«Ігровий інструментарій»}).</p>"
+  },
+  "2nlARB78sJo8Z2W6": {
+   "name": "Вода (пінта)",
+   "description": "<p>Якщо ви п'єте замало води, вам загрожує &amp;Reference[dehydration].</p>",
+   "activities": {
+    "XlTBFtJ0jyBJ71bh": {
+     "name": "Споживання"
+    }
+   }
+  },
+  "367bsHMaHI1II4k9": {
+   "name": "Кресало",
+   "description": "<p>Кресало — це невелика коробочка з кременем, кресивом і трутом (зазвичай це суха тканина, просочена легкою олією), якими розпалюють вогонь. Щоб запалити ним свічку, лампу, ліхтар або смолоскип — чи будь-що інше з відкритим паливом, — потрібна бонусна дія. Розпалити будь-який інший вогонь можна за 1 хвилину.</p>",
+   "activities": {
+    "lshQ6ZeI69B0aRpu": {
+     "name": "Запалювання"
+    }
+   }
+  },
+  "5KMKEV07I25SVth0": {
+   "name": "Мотузка",
+   "description": "<p>Дією «Використання» ви можете зав'язати на мотузці вузол, якщо успішно пройдете перевірку спритності (Спритність рук) КС 10. Мотузку можна розірвати успішною перевіркою сили (Атлетика) КС 20.</p><p>Зв'язати мотузкою істоту, яка цього не хоче, можна лише тоді, коли вона має стан &amp;Reference[Grappled], &amp;Reference[Incapacitated] або &amp;Reference[Restrained]. Якщо істоті зв'язано ноги, вона має стан «Скутий», доки не звільниться. Щоб вивільнитися з мотузки, істота має витратити дію й успішно пройти перевірку спритності (Акробатика) КС 15.</p>",
+   "activities": {
+    "Y0LvyxjfVHNbp4CG": {
+     "name": "Зав'язування вузла"
+    },
+    "rYGOWDRcT5jBKvzq": {
+     "name": "Розрив мотузки"
+    },
+    "5q6tX1T7ONDvgJiA": {
+     "name": "Перевірка втечі"
+    }
+   }
+  },
+  "5tEPJK0TLcjPvPNF": {
+   "name": "Бурдюк",
+   "description": "<p>Бурдюк вміщує до 4 пінт. Якщо ви не п'єте достатньо води, вам загрожує &amp;Reference[dehydration].</p>"
+  },
+  "67ScUFYRuMU0J2Wt": {
+   "name": "Вода (пінта)",
+   "description": "<p>Якщо ви п'єте замало води, вам загрожує &amp;Reference[dehydration].</p>",
+   "activities": {
+    "XlTBFtJ0jyBJ71bh": {
+     "name": "Споживання"
+    }
+   }
+  },
+  "6SKwUOHlYMst7M2z": {
+   "name": "Сухий пайок",
+   "description": "<p>Сухий пайок — це їжа, придатна для подорожей: в'ялене м'ясо, сушені фрукти, галети й горіхи. Чим небезпечно залишитися без їжі, див. у статті &amp;Reference[Malnutrition] глосарію правил.</p>"
+  },
+  "8dJcpxveaFEzjK5C": {
+   "name": "Олія",
+   "description": "<p>Ви можете облити олією істоту, предмет чи ділянку або використати олію як пальне, як описано нижче.</p><p><strong>Обливання істоти чи предмета.</strong> Коли ви виконуєте дію «атака», ви можете замінити одну зі своїх атак кидком фляги олії. Оберіть ціль — одну істоту чи предмет у межах 20 футів від вас. Ціль має досягти успіху в рятівному кидку спритності (КС 8 + ваш модифікатор спритності + ваш бонус володіння), інакше її вкриває олія. Якщо ціль отримає ушкодження вогнем, поки олія не висохла (вона висихає за 1 хвилину), ціль отримує ще й ушкодження [[/damage 5 type=fire]] від палаючої олії.</p><p><strong>Обливання ділянки.</strong> Ви можете виконати дію «використання», щоб вилити флягу олії на рівну поверхню й укрити нею квадратну ділянку зі стороною 5 футів у межах 5 футів від вас. Підпалена олія горить до кінця ходу, який настає через 2 раунди після підпалу (тобто 12 секунд), і завдає 5 ушкоджень вогнем кожній істоті, яка заходить на ділянку або завершує на ній свій хід. Істота може отримати ці ушкодження лише раз за хід.</p><p><strong>Пальне.</strong> Олія слугує пальним для ламп і ліхтарів. Запалена фляга олії горить у лампі чи ліхтарі 6 годин. Ці 6 годин не обов'язково мають бути безперервними: ви можете загасити олію (дією «використання») і знову запалити її, доки загальний час горіння не сягне 6 годин.</p>",
+   "activities": {
+    "FoeoumkYcnAsGCRo": {
+     "name": "Метання"
+    },
+    "mDj3jtAY6ICmi1ZL": {
+     "name": "Обливання ділянки"
+    }
+   }
+  },
+  "ABjsMdpDnWlkjbMq": {
+   "name": "Спальник",
+   "description": "<p>У спальнику може спати одна мала або середня істота. Поки ви в спальнику, ваші рятівні кидки проти сильного холоду автоматично успішні (див. @UUID[Compendium.dnd5e.content24.JournalEntry.dmgDmsToolbox000.JournalEntryPage.xgLA30rErlkjIPAK]{«Ігровий інструментарій»}).</p>"
+  },
+  "D0567EygDF0Akvux": {
+   "name": "Пергамент",
+   "description": "<p>На одному аркуші пергаменту вміщується близько 250 рукописних слів.</p>"
+  },
+  "DKYzehYrMUKiFDxt": {
+   "name": "Ліхтар із заслінкою",
+   "description": "<p>Ліхтар із заслінкою випромінює яскраве світло в радіусі 30 футів і тьмяне світло ще на 30 футів. Запалений ліхтар горить 6 годин на одній флязі олії (1 пінта). Дією ви можете опустити заслінку, і тоді ліхтар даватиме лише тьмяне світло в радіусі 5 футів.</p>"
+  },
+  "EGuDt2xpscYtalmV": {
+   "name": "Кресало",
+   "description": "<p>Кресало — це невелика коробочка з кременем, кресивом і трутом (зазвичай це суха тканина, просочена легкою олією), якими розпалюють вогонь. Щоб запалити ним свічку, лампу, ліхтар або смолоскип — чи будь-що інше з відкритим паливом, — потрібна бонусна дія. Розпалити будь-який інший вогонь можна за 1 хвилину.</p>",
+   "activities": {
+    "lshQ6ZeI69B0aRpu": {
+     "name": "Запалювання"
+    }
+   }
+  },
+  "Ekz3r0UKJ261oBJj": {
+   "name": "Лампа",
+   "description": "<p>Лампа спалює @UUID[Compendium.dnd5e.equipment24.Item.phbagOil00000000]{олію} як паливо й дає яскраве світло в радіусі 15 футів і тьмяне світло ще на 30 футів далі.</p>",
+   "activities": {
+    "khBeGXY2PYjIvbvA": {
+     "name": "Запалювання"
+    }
+   }
+  },
+  "GDF2kmAUO8B5UEEJ": {
+   "name": "Дзвіночок",
+   "description": "<p>Якщо ви дзвоните в дзвіночок, виконавши дію «використання», його звук чутно на відстані до 60 футів.</p>"
+  },
+  "I6wPnS0Z1qcpXjdL": {
+   "name": "Пергамент",
+   "description": "<p>На одному аркуші пергаменту вміщується близько 250 рукописних слів.</p>"
+  },
+  "It6m0vGGZwCf9E7r": {
+   "name": "Вода (пінта)",
+   "description": "<p>Якщо ви п'єте замало води, вам загрожує &amp;Reference[dehydration].</p>",
+   "activities": {
+    "XlTBFtJ0jyBJ71bh": {
+     "name": "Споживання"
+    }
+   }
+  },
+  "JpE7eqjwXw95Sai5": {
+   "name": "Олія",
+   "description": "<p>Ви можете облити олією істоту, предмет чи ділянку або використати олію як пальне, як описано нижче.</p><p><strong>Обливання істоти чи предмета.</strong> Коли ви виконуєте дію «атака», ви можете замінити одну зі своїх атак кидком фляги олії. Оберіть ціль — одну істоту чи предмет у межах 20 футів від вас. Ціль має досягти успіху в рятівному кидку спритності (КС 8 + ваш модифікатор спритності + ваш бонус володіння), інакше її вкриває олія. Якщо ціль отримає ушкодження вогнем, поки олія не висохла (вона висихає за 1 хвилину), ціль отримує ще й ушкодження [[/damage 5 type=fire]] від палаючої олії.</p><p><strong>Обливання ділянки.</strong> Ви можете виконати дію «використання», щоб вилити флягу олії на рівну поверхню й укрити нею квадратну ділянку зі стороною 5 футів у межах 5 футів від вас. Підпалена олія горить до кінця ходу, який настає через 2 раунди після підпалу (тобто 12 секунд), і завдає 5 ушкоджень вогнем кожній істоті, яка заходить на ділянку або завершує на ній свій хід. Істота може отримати ці ушкодження лише раз за хід.</p><p><strong>Пальне.</strong> Олія слугує пальним для ламп і ліхтарів. Запалена фляга олії горить у лампі чи ліхтарі 6 годин. Ці 6 годин не обов'язково мають бути безперервними: ви можете загасити олію (дією «використання») і знову запалити її, доки загальний час горіння не сягне 6 годин.</p>",
+   "activities": {
+    "FoeoumkYcnAsGCRo": {
+     "name": "Метання"
+    },
+    "mDj3jtAY6ICmi1ZL": {
+     "name": "Обливання ділянки"
+    }
+   }
+  },
+  "KH8g5hD7Q6ZX1YqV": {
+   "name": "Спальник",
+   "description": "<p>У спальнику може спати одна мала або середня істота. Поки ви в спальнику, ваші рятівні кидки проти сильного холоду автоматично успішні (див. @UUID[Compendium.dnd5e.content24.JournalEntry.dmgDmsToolbox000.JournalEntryPage.xgLA30rErlkjIPAK]{«Ігровий інструментарій»}).</p>"
+  },
+  "KUlBAAjJ9KmOCSsC": {
+   "name": "Лампа",
+   "description": "<p>Лампа спалює @UUID[Compendium.dnd5e.equipment24.Item.phbagOil00000000]{олію} як паливо й дає яскраве світло в радіусі 15 футів і тьмяне світло ще на 30 футів далі.</p>",
+   "activities": {
+    "khBeGXY2PYjIvbvA": {
+     "name": "Запалювання"
+    }
+   }
+  },
+  "KZUoiZrigDbovEu7": {
+   "name": "Спрямований ліхтар",
+   "description": "<p>Спрямований ліхтар випромінює яскраве світло конусом завдовжки 60 футів і тьмяне світло ще на 60 футів. Запалений ліхтар горить 6 годин на одній флязі олії (1 пінта).</p>"
+  },
+  "KbVt56CK4ud3FUk3": {
+   "name": "Металеві кульки",
+   "description": "<p>Дією «використання» ви можете висипати металеві кульки з їхнього мішечка. Вони розкочуються й вкривають рівну квадратну ділянку зі стороною 10 футів у межах 10 футів від вас. Істота, яка вперше за хід заходить на цю ділянку, має досягти успіху в рятівному кидку спритності з КС 10, інакше отримує стан &amp;Reference[Prone]. Щоб зібрати кульки, потрібно 10 хвилин.</p><section id=\"secret-bbcC5syRGw0PCZnG\" class=\"secret\"><p><strong>Примітка Foundry</strong></p><p>Активність <strong>«Зібрати металеві кульки»</strong> дає ще одне використання цього предмета.</p></section>",
+   "effects": {
+    "zW4roNKVL8HcoNwV": {
+     "name": "Послизнувся"
+    }
+   },
+   "activities": {
+    "FCoYqKd4jqXjHFNN": {
+     "name": "Розсипання металевих кульок"
+    },
+    "IKk7iQcYsjxDfnmk": {
+     "name": "Збирання металевих кульок"
+    }
+   }
+  },
+  "LfDewuKszszreg6i": {
+   "name": "Мотузка",
+   "description": "<p>Дією «Використання» ви можете зав'язати на мотузці вузол, якщо успішно пройдете перевірку спритності (Спритність рук) КС 10. Мотузку можна розірвати успішною перевіркою сили (Атлетика) КС 20.</p><p>Зв'язати мотузкою істоту, яка цього не хоче, можна лише тоді, коли вона має стан &amp;Reference[Grappled], &amp;Reference[Incapacitated] або &amp;Reference[Restrained]. Якщо істоті зв'язано ноги, вона має стан «Скутий», доки не звільниться. Щоб вивільнитися з мотузки, істота має витратити дію й успішно пройти перевірку спритності (Акробатика) КС 15.</p>",
+   "activities": {
+    "Y0LvyxjfVHNbp4CG": {
+     "name": "Зав'язування вузла"
+    },
+    "rYGOWDRcT5jBKvzq": {
+     "name": "Розрив мотузки"
+    },
+    "5q6tX1T7ONDvgJiA": {
+     "name": "Перевірка втечі"
+    }
+   }
+  },
+  "LuLBFWwxjbNKU9FF": {
+   "name": "Бурдюк",
+   "description": "<p>Бурдюк вміщує до 4 пінт. Якщо ви не п'єте достатньо води, вам загрожує &amp;Reference[dehydration].</p>"
+  },
+  "NmDigoAOjCENDrea": {
+   "name": "Дзвіночок",
+   "description": "<p>Якщо ви дзвоните в дзвіночок, виконавши дію «використання», його звук чутно на відстані до 60 футів.</p>"
+  },
+  "PKHfz87DirOHUBHn": {
+   "name": "Смолоскип",
+   "description": "<p>Смолоскип горить 1 годину й дає яскраве світло в радіусі 20 футів і тьмяне світло ще на 20 футів далі. Коли ви виконуєте дію «Атака», ви можете атакувати смолоскипом, використовуючи його як просту зброю ближнього бою. У разі влучання ціль зазнає 1 ушкодження вогнем.</p>"
+  },
+  "Qgekp4euuB5S9tpe": {
+   "name": "Вода (пінта)",
+   "description": "<p>Якщо ви п'єте замало води, вам загрожує &amp;Reference[dehydration].</p>",
+   "activities": {
+    "XlTBFtJ0jyBJ71bh": {
+     "name": "Споживання"
+    }
+   }
+  },
+  "QjcMSfmrMwjPoWKn": {
+   "name": "Лом",
+   "description": "<p>Використання лома дає вам перевагу на перевірки сили там, де лом можна застосувати як важіль.</p>"
+  },
+  "RqrWyXa9XkriaxTP": {
+   "name": "Кресало",
+   "description": "<p>Кресало — це невелика коробочка з кременем, кресивом і трутом (зазвичай це суха тканина, просочена легкою олією), якими розпалюють вогонь. Щоб запалити ним свічку, лампу, ліхтар або смолоскип — чи будь-що інше з відкритим паливом, — потрібна бонусна дія. Розпалити будь-який інший вогонь можна за 1 хвилину.</p>",
+   "activities": {
+    "lshQ6ZeI69B0aRpu": {
+     "name": "Запалювання"
+    }
+   }
+  },
+  "SKDkrz7KSUIfOnHE": {
+   "name": "Футляр для карт і сувоїв",
+   "description": "<p>Цей циліндричний шкіряний футляр вміщує до десяти згорнутих аркушів паперу або до п'яти згорнутих аркушів пергаменту.</p>"
+  },
+  "SMj5QHHkDCdvkx35": {
+   "name": "Лампа",
+   "description": "<p>Лампа спалює @UUID[Compendium.dnd5e.equipment24.Item.phbagOil00000000]{олію} як паливо й дає яскраве світло в радіусі 15 футів і тьмяне світло ще на 30 футів далі.</p>",
+   "activities": {
+    "khBeGXY2PYjIvbvA": {
+     "name": "Запалювання"
+    }
+   }
+  },
+  "SoNpADeVEx2DDZgB": {
+   "name": "Дзеркало",
+   "description": "<p>Ручне сталеве дзеркало стане в пригоді не лише для догляду за зовнішністю, а й щоб зазирнути за ріг чи подати сигнал відбитим світлом.</p>"
+  },
+  "UEH4xJlj50S9ztbH": {
+   "name": "Чорнило",
+   "description": "<p>Чорнило продається в пляшечці на 1 унцію, якої вистачає приблизно на 500 сторінок тексту.</p>"
+  },
+  "UOiM3icOTVhR3llN": {
+   "name": "Бурдюк",
+   "description": "<p>Бурдюк вміщує до 4 пінт. Якщо ви не п'єте достатньо води, вам загрожує &amp;Reference[dehydration].</p>"
+  },
+  "UPfmTzNgqi9QblZR": {
+   "name": "Сухий пайок",
+   "description": "<p>Сухий пайок — це їжа, придатна для подорожей: в'ялене м'ясо, сушені фрукти, галети й горіхи. Чим небезпечно залишитися без їжі, див. у статті &amp;Reference[Malnutrition] глосарію правил.</p>"
+  },
+  "Ur2LYFqSdOgeWWF0": {
+   "name": "Олія",
+   "description": "<p>Ви можете облити олією істоту, предмет чи ділянку або використати олію як пальне, як описано нижче.</p><p><strong>Обливання істоти чи предмета.</strong> Коли ви виконуєте дію «атака», ви можете замінити одну зі своїх атак кидком фляги олії. Оберіть ціль — одну істоту чи предмет у межах 20 футів від вас. Ціль має досягти успіху в рятівному кидку спритності (КС 8 + ваш модифікатор спритності + ваш бонус володіння), інакше її вкриває олія. Якщо ціль отримає ушкодження вогнем, поки олія не висохла (вона висихає за 1 хвилину), ціль отримує ще й ушкодження [[/damage 5 type=fire]] від палаючої олії.</p><p><strong>Обливання ділянки.</strong> Ви можете виконати дію «використання», щоб вилити флягу олії на рівну поверхню й укрити нею квадратну ділянку зі стороною 5 футів у межах 5 футів від вас. Підпалена олія горить до кінця ходу, який настає через 2 раунди після підпалу (тобто 12 секунд), і завдає 5 ушкоджень вогнем кожній істоті, яка заходить на ділянку або завершує на ній свій хід. Істота може отримати ці ушкодження лише раз за хід.</p><p><strong>Пальне.</strong> Олія слугує пальним для ламп і ліхтарів. Запалена фляга олії горить у лампі чи ліхтарі 6 годин. Ці 6 годин не обов'язково мають бути безперервними: ви можете загасити олію (дією «використання») і знову запалити її, доки загальний час горіння не сягне 6 годин.</p>",
+   "activities": {
+    "FoeoumkYcnAsGCRo": {
+     "name": "Метання"
+    },
+    "mDj3jtAY6ICmi1ZL": {
+     "name": "Обливання ділянки"
+    }
+   }
+  },
+  "VczW1tStT5y7No3b": {
+   "name": "Олія",
+   "description": "<p>Олією можна облити істоту, об'єкт або ділянку чи використати її як пальне — докладніше нижче.</p><p><strong>Обливання істоти чи об'єкта.</strong> Коли ви виконуєте дію «Атака», ви можете замінити одну зі своїх атак кидком фляги з олією. Виберіть ціллю одну істоту або об'єкт у межах 20 футів від себе. Ціль має успішно зробити рятівний кидок спритності (КС 8 + ваш модифікатор спритності + ваш бонус володіння), інакше її буде облито олією. Якщо ціль зазнає ушкоджень вогнем, перш ніж олія висохне (через 1 хвилину), палаюча олія завдає їй додаткових ушкоджень: [[/damage 5 type=fire]].</p><p><strong>Обливання ділянки.</strong> Ви можете виконати дію «Використання», щоб вилити флягу олії на рівну поверхню й укрити нею квадратну ділянку зі стороною 5 футів у межах 5 футів від себе. Підпалена олія горить до кінця того ходу, що настає через 2 раунди після підпалу (тобто 12 секунд), і завдає 5 ушкоджень вогнем кожній істоті, яка заходить на цю ділянку або завершує на ній свій хід. Істота може зазнати цих ушкоджень лише раз за хід.</p><p><strong>Пальне.</strong> Олія слугує пальним для ламп і ліхтарів. Запалена в лампі чи ліхтарі, фляга олії горить 6 годин. Горіти всі 6 годин поспіль вона не мусить: ви можете загасити олію (дією «Використання») і знову її запалити — і так доти, доки вона не прогорить загалом 6 годин.</p>",
+   "activities": {
+    "FoeoumkYcnAsGCRo": {
+     "name": "Метання"
+    },
+    "mDj3jtAY6ICmi1ZL": {
+     "name": "Обливання ділянки"
+    }
+   }
+  },
+  "X5XgogJLLydoKdrJ": {
+   "name": "Бурдюк",
+   "description": "<p>Бурдюк вміщує до 4 пінт. Якщо ви не п'єте достатньо води, вам загрожує &amp;Reference[dehydration].</p>"
+  },
+  "YAXBQxHMEtJx6OuQ": {
+   "name": "Кресало",
+   "description": "<p>Кресало — це невелика коробочка з кременем, кресивом і трутом (зазвичай це суха тканина, просочена легкою олією), якими розпалюють вогонь. Щоб запалити ним свічку, лампу, ліхтар або смолоскип — чи будь-що інше з відкритим паливом, — потрібна бонусна дія. Розпалити будь-який інший вогонь можна за 1 хвилину.</p>",
+   "activities": {
+    "lshQ6ZeI69B0aRpu": {
+     "name": "Запалювання"
+    }
+   }
+  },
+  "aWEY8Xh0wfn69Q1w": {
+   "name": "Вода (пінта)",
+   "description": "<p>Якщо ви п'єте замало води, вам загрожує &amp;Reference[dehydration].</p>",
+   "activities": {
+    "XlTBFtJ0jyBJ71bh": {
+     "name": "Споживання"
+    }
+   }
+  },
+  "etKzfLUMWikSsi3R": {
+   "name": "Кресало",
+   "description": "<p>Кресало — це невелика коробочка з кременем, кресивом і трутом (зазвичай це суха тканина, просочена легкою олією), якими розпалюють вогонь. Щоб запалити ним свічку, лампу, ліхтар або смолоскип — чи будь-що інше з відкритим паливом, — потрібна бонусна дія. Розпалити будь-який інший вогонь можна за 1 хвилину.</p>",
+   "activities": {
+    "lshQ6ZeI69B0aRpu": {
+     "name": "Запалювання"
+    }
+   }
+  },
+  "gHOs5HRZJdnUwfng": {
+   "name": "Кресало",
+   "description": "<p>Кресало — це невелика коробочка з кременем, кресивом і трутом (зазвичай це суха тканина, просочена легкою олією), якими розпалюють вогонь. Щоб запалити ним свічку, лампу, ліхтар або смолоскип — чи будь-що інше з відкритим паливом, — потрібна бонусна дія. Розпалити будь-який інший вогонь можна за 1 хвилину.</p>",
+   "activities": {
+    "lshQ6ZeI69B0aRpu": {
+     "name": "Запалювання"
+    }
+   }
+  },
+  "gYKSyS7STTresmnS": {
+   "name": "Смолоскип",
+   "description": "<p>Смолоскип горить 1 годину й дає яскраве світло в радіусі 20 футів і тьмяне світло ще на 20 футів далі. Коли ви виконуєте дію «Атака», ви можете атакувати смолоскипом, використовуючи його як просту зброю ближнього бою. У разі влучання ціль зазнає 1 ушкодження вогнем.</p>"
+  },
+  "iYwrPPLmuVD9eqfa": {
+   "name": "Залізні колючки",
+   "description": "<p>Дією «використання» ви можете розкидати залізні колючки з їхньої торбинки, вкривши квадратну ділянку зі стороною 5 футів у межах 5 футів від вас. Істота, яка вперше за хід заходить на цю ділянку, має досягти успіху в рятівному кидку спритності з КС 15, інакше отримує 1 ушкодження проколюванням, а її швидкість до початку її наступного ходу зменшується до 0. Щоб зібрати колючки, потрібно 10 хвилин.</p>",
+   "effects": {
+    "HsbtDDdiWhk4d7WB": {
+     "name": "Сповільнений"
+    }
+   }
+  },
+  "jLcAY4Oph8ZEniG2": {
+   "name": "Мантія",
+   "description": "<p>Мантія має професійне чи церемоніальне значення. На деякі заходи й у деякі місця пускають лише тих, хто вбраний у мантію певних кольорів або з певними символами.</p>"
+  },
+  "llmXULupnKVHUGuE": {
+   "name": "Сухий пайок",
+   "description": "<p>Сухий пайок — це їжа, придатна для подорожей: в'ялене м'ясо, сушені фрукти, галети й горіхи. Чим небезпечно залишитися без їжі, див. у статті &amp;Reference[Malnutrition] глосарію правил.</p>"
+  },
+  "nFFc8hnpFeiIhQWa": {
+   "name": "Сухий пайок",
+   "description": "<p>Сухий пайок — це їжа, придатна для подорожей: в'ялене м'ясо, сушені фрукти, галети й горіхи. Чим небезпечно залишитися без їжі, див. у статті &amp;Reference[Malnutrition] глосарію правил.</p>"
+  },
+  "nshr9PBVyB03T7wB": {
+   "name": "Свята вода",
+   "description": "<p>Коли ви виконуєте дію «атака», ви можете замінити одну зі своїх атак кидком фляги святої води. Оберіть ціль — одну істоту в полі вашого зору в межах 20 футів від вас. Якщо ціль — погань або невмерлий, вона має досягти успіху в рятівному кидку спритності (КС 8 + ваш модифікатор спритності + ваш бонус володіння), інакше отримує 2d8 ушкоджень сяйвом.</p>",
+   "activities": {
+    "ArV3jMOIvfj5c5y9": {
+     "name": "Метання"
+    }
+   }
+  },
+  "oQRUfRQQjsMMXJhD": {
+   "name": "Костюм",
+   "description": "<p>Поки на вас костюм, ви маєте перевагу на всі перевірки характеристик, які робите, щоб видати себе за особу чи типаж, який цей костюм зображує.</p>"
+  },
+  "phbWaterpint0000": {
+   "name": "Вода (пінта)",
+   "description": "<p>Якщо ви п'єте замало води, вам загрожує &amp;Reference[dehydration].</p>",
+   "activities": {
+    "XlTBFtJ0jyBJ71bh": {
+     "name": "Споживання"
+    }
+   }
+  },
+  "phbafcCrystal000": {
+   "name": "Кристал",
+   "description": "<p>@UUID[Compendium.dnd5e.equipment24.Item.phbagArcaneFocus]{Магічний фокус} оздоблюють самоцвітами або різьбленням, щоб спрямовувати таємну магію. Чаклун, Відьмак або Чарівник може використовувати такий предмет як фокус чаклування.</p>"
+  },
+  "phbafcOrb0000000": {
+   "name": "Сфера",
+   "description": "<p>@UUID[Compendium.dnd5e.equipment24.Item.phbagArcaneFocus]{Магічний фокус} оздоблюють самоцвітами або різьбленням, щоб спрямовувати таємну магію. Чаклун, Відьмак або Чарівник може використовувати такий предмет як фокус чаклування.</p>"
+  },
+  "phbafcRod0000000": {
+   "name": "Жезл",
+   "description": "<p>@UUID[Compendium.dnd5e.equipment24.Item.phbagArcaneFocus]{Магічний фокус} оздоблюють самоцвітами або різьбленням, щоб спрямовувати таємну магію. Чаклун, Відьмак або Чарівник може використовувати такий предмет як фокус чаклування.</p>"
+  },
+  "phbafcStaffalsoa": {
+   "name": "Посох",
+   "description": "<p>@UUID[Compendium.dnd5e.equipment24.Item.phbagArcaneFocus]{Магічний фокус} оздоблюють самоцвітами або різьбленням, щоб спрямовувати таємну магію. Чаклун, Відьмак або Чарівник може використовувати такий предмет як фокус чаклування.</p><p>Цей предмет також можна використовувати як @UUID[Compendium.dnd5e.equipment24.Item.phbwepQuartersta]{бойовий посох}.</p><section class=\"secret\" id=\"secret-wJ4SJVg9unbYSBJb\"><p><strong>Примітка Foundry</strong></p><p>Цьому предмету додано властивості бойового посоха.</p></section>"
+  },
+  "phbafcWand000000": {
+   "name": "Паличка",
+   "description": "<p>@UUID[Compendium.dnd5e.equipment24.Item.phbagArcaneFocus]{Магічний фокус} оздоблюють самоцвітами або різьбленням, щоб спрямовувати таємну магію. Чаклун, Відьмак або Чарівник може використовувати такий предмет як фокус чаклування.</p>"
+  },
+  "phbagAcid0000000": {
+   "name": "Кислота",
+   "description": "<p>Коли ви виконуєте дію «атака», ви можете замінити одну зі своїх атак кидком флакона кислоти. Оберіть ціль — одну істоту чи предмет у полі вашого зору в межах 20 футів від вас. Ціль має досягти успіху в рятівному кидку спритності (КС 8 + ваш модифікатор спритності + ваш бонус володіння), інакше отримує 2d6 ушкоджень кислотою.</p>",
+   "activities": {
+    "PnWlLChqr5JsfCJC": {
+     "name": "Метання кислоти"
+    }
+   }
+  },
+  "phbagAlchemistsF": {
+   "name": "Алхімічний вогонь",
+   "description": "<p>Коли ви виконуєте дію «атака», ви можете замінити одну зі своїх атак кидком фляги алхімічного вогню. Оберіть ціль — одну істоту чи предмет у полі вашого зору в межах 20 футів від вас. Ціль має досягти успіху в рятівному кидку спритності (КС 8 + ваш модифікатор спритності + ваш бонус володіння), інакше отримує ушкодження [[/damage 1d4 type=fire]] і загоряється (&amp;Reference[burning]).</p>",
+   "effects": {
+    "HL12olRyPOCmmMQ5": {
+     "name": "Горить.",
+     "description": "<p>Довідка з правил: &amp;Reference[burning].</p>"
+    }
+   }
+  },
+  "phbagAmmunitionV": {
+   "name": "Боєприпаси (на вибір)",
+   "description": "<p>Боєприпаси потрібні для зброї з властивістю «Боєприпаси». В описі кожної зброї вказано, який тип боєприпасів вона використовує. У таблиці «Боєприпаси» наведено різні типи боєприпасів і кількість, яку ви отримуєте за одну покупку. Також у таблиці вказано, у чому зазвичай зберігають кожен тип; тару для зберігання треба купувати окремо.</p><table><caption>Боєприпаси</caption><thead><tr><td>Тип</td><td>Кількість</td><td>Зберігання</td><td>Вага</td><td>Ціна</td></tr></thead><tbody><tr><td>@UUID[Compendium.dnd5e.equipment24.Item.phbamoArrows0000]{Стріли}</td><td>20</td><td>@UUID[Compendium.dnd5e.equipment24.Item.phbagQuiver00000]{Сагайдак}</td><td>1 фн</td><td>1 ЗМ</td></tr><tr><td>@UUID[Compendium.dnd5e.equipment24.Item.phbamoBolts00000]{Болти}</td><td>20</td><td>@UUID[Compendium.dnd5e.equipment24.Item.phbagCaseCrossbo]{Футляр для болтів}</td><td>1½ фн</td><td>1 ЗМ</td></tr><tr><td>@UUID[Compendium.dnd5e.equipment24.Item.phbamoBulletsFir]{Кулі для вогнепальної зброї}</td><td>10</td><td>@UUID[Compendium.dnd5e.equipment24.Item.phbagPouch000000]{Мішечок}</td><td>2 фн</td><td>3 ЗМ</td></tr><tr><td>@UUID[Compendium.dnd5e.equipment24.Item.phbamoBulletsSli]{Кулі для пращі}</td><td>20</td><td>@UUID[Compendium.dnd5e.equipment24.Item.phbagPouch000000]{Мішечок}</td><td>1½ фн</td><td>4 ММ</td></tr><tr><td>@UUID[Compendium.dnd5e.equipment24.Item.phbamoNeedles000]{Голки}</td><td>50</td><td>@UUID[Compendium.dnd5e.equipment24.Item.phbagPouch000000]{Мішечок}</td><td>1 фн</td><td>1 ЗМ</td></tr></tbody></table>"
+  },
+  "phbagAntitoxin00": {
+   "name": "Протиотрута",
+   "description": "<p>Бонусною дією ви можете випити флакон протиотрути. Протягом 1 години ви маєте перевагу на рятівні кидки, щоб уникнути стану «отруєний» або позбутися його.</p>",
+   "effects": {
+    "DzWVacNiq6ggXbU9": {
+     "name": "Протиотрута"
+    }
+   }
+  },
+  "phbagArcaneFocus": {
+   "name": "Магічний фокус (на вибір)",
+   "description": "<p>Магічний фокус має вигляд одного з предметів, наведених у таблиці «Магічні фокуси», і прикрашений самоцвітами або різьбленням, щоб спрямовувати арканну магію. Чаклун, відьмак або чарівник може використовувати такий предмет як фокус чаклування.</p><table><caption>Магічні фокуси</caption><thead><tr><td>Фокус</td><td>Вага</td><td>Ціна</td></tr></thead><tbody><tr><td>@UUID[Compendium.dnd5e.equipment24.Item.phbafcCrystal000]{Кристал}</td><td>1 фн</td><td>10 ЗМ</td></tr><tr><td>@UUID[Compendium.dnd5e.equipment24.Item.phbafcOrb0000000]{Сфера}</td><td>3 фн</td><td>20 ЗМ</td></tr><tr><td>@UUID[Compendium.dnd5e.equipment24.Item.phbafcRod0000000]{Жезл}</td><td>2 фн</td><td>10 ЗМ</td></tr><tr><td>@UUID[Compendium.dnd5e.equipment24.Item.phbafcStaffalsoa]{Посох} (він же @UUID[Compendium.dnd5e.equipment24.Item.phbwepQuartersta]{бойовий посох})</td><td>4 фн</td><td>5 ЗМ</td></tr><tr><td>@UUID[Compendium.dnd5e.equipment24.Item.phbafcWand000000]{Паличка}</td><td>1 фн</td><td>10 ЗМ</td></tr></tbody></table>"
+  },
+  "phbagBackpack000": {
+   "name": "Рюкзак",
+   "description": "<p>Рюкзак вміщує до 30 фунтів речей загальним об'ємом до 1 кубічного фута. Також його можна використовувати як сідельну сумку.</p>"
+  },
+  "phbagBallBearing": {
+   "name": "Металеві кульки",
+   "description": "<p>Дією «використання» ви можете висипати металеві кульки з їхнього мішечка. Вони розкочуються й вкривають рівну квадратну ділянку зі стороною 10 футів у межах 10 футів від вас. Істота, яка вперше за хід заходить на цю ділянку, має досягти успіху в рятівному кидку спритності з КС 10, інакше отримує стан &amp;Reference[Prone]. Щоб зібрати кульки, потрібно 10 хвилин.</p><section id=\"secret-bbcC5syRGw0PCZnG\" class=\"secret\"><p><strong>Примітка Foundry</strong></p><p>Активність <strong>«Зібрати металеві кульки»</strong> дає ще одне використання цього предмета.</p></section>",
+   "effects": {
+    "zW4roNKVL8HcoNwV": {
+     "name": "Послизнувся"
+    }
+   },
+   "activities": {
+    "FCoYqKd4jqXjHFNN": {
+     "name": "Розсипання металевих кульок"
+    },
+    "IKk7iQcYsjxDfnmk": {
+     "name": "Збирання металевих кульок"
+    }
+   }
+  },
+  "phbagBarrel00000": {
+   "name": "Бочка",
+   "description": "<p>Бочка вміщує до 40 галонів рідини або до 4 кубічних футів сухих вантажів.</p>"
+  },
+  "phbagBasket00000": {
+   "name": "Кошик",
+   "description": "<p>Кошик вміщує до 40 фунтів речей загальним об'ємом до 2 кубічних футів.</p>"
+  },
+  "phbagBedroll0000": {
+   "name": "Спальник",
+   "description": "<p>У спальнику може спати одна мала або середня істота. Поки ви в спальнику, ваші рятівні кидки проти сильного холоду автоматично успішні (див. @UUID[Compendium.dnd5e.content24.JournalEntry.dmgDmsToolbox000]{«Ігровий інструментарій»}).</p>"
+  },
+  "phbagBell0000000": {
+   "name": "Дзвіночок",
+   "description": "<p>Якщо ви дзвоните в дзвіночок, виконавши дію «використання», його звук чутно на відстані до 60 футів.</p>"
+  },
+  "phbagBlanket0000": {
+   "name": "Ковдра",
+   "description": "<p>Поки ви загорнуті в ковдру, ви маєте перевагу на рятівні кидки проти сильного холоду (див. @UUID[Compendium.dnd5e.content24.JournalEntry.dmgDmsToolbox000.JournalEntryPage.xgLA30rErlkjIPAK]{«Ігровий інструментарій»}).</p>"
+  },
+  "phbagBlockandTac": {
+   "name": "Поліспаст",
+   "description": "<p>Поліспаст дає змогу піднімати вагу, до чотирьох разів більшу за ту, яку ви зазвичай можете підняти.</p>"
+  },
+  "phbagBook0000000": {
+   "name": "Книга",
+   "description": "<p>Книга містить художній або нехудожній текст. Якщо ви звіряєтеся з достовірною нехудожньою книгою на певну тему, ви отримуєте бонус +5 до перевірок інтелекту (аркана, історія, природа чи релігія), які робите щодо цієї теми.</p>"
+  },
+  "phbagBottleGlass": {
+   "name": "Скляна пляшка",
+   "description": "<p>Скляна пляшка вміщує до 1½ пінти.</p>"
+  },
+  "phbagBucket00000": {
+   "name": "Відро",
+   "description": "<p>Відро вміщує до половини кубічного фута.</p>"
+  },
+  "phbagBurglarsPac": {
+   "name": "Набір грабіжника",
+   "description": "<p>Набір грабіжника містить такі предмети: @UUID[Compendium.dnd5e.equipment24.Item.phbagBackpack000]{рюкзак}, @UUID[Compendium.dnd5e.equipment24.Item.phbagBallBearing]{металеві кульки}, @UUID[Compendium.dnd5e.equipment24.Item.phbagBell0000000]{дзвіночок}, 10 @UUID[Compendium.dnd5e.equipment24.Item.phbagCandle00000]{свічок}, @UUID[Compendium.dnd5e.equipment24.Item.phbagCrowbar0000]{лом}, @UUID[Compendium.dnd5e.items.Item.wjHtGnd05SPdURqE]{ліхтар із заслінкою}, 7 @UUID[Compendium.dnd5e.equipment24.Item.phbagOil00000000]{фляг олії}, @UUID[Compendium.dnd5e.equipment24.Item.phbagRations0000]{сухий пайок} на 5 днів, @UUID[Compendium.dnd5e.equipment24.Item.phbagRope0000000]{мотузка}, @UUID[Compendium.dnd5e.equipment24.Item.phbagTinderbox00]{кресало} і @UUID[Compendium.dnd5e.equipment24.Item.phbagWaterskin00]{бурдюк}.</p>"
+  },
+  "phbagCaltrops000": {
+   "name": "Залізні колючки",
+   "description": "<p>Дією «використання» ви можете розкидати залізні колючки з їхньої торбинки, вкривши квадратну ділянку зі стороною 5 футів у межах 5 футів від вас. Істота, яка вперше за хід заходить на цю ділянку, має досягти успіху в рятівному кидку спритності з КС 15, інакше отримує 1 ушкодження проколюванням, а її швидкість до початку її наступного ходу зменшується до 0. Щоб зібрати колючки, потрібно 10 хвилин.</p>",
+   "effects": {
+    "HsbtDDdiWhk4d7WB": {
+     "name": "Сповільнений"
+    }
+   }
+  },
+  "phbagCandle00000": {
+   "name": "Свічка",
+   "description": "<p>Запалена свічка протягом 1 години випромінює яскраве світло в радіусі 5 футів і тьмяне світло ще на 5 футів.</p>",
+   "activities": {
+    "8kldn9CuzuAz7dVb": {
+     "name": "Запалювання"
+    }
+   }
+  },
+  "phbagCantripScro": {
+   "name": "Сувій замовляння",
+   "description": "<p><em>Сувій замовляння</em> чи @UUID[Compendium.dnd5e.equipment24.Item.phbagSpellScroll]{сувій закляття 1-го рівня} — це магічний предмет зі словами замовляння чи закляття 1-го рівня відповідно; яке саме закляття записано, вирішує творець сувою. Якщо закляття є в списку заклять вашого класу, ви можете прочитати сувій і накласти це закляття за звичайний для нього час накладання, не надаючи жодних матеріальних компонентів.</p><p>Якщо закляття потребує рятівного кидка чи кидка атаки, КС рятівного кидка цього закляття — 13, а бонус атаки — +5. Щойно закляття накладено, сувій розсипається на порох.</p>"
+  },
+  "phbagCaseCrossbo": {
+   "name": "Футляр для болтів",
+   "description": "<p>Футляр для болтів вміщує до 20 болтів.</p>"
+  },
+  "phbagCaseMaporSc": {
+   "name": "Футляр для карт і сувоїв",
+   "description": "<p>Футляр для карт і сувоїв вміщує до 10 аркушів паперу або 5 аркушів пергаменту.</p>"
+  },
+  "phbagChain000000": {
+   "name": "Ланцюг",
+   "description": "<p>Дією «використання» ви можете обмотати ланцюгом істоту, яка цього не бажає, у межах 5 футів від вас, якщо вона має стан &amp;Reference[Grappled], &amp;Reference[Incapacitated] або &amp;Reference[Restrained], а ви досягнете успіху в перевірці сили (атлетика) з КС 13. Якщо ланцюг сковує ноги істоти, вона має стан «скутий», доки не звільниться. Щоб вивільнитися з ланцюга, істота має дією досягти успіху в перевірці спритності (акробатика) з КС 18. Щоб розірвати ланцюг, потрібна дія й успішна перевірка сили (атлетика) з КС 20.</p>",
+   "activities": {
+    "nkqvEiPdXCyiJ9ub": {
+     "name": "Перевірка обмотування ланцюгом"
+    },
+    "9eioXCinYhuRDmOd": {
+     "name": "Перевірка втечі"
+    },
+    "Jg400eyFy9mMETQa": {
+     "name": "Перевірка розриву ланцюга"
+    }
+   }
+  },
+  "phbagChest000000": {
+   "name": "Скриня",
+   "description": "<p>Скриня вміщує речі загальним об'ємом до 12 кубічних футів.</p>"
+  },
+  "phbagClimbersKit": {
+   "name": "Набір скелелаза",
+   "description": "<p>Набір скелелаза містить шипи для взуття, рукавиці, скельні гаки й страхувальну обв'язку. Виконавши дію «використання», ви можете закріпитися за допомогою набору скелелаза; тоді ви не можете впасти більш ніж на 25 футів від точки кріплення й не можете відійти від неї більш ніж на 25 футів, не знявши кріплення бонусною дією.</p>"
+  },
+  "phbagClothesFine": {
+   "name": "Вишуканий одяг",
+   "description": "<p>Вишуканий одяг шиють із дорогих тканин і прикрашають майстерно виконаними деталями. На деякі заходи й у деякі місця пускають лише тих, хто вбраний у такий одяг.</p>"
+  },
+  "phbagClothesTrav": {
+   "name": "Дорожній одяг",
+   "description": "<p>Дорожній одяг — це міцне вбрання, розраховане на мандри в різних умовах.</p>"
+  },
+  "phbagComponentPo": {
+   "name": "Мішечок компонентів",
+   "description": "<p>Мішечок компонентів — це водонепроникний мішечок із безліччю відділень, у яких зберігаються всі матеріальні компоненти ваших заклять, що не мають вартості.</p>"
+  },
+  "phbagCostume0000": {
+   "name": "Костюм",
+   "description": "<p>Поки на вас костюм, ви маєте перевагу на всі перевірки характеристик, які робите, щоб видати себе за особу чи типаж, який цей костюм зображує.</p>"
+  },
+  "phbagCrowbar0000": {
+   "name": "Лом",
+   "description": "<p>Використання лома дає вам перевагу на перевірки сили там, де лом можна застосувати як важіль.</p>"
+  },
+  "phbagDiplomatsPa": {
+   "name": "Набір дипломата",
+   "description": "<p>Набір дипломата містить такі предмети: @UUID[Compendium.dnd5e.equipment24.Item.phbagChest000000]{скриня}, @UUID[Compendium.dnd5e.items.Item.FqFmdzIBUSxFKKfi]{вишуканий одяг}, @UUID[Compendium.dnd5e.equipment24.Item.phbagInk00000000]{чорнило}, 5 @UUID[Compendium.dnd5e.equipment24.Item.phbagInkPen00000]{пер}, @UUID[Compendium.dnd5e.equipment24.Item.phbagLamp0000000]{лампа}, 2 @UUID[Compendium.dnd5e.items.Item.5mIeX824uMklU3xq]{футляри для карт і сувоїв}, 4 @UUID[Compendium.dnd5e.equipment24.Item.phbagOil00000000]{фляги олії}, 5 аркушів @UUID[Compendium.dnd5e.equipment24.Item.phbagPaper000000]{паперу}, 5 аркушів @UUID[Compendium.dnd5e.equipment24.Item.phbagParchment00]{пергаменту}, @UUID[Compendium.dnd5e.equipment24.Item.phbagPerfume0000]{парфуми} і @UUID[Compendium.dnd5e.equipment24.Item.phbagTinderbox00]{кресало}.</p>"
+  },
+  "phbagDruidicFocu": {
+   "name": "Друїдський фокус (на вибір)",
+   "description": "<p>Друїдський фокус має вигляд одного з предметів, наведених у таблиці «Друїдські фокуси», і прикрашений різьбленням, стрічками чи розписом, щоб спрямовувати первісну магію. Друїд або рейнджер може використовувати такий предмет як фокус чаклування.</p><table><caption>Друїдські фокуси</caption><thead><tr><td>Фокус</td><td>Вага</td><td>Ціна</td></tr></thead><tbody><tr><td>@UUID[Compendium.dnd5e.equipment24.Item.phbdfcSprigofmis]{Гілочка омели}</td><td>—</td><td>1 ЗМ</td></tr><tr><td>@UUID[Compendium.dnd5e.equipment24.Item.phbdfcWoodenstaf]{Дерев'яний посох} (він же @UUID[Compendium.dnd5e.equipment24.Item.phbwepQuartersta]{бойовий посох})</td><td>4 фн</td><td>5 ЗМ</td></tr><tr><td>@UUID[Compendium.dnd5e.equipment24.Item.phbdfcYewwand000]{Тисова паличка}</td><td>1 фн</td><td>10 ЗМ</td></tr></tbody></table>"
+  },
+  "phbagDungeoneers": {
+   "name": "Набір дослідника підземель",
+   "description": "<p>Набір дослідника підземель містить такі предмети: @UUID[Compendium.dnd5e.equipment24.Item.phbagBackpack000]{рюкзак}, @UUID[Compendium.dnd5e.equipment24.Item.phbagCaltrops000]{залізні колючки}, @UUID[Compendium.dnd5e.equipment24.Item.phbagCrowbar0000]{лом}, 2 фляги @UUID[Compendium.dnd5e.equipment24.Item.phbagOil00000000]{олії}, @UUID[Compendium.dnd5e.equipment24.Item.phbagRations0000]{сухий пайок} на 10 днів, @UUID[Compendium.dnd5e.equipment24.Item.phbagRope0000000]{мотузка}, @UUID[Compendium.dnd5e.equipment24.Item.phbagTinderbox00]{кресало}, 10 @UUID[Compendium.dnd5e.equipment24.Item.phbagTorch000000]{смолоскипів} і @UUID[Compendium.dnd5e.equipment24.Item.phbagWaterskin00]{бурдюк}.</p>"
+  },
+  "phbagEntertainer": {
+   "name": "Набір артиста",
+   "description": "<p>Набір артиста містить такі предмети: @UUID[Compendium.dnd5e.equipment24.Item.phbagBackpack000]{рюкзак}, @UUID[Compendium.dnd5e.equipment24.Item.phbagBedroll0000]{спальник}, @UUID[Compendium.dnd5e.equipment24.Item.phbagBell0000000]{дзвіночок}, @UUID[Compendium.dnd5e.items.Item.UkWdyJYQTfVX2cJW]{спрямований ліхтар}, 3 @UUID[Compendium.dnd5e.equipment24.Item.phbagCostume0000]{костюми}, @UUID[Compendium.dnd5e.equipment24.Item.phbagMirror00000]{дзеркало}, 8 фляг @UUID[Compendium.dnd5e.equipment24.Item.phbagOil00000000]{олії}, @UUID[Compendium.dnd5e.equipment24.Item.phbagRations0000]{сухий пайок} на 9 днів, @UUID[Compendium.dnd5e.equipment24.Item.phbagTinderbox00]{кресало} і @UUID[Compendium.dnd5e.equipment24.Item.phbagWaterskin00]{бурдюк}.</p>"
+  },
+  "phbagExplorersPa": {
+   "name": "Набір мандрівника",
+   "description": "<p>Набір мандрівника містить такі предмети: @UUID[Compendium.dnd5e.equipment24.Item.phbagBackpack000]{рюкзак}, @UUID[Compendium.dnd5e.equipment24.Item.phbagBedroll0000]{спальник}, 2 фляги @UUID[Compendium.dnd5e.equipment24.Item.phbagOil00000000]{олії}, @UUID[Compendium.dnd5e.equipment24.Item.phbagRations0000]{сухий пайок} на 10 днів, @UUID[Compendium.dnd5e.equipment24.Item.phbagRope0000000]{мотузка}, @UUID[Compendium.dnd5e.equipment24.Item.phbagTinderbox00]{кресало}, 10 @UUID[Compendium.dnd5e.equipment24.Item.phbagTorch000000]{смолоскипів} і @UUID[Compendium.dnd5e.equipment24.Item.phbagWaterskin00]{бурдюк}.</p>"
+  },
+  "phbagFlask000000": {
+   "name": "Фляга",
+   "description": "<p>Фляга вміщує до 1 пінти.</p>"
+  },
+  "phbagGrapplingHo": {
+   "name": "Абордажний гак",
+   "description": "<p>Виконавши дію «використання», ви можете закинути абордажний гак на поручні, виступ або інший зачіп у межах 50 футів від себе; гак зачепиться, якщо ви досягнете успіху в перевірці спритності (Акробатика) з КС 13. Якщо ви прив'язали до гака мотузку, то потім зможете по ній вилізти.</p>",
+   "activities": {
+    "X7mlPFWw8g4zsAmB": {
+     "name": "Метання"
+    }
+   }
+  },
+  "phbagHealersKit0": {
+   "name": "Набір цілителя",
+   "description": "<p>Набір цілителя розрахований на десять використань. Дією «використання» ви можете витратити одне з них, щоб стабілізувати непритомну істоту, яка має 0 пунктів здоров'я, без перевірки мудрості (медицина).</p>",
+   "activities": {
+    "bsWqOT06BB3Vb2hg": {
+     "name": "Стабілізація"
+    }
+   }
+  },
+  "phbagHolySymbolV": {
+   "name": "Священний символ (на вибір)",
+   "description": "<p>Священний символ має вигляд одного з предметів, наведених у таблиці «Священні символи», і прикрашений самоцвітами чи розписом, щоб спрямовувати божественну магію. Жрець або паладин може використовувати священний символ як фокус чаклування.</p><p>У таблиці вказано, чи треба священний символ тримати в руці, носити на собі, чи його зображують на тканині (наприклад, на табарді чи знамені) або на щиті.</p><table><caption>Священні символи</caption><thead><tr><td>Символ</td><td>Вага</td><td>Ціна</td></tr></thead><tbody><tr><td>@UUID[Compendium.dnd5e.equipment24.Item.phbhsyAmuletworn]{Амулет} (носять на собі або тримають у руці)</td><td>1 фн</td><td>5 ЗМ</td></tr><tr><td>@UUID[Compendium.dnd5e.equipment24.Item.phbhsyEmblemborn]{Емблема} (зображують на тканині або щиті)</td><td>—</td><td>5 ЗМ</td></tr><tr><td>@UUID[Compendium.dnd5e.equipment24.Item.phbhsyReliquaryh]{Реліквіарій} (тримають у руці)</td><td>2 фн</td><td>5 ЗМ</td></tr></tbody></table>"
+  },
+  "phbagHolyWater00": {
+   "name": "Свята вода",
+   "description": "<p>Коли ви виконуєте дію «атака», ви можете замінити одну зі своїх атак кидком фляги святої води. Оберіть ціль — одну істоту в полі вашого зору в межах 20 футів від вас. Якщо ціль — погань або невмерлий, вона має досягти успіху в рятівному кидку спритності (КС 8 + ваш модифікатор спритності + ваш бонус володіння), інакше отримує 2d8 ушкоджень сяйвом.</p>",
+   "activities": {
+    "ArV3jMOIvfj5c5y9": {
+     "name": "Метання"
+    }
+   }
+  },
+  "phbagHuntingTrap": {
+   "name": "Капкан",
+   "description": "<p>Дією «використання» ви можете встановити капкан — зубчасте сталеве кільце, що змикається, коли істота наступає на натискну пластину в його центрі. Капкан прикріплюють важким ланцюгом до нерухомого предмета, як-от дерева чи вбитого в землю кілка. Істота, яка наступила на пластину, має досягти успіху в рятівному кидку спритності з КС 13, інакше отримує 1d4 ушкоджень проколюванням, а її швидкість до початку її наступного ходу зменшується до 0. Надалі, доки істота не вирветься з капкана, вона може переміщуватися лише в межах довжини ланцюга (зазвичай 3 фути). Істота може своєю дією зробити перевірку сили (атлетика) з КС 13; у разі успіху вона звільняє себе або іншу істоту в межах своєї досяжності. Кожна невдала перевірка завдає істоті в капкані ушкодження [[/damage 1 type=piercing]].</p>",
+   "effects": {
+    "9jl46RZ5GOjs9QlJ": {
+     "name": "У капкані"
+    }
+   },
+   "activities": {
+    "JjJCLmn9qZmCzlxX": {
+     "name": "Втеча"
+    }
+   }
+  },
+  "phbagInk00000000": {
+   "name": "Чорнило",
+   "description": "<p>Чорнило продається в пляшечці на 1 унцію, якої вистачає приблизно на 500 сторінок тексту.</p>"
+  },
+  "phbagInkPen00000": {
+   "name": "Перо",
+   "description": "<p>Пером, умоченим у чорнило, пишуть або малюють.</p>"
+  },
+  "phbagJug00000000": {
+   "name": "Глек",
+   "description": "<p>Глек вміщує до 1 галона.</p>"
+  },
+  "phbagLadder00000": {
+   "name": "Драбина",
+   "description": "<p>Драбина має висоту 10 футів. Переміщення драбиною вгору чи вниз вважається лазінням.</p>"
+  },
+  "phbagLamp0000000": {
+   "name": "Лампа",
+   "description": "<p>Лампа спалює @UUID[Compendium.dnd5e.equipment24.Item.phbagOil00000000]{олію} як паливо й дає яскраве світло в радіусі 15 футів і тьмяне світло ще на 30 футів далі.</p>",
+   "activities": {
+    "khBeGXY2PYjIvbvA": {
+     "name": "Запалювання"
+    }
+   }
+  },
+  "phbagLanternBull": {
+   "name": "Спрямований ліхтар",
+   "description": "<p>Спрямований ліхтар спалює олію як паливо й дає яскраве світло конусом 60 футів і тьмяне світло ще на 60 футів далі.</p>",
+   "activities": {
+    "YuK3Zl78vcfJq0Gd": {
+     "name": "Запалювання"
+    }
+   }
+  },
+  "phbagLanternHood": {
+   "name": "Ліхтар із заслінкою",
+   "description": "<p>Ліхтар із заслінкою спалює олію як паливо й дає яскраве світло в радіусі 30 футів і тьмяне світло ще на 30 футів далі. Бонусною дією ви можете опустити заслінку, зменшивши світло до тьмяного в радіусі 5 футів, або знову її підняти.</p>",
+   "activities": {
+    "IU6trhDShBQzMABE": {
+     "name": "Запалювання"
+    }
+   }
+  },
+  "phbagLock0000000": {
+   "name": "Замок",
+   "description": "<p>До замка додається ключ. Без ключа істота може відімкнути цей замок за допомогою @UUID[Compendium.dnd5e.equipment24.Item.phbtulThievesToo]{злодійських інструментів}, досягнувши успіху в перевірці [[/tool thief dex 15]].</p>"
+  },
+  "phbagMagnifyingG": {
+   "name": "Збільшувальне скло",
+   "description": "<p>Збільшувальне скло дає перевагу на будь-яку перевірку характеристики, яку роблять, щоб оцінити чи роздивитися предмет із дрібними деталями. Щоб розпалити вогонь за допомогою збільшувального скла, потрібні світло, не слабше за сонячне, трут і близько 5 хвилин часу.</p>"
+  },
+  "phbagManacles000": {
+   "name": "Кайданки",
+   "description": "<p>Дією «використання» ви можете закувати в кайданки малу або середню істоту, яка цього не бажає, у межах 5 футів від вас, якщо вона має стан &amp;Reference[Grappled], &amp;Reference[Incapacitated] або &amp;Reference[Restrained], а ви досягнете успіху в перевірці спритності (спритність рук) з КС 13. Закута істота має перешкоду на кидки атаки, а якщо кайданки прикуто до нерухомо закріпленого ланцюга чи гака, вона також має стан «скутий». Щоб вивільнитися з кайданків, потрібна дія й успішна перевірка спритності (спритність рук) з КС 20. Щоб розірвати їх, потрібна дія й успішна перевірка сили (атлетика) з КС 25.</p><p>До кожних кайданків додається ключ. Без ключа істота може відімкнути замок кайданків злодійськими інструментами, досягнувши успіху в перевірці [[/tool thief dex 15]].</p>",
+   "effects": {
+    "hKJK8c3uwhFNdn5m": {
+     "name": "У кайданках"
+    }
+   },
+   "activities": {
+    "LPW3NsIFCn3pYMjY": {
+     "name": "Сковування"
+    },
+    "IpcLYRMUOUk7dKpE": {
+     "name": "Перевірка втечі"
+    },
+    "HStudlka63uekHM2": {
+     "name": "Перевірка розриву"
+    }
+   }
+  },
+  "phbagMap00000000": {
+   "name": "Карта",
+   "description": "<p>Якщо ви звіряєтеся з точною картою, ви отримуєте бонус +5 до перевірок мудрості (виживання), які робите, щоб знайти дорогу в місцевості, зображеній на ній.</p>"
+  },
+  "phbagMirror00000": {
+   "name": "Дзеркало",
+   "description": "<p>Ручне сталеве дзеркало стане в пригоді не лише для догляду за зовнішністю, а й щоб зазирнути за ріг чи подати сигнал відбитим світлом.</p>"
+  },
+  "phbagNet00000000": {
+   "name": "Сіть",
+   "description": "<p>Коли ви виконуєте дію «атака», ви можете замінити одну зі своїх атак кидком сіті. Ціллю стає істота в межах 15 футів від вас, яку ви бачите. Ціль має досягти успіху в рятівному кидку спритності (КС 8 + ваш модифікатор спритності + ваш бонус володіння), інакше отримує стан &amp;Reference[Restrained], доки не вивільниться. Ціль величезного або більшого розміру автоматично досягає успіху.</p><p>Щоб вивільнитися, ціль або істота в межах 5 футів від неї мусить дією зробити перевірку [[/skill ath 10]]; у разі успіху скута істота звільняється. Знищення сіті (КЗ 10; 5 ПЗ; імунітет до ушкоджень дробленням, отрутою й психікою) теж звільняє ціль і завершує ефект.</p>",
+   "effects": {
+    "67ofG0FVqrrkAHKa": {
+     "name": "Заплутаний у сіті"
+    }
+   }
+  },
+  "phbagOil00000000": {
+   "name": "Олія",
+   "description": "<p>Олією можна облити істоту, об'єкт або ділянку чи використати її як пальне — докладніше нижче.</p><p><strong>Обливання істоти чи об'єкта.</strong> Коли ви виконуєте дію «Атака», ви можете замінити одну зі своїх атак кидком фляги з олією. Виберіть ціллю одну істоту або об'єкт у межах 20 футів від себе. Ціль має успішно зробити рятівний кидок спритності (КС 8 + ваш модифікатор спритності + ваш бонус володіння), інакше її буде облито олією. Якщо ціль зазнає ушкоджень вогнем, перш ніж олія висохне (через 1 хвилину), палаюча олія завдає їй додаткових ушкоджень: [[/damage 5 type=fire]].</p><p><strong>Обливання ділянки.</strong> Ви можете виконати дію «Використання», щоб вилити флягу олії на рівну поверхню й укрити нею квадратну ділянку зі стороною 5 футів у межах 5 футів від себе. Підпалена олія горить до кінця того ходу, що настає через 2 раунди після підпалу (тобто 12 секунд), і завдає 5 ушкоджень вогнем кожній істоті, яка заходить на цю ділянку або завершує на ній свій хід. Істота може зазнати цих ушкоджень лише раз за хід.</p><p><strong>Пальне.</strong> Олія слугує пальним для ламп і ліхтарів. Запалена в лампі чи ліхтарі, фляга олії горить 6 годин. Горіти всі 6 годин поспіль вона не мусить: ви можете загасити олію (дією «Використання») і знову її запалити — і так доти, доки вона не прогорить загалом 6 годин.</p>",
+   "activities": {
+    "FoeoumkYcnAsGCRo": {
+     "name": "Метання"
+    },
+    "mDj3jtAY6ICmi1ZL": {
+     "name": "Обливання ділянки"
+    }
+   }
+  },
+  "phbagPaper000000": {
+   "name": "Папір",
+   "description": "<p>На одному аркуші паперу вміщується близько 250 рукописних слів.</p>"
+  },
+  "phbagParchment00": {
+   "name": "Пергамент",
+   "description": "<p>На одному аркуші пергаменту вміщується близько 250 рукописних слів.</p>"
+  },
+  "phbagPerfume0000": {
+   "name": "Парфуми",
+   "description": "<p>Парфуми продаються у флаконі на 4 унції. Протягом 1 години після того, як ви нанесете парфуми на себе, ви маєте перевагу на перевірки харизми (переконливість), які робите, щоб вплинути на байдужого гуманоїда в межах 5 футів від вас.</p>"
+  },
+  "phbagPoisonBasic": {
+   "name": "Проста отрута",
+   "description": "<p>Бонусною дією ви можете використати флакон простої отрути, щоб змастити нею одну зброю або до трьох боєприпасів. Істота, яка зазнає ушкоджень проколюванням або розсіченням від отруєної зброї чи боєприпасу, додатково зазнає 1d4 ушкоджень отрутою. Нанесена отрута зберігає силу 1 хвилину або доки не завдасть своїх ушкоджень — залежно від того, що настане раніше.</p><section id=\"secret-YwO5GX35V4XweNWL\" class=\"secret\"><p><strong>Примітка Foundry</strong></p><p>Цей предмет містить кидок ушкоджень отрутою.</p></section>"
+  },
+  "phbagPole0000000": {
+   "name": "Жердина",
+   "description": "<p>Жердина має довжину 10 футів. Нею можна торкнутися чогось на відстані до 10 футів. Якщо під час стрибка у висоту чи в довжину вам треба зробити перевірку сили (атлетика), ви можете відштовхнутися жердиною й отримати перевагу на цю перевірку.</p>"
+  },
+  "phbagPotIron0000": {
+   "name": "Залізний казанок",
+   "description": "<p>Залізний казанок вміщує до 1 галона.</p>"
+  },
+  "phbagPotionofHea": {
+   "name": "Зілля зцілення",
+   "description": "<p>Це зілля — магічний предмет. Бонусною дією ви можете випити його або напоїти ним іншу істоту в межах 5 футів від себе. Істота, яка вип'є магічну червону рідину з цього флакона, відновлює 2d4 + 2 пункти здоров'я.</p>"
+  },
+  "phbagPouch000000": {
+   "name": "Мішечок",
+   "description": "<p>Мішечок вміщує до 6 фунтів речей загальним об'ємом до п'ятої частини кубічного фута.</p>"
+  },
+  "phbagPriestsPack": {
+   "name": "Набір священника",
+   "description": "<p>Набір священника містить такі предмети: @UUID[Compendium.dnd5e.equipment24.Item.phbagBackpack000]{рюкзак}, @UUID[Compendium.dnd5e.equipment24.Item.phbagBlanket0000]{ковдра}, @UUID[Compendium.dnd5e.equipment24.Item.phbagHolyWater00]{свята вода}, @UUID[Compendium.dnd5e.equipment24.Item.phbagLamp0000000]{лампа}, @UUID[Compendium.dnd5e.equipment24.Item.phbagRations0000]{сухий пайок} на 7 днів, @UUID[Compendium.dnd5e.equipment24.Item.phbagRobe0000000]{мантія} і @UUID[Compendium.dnd5e.equipment24.Item.phbagTinderbox00]{кресало}.</p>"
+  },
+  "phbagQuiver00000": {
+   "name": "Сагайдак",
+   "description": "<p>Сагайдак вміщує до 20 стріл.</p>"
+  },
+  "phbagRamPortable": {
+   "name": "Переносний таран",
+   "description": "<p>Переносним тараном можна вибивати двері. Коли ви це робите, ви отримуєте бонус +4 до перевірки сили. Ще один персонаж може допомагати вам із тараном, що дає вам перевагу на цю перевірку.</p>"
+  },
+  "phbagRations0000": {
+   "name": "Сухий пайок",
+   "description": "<p>Сухий пайок — це їжа, придатна для подорожей: в'ялене м'ясо, сушені фрукти, галети й горіхи. Чим небезпечно залишитися без їжі, див. у статті &amp;Reference[Malnutrition] глосарію правил.</p>",
+   "activities": {
+    "4X6N0AqFNGMxfbeA": {
+     "name": "Споживання"
+    }
+   }
+  },
+  "phbagRobe0000000": {
+   "name": "Мантія",
+   "description": "<p>Мантія має професійне чи церемоніальне значення. На деякі заходи й у деякі місця пускають лише тих, хто вбраний у мантію певних кольорів або з певними символами.</p>"
+  },
+  "phbagRope0000000": {
+   "name": "Мотузка",
+   "description": "<p>Дією «Використання» ви можете зав'язати на мотузці вузол, якщо успішно пройдете перевірку спритності (Спритність рук) КС 10. Мотузку можна розірвати успішною перевіркою сили (Атлетика) КС 20.</p><p>Зв'язати мотузкою істоту, яка цього не хоче, можна лише тоді, коли вона має стан &amp;Reference[Grappled], &amp;Reference[Incapacitated] або &amp;Reference[Restrained]. Якщо істоті зв'язано ноги, вона має стан «Скутий», доки не звільниться. Щоб вивільнитися з мотузки, істота має витратити дію й успішно пройти перевірку спритності (Акробатика) КС 15.</p>",
+   "activities": {
+    "Y0LvyxjfVHNbp4CG": {
+     "name": "Зав'язування вузла"
+    },
+    "rYGOWDRcT5jBKvzq": {
+     "name": "Розрив мотузки"
+    },
+    "5q6tX1T7ONDvgJiA": {
+     "name": "Перевірка втечі"
+    }
+   }
+  },
+  "phbagSack0000000": {
+   "name": "Мішок",
+   "description": "<p>Мішок вміщує до 30 фунтів речей загальним об'ємом до 1 кубічного фута.</p>"
+  },
+  "phbagScholarsPac": {
+   "name": "Набір ученого",
+   "description": "<p>Набір ученого містить такі предмети: @UUID[Compendium.dnd5e.equipment24.Item.phbagBackpack000]{рюкзак}, @UUID[Compendium.dnd5e.equipment24.Item.phbagBook0000000]{книга}, @UUID[Compendium.dnd5e.equipment24.Item.phbagInk00000000]{чорнило}, @UUID[Compendium.dnd5e.equipment24.Item.phbagInkPen00000]{перо}, @UUID[Compendium.dnd5e.equipment24.Item.phbagLamp0000000]{лампа}, 10 фляг @UUID[Compendium.dnd5e.equipment24.Item.phbagOil00000000]{олії}, 10 аркушів @UUID[Compendium.dnd5e.equipment24.Item.phbagParchment00]{пергаменту} і @UUID[Compendium.dnd5e.equipment24.Item.phbagTinderbox00]{кресало}.</p>"
+  },
+  "phbagShovel00000": {
+   "name": "Лопата",
+   "description": "<p>За 1 годину роботи лопатою ви можете викопати в ґрунті чи схожому матеріалі яму зі сторонами по 5 футів.</p>"
+  },
+  "phbagSignalWhist": {
+   "name": "Сигнальний свисток",
+   "description": "<p>Якщо ви свистите в сигнальний свисток, виконавши дію «використання», його звук чутно на відстані до 600 футів.</p>",
+   "activities": {
+    "xBb5IRSNGtnimaeF": {
+     "name": "Свист"
+    }
+   }
+  },
+  "phbagSpellScroll": {
+   "name": "Сувій закляття 1-го рівня",
+   "description": "<p>@UUID[Compendium.dnd5e.equipment24.Item.phbagCantripScro]{Сувій замовляння} чи <em>сувій закляття 1-го рівня</em> — це магічний предмет зі словами замовляння чи закляття 1-го рівня відповідно; яке саме закляття записано, вирішує творець сувою. Якщо закляття є в списку заклять вашого класу, ви можете прочитати сувій і накласти це закляття за звичайний для нього час накладання, не надаючи жодних матеріальних компонентів.</p><p>Якщо закляття потребує рятівного кидка чи кидка атаки, КС рятівного кидка цього закляття — 13, а бонус атаки — +5. Щойно закляття накладено, сувій розсипається на порох.</p>"
+  },
+  "phbagSpikesIron0": {
+   "name": "Залізні кілки",
+   "description": "<p>Залізні кілки продаються зв'язками по десять штук. Дією «використання» ви можете тупим предметом, як-от легким молотом, забити кілок у дерево, землю чи схожий матеріал. Так можна заклинити двері або прив'язати до кілка мотузку чи ланцюг.</p>"
+  },
+  "phbagSpyglass100": {
+   "name": "Підзорна труба",
+   "description": "<p>Предмети, на які ви дивитеся в підзорну трубу, здаються вдвічі більшими.</p>"
+  },
+  "phbagString00000": {
+   "name": "Бечівка",
+   "description": "<p>Бечівка має довжину 10 футів. Дією «використання» ви можете зав'язати на ній вузол.</p>"
+  },
+  "phbagTent0000000": {
+   "name": "Намет",
+   "description": "<p>У наметі можуть спати до двох малих або середніх істот.</p>"
+  },
+  "phbagTinderbox00": {
+   "name": "Кресало",
+   "description": "<p>Кресало — це невелика коробочка з кременем, кресивом і трутом (зазвичай це суха тканина, просочена легкою олією), якими розпалюють вогонь. Щоб запалити ним свічку, лампу, ліхтар або смолоскип — чи будь-що інше з відкритим паливом, — потрібна бонусна дія. Розпалити будь-який інший вогонь можна за 1 хвилину.</p>",
+   "activities": {
+    "lshQ6ZeI69B0aRpu": {
+     "name": "Запалювання"
+    }
+   }
+  },
+  "phbagTorch000000": {
+   "name": "Смолоскип",
+   "description": "<p>Смолоскип горить 1 годину й дає яскраве світло в радіусі 20 футів і тьмяне світло ще на 20 футів далі. Коли ви виконуєте дію «Атака», ви можете атакувати смолоскипом, використовуючи його як просту зброю ближнього бою. У разі влучання ціль зазнає 1 ушкодження вогнем.</p>"
+  },
+  "phbagVial0000000": {
+   "name": "Флакон",
+   "description": "<p>Флакон вміщує до 4 унцій.</p>"
+  },
+  "phbagWaterskin00": {
+   "name": "Бурдюк",
+   "description": "<p>Бурдюк вміщує до 4 пінт. Якщо ви не п'єте достатньо води, вам загрожує &amp;Reference[dehydration].</p>"
+  },
+  "phbamoArrows0000": {
+   "name": "Стріли",
+   "description": "<p><em><strong>Зберігання:</strong> @UUID[Compendium.dnd5e.equipment24.Item.phbagQuiver00000]{сагайдак}</em></p><p>@UUID[Compendium.dnd5e.equipment24.Item.phbagAmmunitionV]{Боєприпаси} потрібні для зброї з властивістю «Боєприпаси». В описі кожної зброї вказано, який тип боєприпасів вона використовує. У таблиці «Боєприпаси» наведено різні типи боєприпасів і кількість, яку ви отримуєте за одну покупку. Також у таблиці вказано, у чому зазвичай зберігають кожен тип; тару для зберігання треба купувати окремо.</p>"
+  },
+  "phbamoBolts00000": {
+   "name": "Болти",
+   "description": "<p><em><strong>Зберігання:</strong> @UUID[Compendium.dnd5e.equipment24.Item.phbagCaseCrossbo]{футляр для болтів}</em></p><p>@UUID[Compendium.dnd5e.equipment24.Item.phbagAmmunitionV]{Боєприпаси} потрібні для зброї з властивістю «Боєприпаси». В описі кожної зброї вказано, який тип боєприпасів вона використовує. У таблиці «Боєприпаси» наведено різні типи боєприпасів і кількість, яку ви отримуєте за одну покупку. Також у таблиці вказано, у чому зазвичай зберігають кожен тип; тару для зберігання треба купувати окремо.</p>"
+  },
+  "phbamoBulletsFir": {
+   "name": "Кулі для вогнепальної зброї",
+   "description": "<p><em><strong>Зберігання:</strong> @UUID[Compendium.dnd5e.equipment24.Item.phbagPouch000000]{мішечок}</em></p><p>@UUID[Compendium.dnd5e.equipment24.Item.phbagAmmunitionV]{Боєприпаси} потрібні для зброї з властивістю «Боєприпаси». В описі кожної зброї вказано, який тип боєприпасів вона використовує. У таблиці «Боєприпаси» наведено різні типи боєприпасів і кількість, яку ви отримуєте за одну покупку. Також у таблиці вказано, у чому зазвичай зберігають кожен тип; тару для зберігання треба купувати окремо.</p>"
+  },
+  "phbamoBulletsSli": {
+   "name": "Кулі для пращі",
+   "description": "<p><em><strong>Зберігання:</strong> @UUID[Compendium.dnd5e.equipment24.Item.phbagPouch000000]{мішечок}</em></p><p>@UUID[Compendium.dnd5e.equipment24.Item.phbagAmmunitionV]{Боєприпаси} потрібні для зброї з властивістю «Боєприпаси». В описі кожної зброї вказано, який тип боєприпасів вона використовує. У таблиці «Боєприпаси» наведено різні типи боєприпасів і кількість, яку ви отримуєте за одну покупку. Також у таблиці вказано, у чому зазвичай зберігають кожен тип; тару для зберігання треба купувати окремо.</p>"
+  },
+  "phbamoNeedles000": {
+   "name": "Голки",
+   "description": "<p><em><strong>Зберігання:</strong> @UUID[Compendium.dnd5e.equipment24.Item.phbagPouch000000]{мішечок}</em></p><p>@UUID[Compendium.dnd5e.equipment24.Item.phbagAmmunitionV]{Боєприпаси} потрібні для зброї з властивістю «Боєприпаси». В описі кожної зброї вказано, який тип боєприпасів вона використовує. У таблиці «Боєприпаси» наведено різні типи боєприпасів і кількість, яку ви отримуєте за одну покупку. Також у таблиці вказано, у чому зазвичай зберігають кожен тип; тару для зберігання треба купувати окремо.</p>"
+  },
+  "phbdfcSprigofmis": {
+   "name": "Гілочка омели",
+   "description": "<p>@UUID[Compendium.dnd5e.equipment24.Item.phbagDruidicFocu]{Друїдський фокус} має одну з форм, наведених у таблиці «Друїдські фокуси»; його вирізьблюють, перев'язують стрічкою або розписують, щоб спрямовувати первісну магію. Друїд або рейнджер може використовувати такий предмет як фокус чаклування.</p>"
+  },
+  "phbdfcWoodenstaf": {
+   "name": "Дерев'яний посох",
+   "description": "<p>@UUID[Compendium.dnd5e.equipment24.Item.phbagDruidicFocu]{Друїдський фокус} має одну з форм, наведених у таблиці «Друїдські фокуси»; його вирізьблюють, перев'язують стрічкою або розписують, щоб спрямовувати первісну магію. Друїд або рейнджер може використовувати такий предмет як фокус чаклування.</p><p>Цей предмет також можна використовувати як @UUID[Compendium.dnd5e.equipment24.Item.phbwepQuartersta]{бойовий посох}.</p><section class=\"secret\" id=\"secret-XEbhgCaozZsnw6QT\"><p><strong>Примітка Foundry</strong></p><p>Цьому предмету додано властивості бойового посоха.</p></section>"
+  },
+  "phbdfcYewwand000": {
+   "name": "Тисова паличка",
+   "description": "<p>@UUID[Compendium.dnd5e.equipment24.Item.phbagDruidicFocu]{Друїдський фокус} має одну з форм, наведених у таблиці «Друїдські фокуси»; його вирізьблюють, перев'язують стрічкою або розписують, щоб спрямовувати первісну магію. Друїд або рейнджер може використовувати такий предмет як фокус чаклування.</p>"
+  },
+  "phbhsyAmuletworn": {
+   "name": "Амулет",
+   "description": "<p><em><strong>Умова використання: </strong>носити на собі або тримати в руці</em></p><p>@UUID[Compendium.dnd5e.equipment24.Item.phbagHolySymbolV]{Священний символ} має одну з форм, наведених у таблиці «Священні символи»; його оздоблюють самоцвітами або розписують, щоб спрямовувати божественну магію. Жрець або паладин може використовувати священний символ як фокус чаклування.</p>"
+  },
+  "phbhsyEmblemborn": {
+   "name": "Емблема",
+   "description": "<p><em><strong>Умова використання: </strong>нанести на тканину або щит</em></p><p>@UUID[Compendium.dnd5e.equipment24.Item.phbagHolySymbolV]{Священний символ} має одну з форм, наведених у таблиці «Священні символи»; його оздоблюють самоцвітами або розписують, щоб спрямовувати божественну магію. Жрець або паладин може використовувати священний символ як фокус чаклування.</p>"
+  },
+  "phbhsyReliquaryh": {
+   "name": "Реліквіарій",
+   "description": "<p><em><strong>Умова використання: </strong>тримати в руці</em></p><p>@UUID[Compendium.dnd5e.equipment24.Item.phbagHolySymbolV]{Священний символ} має одну з форм, наведених у таблиці «Священні символи»; його оздоблюють самоцвітами або розписують, щоб спрямовувати божественну магію. Жрець або паладин може використовувати священний символ як фокус чаклування.</p>"
+  },
+  "phiPN9UzkXk3i5xh": {
+   "name": "Книга",
+   "description": "<p>Книга містить художній або нехудожній текст. Якщо ви звіряєтеся з достовірною нехудожньою книгою на певну тему, ви отримуєте бонус +5 до перевірок інтелекту (аркана, історія, природа чи релігія), які робите щодо цієї теми.</p>"
+  },
+  "pjxpIVbJEfOvM240": {
+   "name": "Вишуканий одяг",
+   "description": "<p>Комплект одягу, створений для того, щоб бути дорогим — і щоб це було видно.</p>"
+  },
+  "q6nVEb4XnTWxqA81": {
+   "name": "Олія",
+   "description": "<p>Олією можна облити істоту, об'єкт або ділянку чи використати її як пальне — докладніше нижче.</p><p><strong>Обливання істоти чи об'єкта.</strong> Коли ви виконуєте дію «Атака», ви можете замінити одну зі своїх атак кидком фляги з олією. Виберіть ціллю одну істоту або об'єкт у межах 20 футів від себе. Ціль має успішно зробити рятівний кидок спритності (КС 8 + ваш модифікатор спритності + ваш бонус володіння), інакше її буде облито олією. Якщо ціль зазнає ушкоджень вогнем, перш ніж олія висохне (через 1 хвилину), палаюча олія завдає їй додаткових ушкоджень: [[/damage 5 type=fire]].</p><p><strong>Обливання ділянки.</strong> Ви можете виконати дію «Використання», щоб вилити флягу олії на рівну поверхню й укрити нею квадратну ділянку зі стороною 5 футів у межах 5 футів від себе. Підпалена олія горить до кінця того ходу, що настає через 2 раунди після підпалу (тобто 12 секунд), і завдає 5 ушкоджень вогнем кожній істоті, яка заходить на цю ділянку або завершує на ній свій хід. Істота може зазнати цих ушкоджень лише раз за хід.</p><p><strong>Пальне.</strong> Олія слугує пальним для ламп і ліхтарів. Запалена в лампі чи ліхтарі, фляга олії горить 6 годин. Горіти всі 6 годин поспіль вона не мусить: ви можете загасити олію (дією «Використання») і знову її запалити — і так доти, доки вона не прогорить загалом 6 годин.</p>",
+   "activities": {
+    "FoeoumkYcnAsGCRo": {
+     "name": "Метання"
+    },
+    "mDj3jtAY6ICmi1ZL": {
+     "name": "Обливання ділянки"
+    }
+   }
+  },
+  "rIuY5ZDJh6ctfUwG": {
+   "name": "Кресало",
+   "description": "<p>Кресало — це невелика коробочка з кременем, кресивом і трутом (зазвичай це суха тканина, просочена легкою олією), якими розпалюють вогонь. Щоб запалити ним свічку, лампу, ліхтар або смолоскип — чи будь-що інше з відкритим паливом, — потрібна бонусна дія. Розпалити будь-який інший вогонь можна за 1 хвилину.</p>",
+   "activities": {
+    "lshQ6ZeI69B0aRpu": {
+     "name": "Запалювання"
+    }
+   }
+  },
+  "rZATMqE6y9uD3uzz": {
+   "name": "Папір",
+   "description": "<p>На одному аркуші паперу вміщується близько 250 рукописних слів.</p>"
+  },
+  "rvz6gQc3OcOMgIQz": {
+   "name": "Лом",
+   "description": "<p>Використання лома дає вам перевагу на перевірки сили там, де лом можна застосувати як важіль.</p>"
+  },
+  "rwITntQ6OAy0neX8": {
+   "name": "Олія",
+   "description": "<p>Олією можна облити істоту, об'єкт або ділянку чи використати її як пальне — докладніше нижче.</p><p><strong>Обливання істоти чи об'єкта.</strong> Коли ви виконуєте дію «Атака», ви можете замінити одну зі своїх атак кидком фляги з олією. Виберіть ціллю одну істоту або об'єкт у межах 20 футів від себе. Ціль має успішно зробити рятівний кидок спритності (КС 8 + ваш модифікатор спритності + ваш бонус володіння), інакше її буде облито олією. Якщо ціль зазнає ушкоджень вогнем, перш ніж олія висохне (через 1 хвилину), палаюча олія завдає їй додаткових ушкоджень: [[/damage 5 type=fire]].</p><p><strong>Обливання ділянки.</strong> Ви можете виконати дію «Використання», щоб вилити флягу олії на рівну поверхню й укрити нею квадратну ділянку зі стороною 5 футів у межах 5 футів від себе. Підпалена олія горить до кінця того ходу, що настає через 2 раунди після підпалу (тобто 12 секунд), і завдає 5 ушкоджень вогнем кожній істоті, яка заходить на цю ділянку або завершує на ній свій хід. Істота може зазнати цих ушкоджень лише раз за хід.</p><p><strong>Пальне.</strong> Олія слугує пальним для ламп і ліхтарів. Запалена в лампі чи ліхтарі, фляга олії горить 6 годин. Горіти всі 6 годин поспіль вона не мусить: ви можете загасити олію (дією «Використання») і знову її запалити — і так доти, доки вона не прогорить загалом 6 годин.</p>",
+   "activities": {
+    "FoeoumkYcnAsGCRo": {
+     "name": "Метання"
+    },
+    "mDj3jtAY6ICmi1ZL": {
+     "name": "Обливання ділянки"
+    }
+   }
+  },
+  "ts2DfyhdfsR092Td": {
+   "name": "Свічка",
+   "description": "<p>Запалена свічка протягом 1 години випромінює яскраве світло в радіусі 5 футів і тьмяне світло ще на 5 футів.</p>",
+   "activities": {
+    "8kldn9CuzuAz7dVb": {
+     "name": "Запалювання"
+    }
+   }
+  },
+  "uBvsyY44RP4LJLzp": {
+   "name": "Перо",
+   "description": "<p>Пером, умоченим у чорнило, пишуть або малюють.</p>"
+  },
+  "vi0j4PYnO596a2L1": {
+   "name": "Чорнило",
+   "description": "<p>Чорнило продається в пляшечці на 1 унцію, якої вистачає приблизно на 500 сторінок тексту.</p>"
+  },
+  "x8jC9e00t4cUYiKR": {
+   "name": "Мотузка",
+   "description": "<p>Дією «Використання» ви можете зав'язати на мотузці вузол, якщо успішно пройдете перевірку спритності (Спритність рук) КС 10. Мотузку можна розірвати успішною перевіркою сили (Атлетика) КС 20.</p><p>Зв'язати мотузкою істоту, яка цього не хоче, можна лише тоді, коли вона має стан &amp;Reference[Grappled], &amp;Reference[Incapacitated] або &amp;Reference[Restrained]. Якщо істоті зв'язано ноги, вона має стан «Скутий», доки не звільниться. Щоб вивільнитися з мотузки, істота має витратити дію й успішно пройти перевірку спритності (Акробатика) КС 15.</p>",
+   "activities": {
+    "Y0LvyxjfVHNbp4CG": {
+     "name": "Зав'язування вузла"
+    },
+    "rYGOWDRcT5jBKvzq": {
+     "name": "Розрив мотузки"
+    },
+    "5q6tX1T7ONDvgJiA": {
+     "name": "Перевірка втечі"
+    }
+   }
+  },
+  "x9BzTUcsOj6K6OJE": {
+   "name": "Перо",
+   "description": "<p>Пером, умоченим у чорнило, пишуть або малюють.</p>"
+  },
+  "xP6OWuEaxQbDUfJV": {
+   "name": "Сухий пайок",
+   "description": "<p>Сухий пайок — це їжа, придатна для подорожей: в'ялене м'ясо, сушені фрукти, галети й горіхи. Чим небезпечно залишитися без їжі, див. у статті &amp;Reference[Malnutrition] глосарію правил.</p>"
+  },
+  "yoRKNd2QddQp1XuX": {
+   "name": "Парфуми",
+   "description": "<p>Парфуми продаються у флаконі на 4 унції. Протягом 1 години після того, як ви нанесете парфуми на себе, ви маєте перевагу на перевірки харизми (переконливість), які робите, щоб вплинути на байдужого гуманоїда в межах 5 футів від вас.</p>"
   }
  },
  "mapping": {

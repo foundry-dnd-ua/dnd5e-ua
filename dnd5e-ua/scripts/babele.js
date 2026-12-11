@@ -82,22 +82,35 @@ Hooks.once("babele.init", (babele) => {
 // несе й поля, які мапа Item лише переписала з оригіналу: ефекти копії англійською. Навпаки (SRD поверх книги, як було
 // 16.10) у копії «Беззбройного удару» Merric ефекти «Схоплений» / «Збитий з ніг» ставали «Grappled» / «Prone».
 // Babele викликає хук для кожного документа, який має переклад (MappedCompendium.translate → translateDocumentData).
-const БАЗОВІ_SRD = "dnd5e.equipment24";
-const БАЗОВІ_КНИГА = "dnd-players-handbook.equipment";
+// Переклад SRD, крок 2 (2026-12-11): закляття, класи, таланти й походження SRD теж мають свій переклад (лише назва, де
+// англійський текст SRD інший, ніж у книзі; без матеріалів, вимог, поступів). Копії в акторах SRD (dnd5e.actors24: закляття
+// монстрів, класи й риси) без хука взяли б саме його — Babele шукає спершу у збірнику джерела — замість повного перекладу
+// книги, як досі. Тож той самий механізм: збірник SRD → збірники книги з тим самим _id (перший, де є переклад; «Blessed
+// Warrior» / «Druidic Warrior» classes24 у книзі — серед талантів). У збірці без книги хук мовчить — діє переклад SRD.
+// Копії в акторах мають інший _id, ніж запис збірника (звірено копією dnd5e.actors24 6.0.5: усі копії з цих збірників).
+const SRD_КНИГА = {
+  "dnd5e.equipment24": ["dnd-players-handbook.equipment"],
+  "dnd5e.spells24": ["dnd-players-handbook.spells"],
+  "dnd5e.classes24": ["dnd-players-handbook.classes", "dnd-players-handbook.feats"],
+  "dnd5e.feats24": ["dnd-players-handbook.feats"],
+  "dnd5e.origins24": ["dnd-players-handbook.origins"]
+};
 // id збірника з метаданих: «dnd5e.equipment24»; немає id — як рахує сам Babele (MappedCompendiums#collectionOf)
 const idЗбірника = (м) => м?.id ?? ((м?.packageName && м?.name) ? `${м.packageType === "world" ? "world" : м.packageName}.${м.name}` : null);
 Hooks.on("babele.translateDocumentData", (контекст) => {
   try {
-    if (idЗбірника(контекст?.metadata ?? контекст?.pack?.metadata) !== БАЗОВІ_SRD) return;
+    const збірникиКниги = SRD_КНИГА[idЗбірника(контекст?.metadata ?? контекст?.pack?.metadata)];
+    if (!збірникиКниги) return;
     const джерело = контекст.source;
-    if (!джерело?._id || контекст.pack?.translationEntries?.at?.(джерело._id)) return;   // сам базовий предмет
+    if (!джерело?._id || контекст.pack?.translationEntries?.at?.(джерело._id)) return;   // сам запис збірника
     const середовище = (typeof контекст.runtime?.runtime === "function") ? контекст.runtime.runtime() : контекст.runtime;
-    const книга = середовище?.mappedCompendiumFor?.(БАЗОВІ_КНИГА);
-    if (!книга?.hasTranslation?.(джерело, "Item", середовище)) return;
+    const книга = збірникиКниги.map(кол => середовище?.mappedCompendiumFor?.(кол))
+      .find(з => з?.hasTranslation?.(джерело, "Item", середовище));
+    if (!книга) return;
     const зКниги = книга.translate(джерело, true, середовище);
     if (!зКниги || (typeof зКниги !== "object")) return;
     контекст.translated = foundry.utils.mergeObject(контекст.translated ?? {}, зКниги, { inplace: false });
   } catch (помилка) {
-    console.warn("dnd5e-ua | переклад копії базового предмета SRD з «Книги гравця» не вдався", помилка);
+    console.warn("dnd5e-ua | переклад копії предмета SRD з «Книги гравця» не вдався", помилка);
   }
 });

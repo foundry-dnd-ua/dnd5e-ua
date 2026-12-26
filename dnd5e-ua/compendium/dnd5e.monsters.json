@@ -1,6 +1,16 @@
 {
  "label": "Монстри (SRD)",
- "entries": {},
+ "entries": {
+  "GoBpZC30OYlQso2d": {
+   "name": "Вірний гончак"
+  },
+  "phbsplSpiritualW": {
+   "name": "Духовна зброя"
+  },
+  "v3dIgWrdrQRede2X": {
+   "name": "Палюча сфера"
+  }
+ },
  "folders": {
   "Aberration": "Аберації",
   "Beast": "Звірі",
@@ -10,7 +20,7 @@
   "Elemental": "Стихійники",
   "Fey": "Феї",
   "Fiend": "Погань",
-  "Giant": "Велети",
+  "Giant": "Велетні",
   "Humanoid": "Гуманоїди",
   "Monstrosity": "Чудовиська",
   "Ooze": "Твані",

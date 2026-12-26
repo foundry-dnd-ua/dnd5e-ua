@@ -1,6 +1,1647 @@
 {
  "label": "Таблиці кидків",
- "entries": {},
+ "entries": {
+  "phbStandardLangu": {
+   "name": "Стандартні мови",
+   "results": {
+    "rViHFEn5WjhRbElK": {
+     "description": "<strong>Мова:</strong> загальна. <strong>Походження:</strong> Сигіл."
+    },
+    "pzL0RD1tg43fqDTo": {
+     "name": "Підтаблиця мов"
+    },
+    "JpUuNwaf83gmUwV4": {
+     "name": "Підтаблиця мов"
+    }
+   }
+  },
+  "phbSublanguageTa": {
+   "name": "Підтаблиця мов",
+   "results": {
+    "pyVRbUOfHAgtAvnf": {
+     "description": "<strong>Мова:</strong> загальна мова жестів. <strong>Походження:</strong> Сигіл."
+    },
+    "LoCbKgBhdONPEPVB": {
+     "description": "<strong>Мова:</strong> драконяча. <strong>Походження:</strong> дракони."
+    },
+    "0uKZmKF7znJNVuzU": {
+     "description": "<strong>Мова:</strong> дворфська. <strong>Походження:</strong> дворфи."
+    },
+    "llH2J2NFDJ7eTCim": {
+     "description": "<strong>Мова:</strong> ельфійська. <strong>Походження:</strong> ельфи."
+    },
+    "ldceHBQUUr4q4wxq": {
+     "description": "<strong>Мова:</strong> велетська. <strong>Походження:</strong> велетні."
+    },
+    "K6WzOtBKakv6WBWo": {
+     "description": "<strong>Мова:</strong> гномська. <strong>Походження:</strong> гноми."
+    },
+    "8jwF2ojzhkWpRtUw": {
+     "description": "<strong>Мова:</strong> гоблінська. <strong>Походження:</strong> гоблиноїди."
+    },
+    "b0CKmtsTQ7J2GBz0": {
+     "description": "<strong>Мова:</strong> мова півмірків. <strong>Походження:</strong> півмірки."
+    },
+    "0ax92ObMEQPSC2fm": {
+     "description": "<strong>Мова:</strong> орча. <strong>Походження:</strong> орки."
+    }
+   }
+  },
+  "phbStartingTrink": {
+   "name": "Дрібнички",
+   "results": {
+    "1UB86NcSDUIBykNm": {
+     "description": "Муміфікована рука гобліна"
+    },
+    "M1IWLp8ChJcJvuO6": {
+     "description": "Кристал, що ледь світиться в місячному сяйві"
+    },
+    "XRqEMbHsMsA7J9VH": {
+     "description": "Золота монета, викарбувана в невідомій країні"
+    },
+    "VlXxfsGYaBWe8lmv": {
+     "description": "Щоденник, написаний мовою, якої ви не знаєте"
+    },
+    "w5us6YeOVVr5CTzu": {
+     "description": "Латунний перстень, що ніколи не тьмяніє"
+    },
+    "zawsPbsknbRsAruh": {
+     "description": "Стара шахова фігура зі скла"
+    },
+    "0Z5jMrvmiZ8HK8xd": {
+     "description": "Пара гральних кісток, на кожній замість шести очок — символ черепа"
+    },
+    "doz8Ggqs6mdGLHHM": {
+     "description": "Маленький ідол, що зображує кошмарну істоту й навіює тривожні сни, коли ви спите поруч із ним"
+    },
+    "bMI91XR4KMvo4tjI": {
+     "description": "Пасмо чийогось волосся"
+    },
+    "u8DhaWBstONiXblV": {
+     "description": "Купча на ділянку землі в невідомому вам краї"
+    },
+    "C2uOPhK0TUu8dTXN": {
+     "description": "Брусок вагою 1 унцію з невідомого матеріалу"
+    },
+    "OYKb6uraFnjRkgmd": {
+     "description": "Маленька лялька з тканини, проштрикнута голками"
+    },
+    "ln8C5RrIfteVeu3B": {
+     "description": "Зуб невідомого звіра"
+    },
+    "SSpTgkp4wvU8lHWp": {
+     "description": "Величезна луска, можливо, драконяча"
+    },
+    "uh2ybtxRs8M3VjmX": {
+     "description": "Яскраво-зелене перо"
+    },
+    "wjOwLB6kmGbWP2qD": {
+     "description": "Стара ворожильна карта з вашим зображенням"
+    },
+    "EY007jl51tPPREYT": {
+     "description": "Скляна сфера, наповнена рухливим димом"
+    },
+    "IDGi7ijU97dtydoh": {
+     "description": "Яйце вагою 1 фунт із яскраво-червоною шкаралупою"
+    },
+    "LvAMmmHYYZQu95th": {
+     "description": "Люлька, що видуває бульбашки"
+    },
+    "ntkr8bH7QTevl9jA": {
+     "description": "Скляний слоїк зі шматочком плоті в розсолі"
+    },
+    "SFJefOoyTvSYf2DW": {
+     "description": "Музична скринька, зроблена гномами, що грає пісню, яку ви ледь пам'ятаєте з дитинства"
+    },
+    "0j3emj0PU8amfwS3": {
+     "description": "Дерев'яна статуетка самовдоволеного півмірка"
+    },
+    "3LTEcTwsUr9m5mGV": {
+     "description": "Латунна сфера з вигравіюваними дивними рунами"
+    },
+    "4Mrq1XRbsUJjKceK": {
+     "description": "Різнобарвний кам'яний диск"
+    },
+    "kcyLpCJmO7UFWW2H": {
+     "description": "Срібний образок ворона"
+    },
+    "twUx2e03YCRFeN1f": {
+     "description": "Торбинка з 47 зубами, один із яких гнилий"
+    },
+    "McuVqsG6pSeSN7S6": {
+     "description": "Уламок обсидіану, що на дотик завжди теплий"
+    },
+    "l1PHw7hxFHIJ6tUh": {
+     "description": "Драконячий кіготь на шкіряному шнурку"
+    },
+    "o7vFqKnuUZ2sV10C": {
+     "description": "Пара старих шкарпеток"
+    },
+    "nMWe5i4J7zB89CWq": {
+     "description": "Чиста книга, на сторінках якої не тримаються ні чорнило, ні крейда, ні графіт, ні будь-які інші позначки"
+    },
+    "mUigbGOt583dBuX4": {
+     "description": "Срібний значок у формі п'ятикутної зірки"
+    },
+    "K8IUYfsaAz2sdFwM": {
+     "description": "Ніж, що належав комусь із родичів"
+    },
+    "VBZ5z1IzyOMxWjh3": {
+     "description": "Скляний флакон, наповнений обрізками нігтів"
+    },
+    "n1SWfDr140Czy7Dk": {
+     "description": "Прямокутний металевий пристрій із двома крихітними металевими чашечками на одному кінці, що сипле іскрами, коли намокає"
+    },
+    "vv4Ogu0Sc5byy86S": {
+     "description": "Біла рукавичка з блискітками на людську руку"
+    },
+    "G1WR64ROhRxe4SlZ": {
+     "description": "Жилет із сотнею крихітних кишеньок"
+    },
+    "xl1zdaiiFf991Iqt": {
+     "description": "Невагомий камінь"
+    },
+    "G8H06tR6Rv6YweY1": {
+     "description": "Начерк гобліна"
+    },
+    "QAjgAqeSpPQOAxbv": {
+     "description": "Порожній скляний флакон, що пахне парфумами"
+    },
+    "K1CvAxT4EQIa1KqT": {
+     "description": "Самоцвіт, що для всіх, крім вас, має вигляд грудки вугілля"
+    },
+    "WJN8tK4NZWbXPu6B": {
+     "description": "Клапоть тканини зі старого прапора"
+    },
+    "VV9aOlIjb6Eeijk0": {
+     "description": "Знак розрізнення зниклого легіонера"
+    },
+    "tCjByq1RqPKTMByr": {
+     "description": "Срібний дзвіночок без язичка"
+    },
+    "nKavwZYOnFrOHkG3": {
+     "description": "Механічна канарка в лампі"
+    },
+    "p4KCpZunRqNmEC9F": {
+     "description": "Мініатюрна скриня, вирізьблена так, ніби знизу в неї безліч ніжок"
+    },
+    "iQYOjVF2WdcGGgxR": {
+     "description": "Мертвий спрайт у прозорій скляній пляшці"
+    },
+    "7JFlRuHhcNgFBQCL": {
+     "description": "Металева бляшанка без отвору, у якій ніби перекочується рідина, пісок, павуки чи бите скло (на ваш вибір)"
+    },
+    "JJewPitLKW29w7us": {
+     "description": "Скляна сфера з водою, у якій плаває механічна золота рибка"
+    },
+    "sFUjvmAhIHtUIAwn": {
+     "description": "Срібна ложка з вигравіюваною на держаку літерою M"
+    },
+    "agFIuW6qay5wyhR3": {
+     "description": "Свисток із дерева золотавого кольору"
+    },
+    "CYeyOuA30ohcfPgd": {
+     "description": "Мертвий жук-скарабей завбільшки з вашу долоню"
+    },
+    "XyePtfYIngJ5suzP": {
+     "description": "Двоє іграшкових солдатиків, один без голови"
+    },
+    "YqT3ro2COewxvBQK": {
+     "description": "Маленька скринька, повна ґудзиків різного розміру"
+    },
+    "6GFmEhglG9rjrj2G": {
+     "description": "Свічка, яку неможливо запалити"
+    },
+    "BJ9OaK1OeRxCLcsm": {
+     "description": "Мініатюрна клітка без дверцят"
+    },
+    "uDyEGNdkNoZflKJG": {
+     "description": "Старий ключ"
+    },
+    "wCHlXVeLGW0nvsPp": {
+     "description": "Нерозбірлива карта скарбів"
+    },
+    "C2EdF8CZHmvexHDX": {
+     "description": "Руків'я зламаного меча"
+    },
+    "BoJHLiKzZPvCmkIf": {
+     "description": "Кроляча лапка"
+    },
+    "xhmkotcrYgtDq0jQ": {
+     "description": "Скляне око"
+    },
+    "NMkW290csrmB9JGQ": {
+     "description": "Камея з портретом потворної особи"
+    },
+    "H16sxzL3mY0ab0SD": {
+     "description": "Срібний череп завбільшки з монету"
+    },
+    "9kaaUYVwfMkFfsjo": {
+     "description": "Алебастрова маска"
+    },
+    "yrZzanhn0D1p9Nyb": {
+     "description": "Конус липких чорних пахощів, що смердить"
+    },
+    "G2KxS5pdZuxtDf4D": {
+     "description": "Нічний ковпак, що навіює приємні сни, коли ви його вдягаєте"
+    },
+    "zYFlKKsvc4HPr7Ub": {
+     "description": "Одна колючка з кістки"
+    },
+    "RMfr9DqzeXVEYAtv": {
+     "description": "Золота оправа монокля без скельця"
+    },
+    "uTzd9hG7fVG1nBZB": {
+     "description": "Кубик зі стороною 1 дюйм, кожна грань якого іншого кольору"
+    },
+    "xsWDSHfrSy9hQmk8": {
+     "description": "Кришталева дверна ручка"
+    },
+    "OpI3dqeFnDcvRr75": {
+     "description": "Пакетик, наповнений рожевим пилом"
+    },
+    "TREYOVgNQppBKl9c": {
+     "description": "Уривок прекрасної пісні, записаний нотами на 2 аркушах пергаменту"
+    },
+    "rlRDpniFUS5xuWhG": {
+     "description": "Срібна сережка-сльозинка, у якій справжня сльоза"
+    },
+    "W0dQHJTZDRf2UAwp": {
+     "description": "Яєчна шкаралупа, розписана сценами страждань у тривожних подробицях"
+    },
+    "K0MYrwt4UTvNMiP3": {
+     "description": "Віяло, на якому, коли його розгорнути, видно сонного кота"
+    },
+    "qYB6PvEKrZYEV3Pw": {
+     "description": "Набір кістяних сопілок"
+    },
+    "QRxf4NB36YiWnfJ4": {
+     "description": "Чотирилиста конюшина, засушена в книзі про манери й етикет"
+    },
+    "gUs56tkBL7gnr0Wa": {
+     "description": "Аркуш пергаменту з кресленням механічного пристрою"
+    },
+    "DSfbe9YWWPwPT99n": {
+     "description": "Оздоблені піхви, у які не пасує жоден із клинків, що вам траплялися"
+    },
+    "GZbSniAp67RYeulU": {
+     "description": "Запрошення на вечірку, на якій сталося вбивство"
+    },
+    "37vysK5qfyjHWBWm": {
+     "description": "Бронзова пентаграма з вигравіюваною в центрі щурячою головою"
+    },
+    "r7gWpB24Slndb3wJ": {
+     "description": "Пурпурова хусточка з вишитим іменем архімага"
+    },
+    "yEot4MFFCGmRRTST": {
+     "description": "Половина плану храму, замку чи іншої споруди"
+    },
+    "vfO9PhxUuVH3Leb4": {
+     "description": "Клаптик складеної тканини, що, розгорнутий, перетворюється на стильну шапочку"
+    },
+    "RzQeJWipC6ESuUrn": {
+     "description": "Розписка про вклад у банку далекого міста"
+    },
+    "H625UbkdnmJ64aw9": {
+     "description": "Щоденник, у якому бракує 7 сторінок"
+    },
+    "I0exL9dzZg0wthMa": {
+     "description": "Порожня срібна табакерка з написом «мрії» на кришці"
+    },
+    "z0tFDFVY2u9jXO68": {
+     "description": "Залізний священний символ невідомого бога"
+    },
+    "rReB5FdOho5GjkDt": {
+     "description": "Книга про злет і падіння легендарного героя, де бракує останнього розділу"
+    },
+    "axl0VE5AthESWIkd": {
+     "description": "Флакон драконячої крові"
+    },
+    "x48dbt5uqwW7yvjG": {
+     "description": "Давня стріла ельфійської роботи"
+    },
+    "Hpp4hV1sKIoFqzIf": {
+     "description": "Голка, що ніколи не гнеться"
+    },
+    "Oa6sAjObddYMlClx": {
+     "description": "Оздоблена брошка дворфської роботи"
+    },
+    "lyVvx6NPjT1Emz7v": {
+     "description": "Порожня пляшка з-під вина з гарною етикеткою: «Виноробня „Чарівник вин“, Червоний драконячий тиск, 331422-W»"
+    },
+    "jzjeBPYKZviXaGE9": {
+     "description": "Мозаїчна плитка з різнобарвною глазурованою поверхнею"
+    },
+    "fWWyjtohJHtz6NpV": {
+     "description": "Скам'яніла миша"
+    },
+    "tJILEUhHQJgZd3h7": {
+     "description": "Чорний піратський прапор із драконячим черепом і схрещеними кістками"
+    },
+    "nlYHh9O5My9VbXb5": {
+     "description": "Крихітний механічний краб чи павук, що рухається, коли на нього не дивляться"
+    },
+    "x3XWO1tRDDjc0Dyt": {
+     "description": "Скляний слоїк зі смальцем і етикеткою «Грифонячий жир»"
+    },
+    "99Zmqkbbj1YyO4Cm": {
+     "description": "Дерев'яна скринька з керамічним дном, у якій живе черв'як із головою на кожному кінці тіла"
+    },
+    "BjTpLIR1DSNUQA7E": {
+     "description": "Металева урна з прахом героя"
+    }
+   }
+  },
+  "dmgGrayBagOfTric": {
+   "name": "Сіра сумка хитрощів",
+   "results": {
+    "wHuva8KyJqk0ks9t": {
+     "name": "Ласиця"
+    },
+    "z4mqTXpfNseZDTT6": {
+     "name": "Гігантський щур"
+    },
+    "y0mm0I94cSaTbkk6": {
+     "name": "Борсук"
+    },
+    "v65tOkYcYXbUplIe": {
+     "name": "Кабан"
+    },
+    "HRPWtZTeg5oK5ImY": {
+     "name": "Пантера"
+    },
+    "3Qtoly9mgrhZ8UW4": {
+     "name": "Гігантський борсук"
+    },
+    "LumSf2zPMkOkfFLE": {
+     "name": "Лютововк"
+    },
+    "GaLvOBWWFIj4RQIO": {
+     "name": "Гігантський лось"
+    }
+   }
+  },
+  "dmgRustBagOfTric": {
+   "name": "Іржава сумка хитрощів",
+   "results": {
+    "XAwjD2CKetY0vDzS": {
+     "name": "Щур"
+    },
+    "GHibWDnM5Q0a2JtC": {
+     "name": "Сова"
+    },
+    "1miaa3ePalyErX8y": {
+     "name": "Мастиф"
+    },
+    "uhxub63WB4H7yROY": {
+     "name": "Коза"
+    },
+    "D9qG1cIKGxRGMdm7": {
+     "name": "Гігантська коза"
+    },
+    "SvVflxSVAZgZiUZz": {
+     "name": "Гігантський кабан"
+    },
+    "SyT5zrUhk8Zh98rX": {
+     "name": "Лев"
+    },
+    "SzMeDSCvraNzAqcm": {
+     "name": "Бурий ведмідь"
+    }
+   }
+  },
+  "dmgTanBagOfTrick": {
+   "name": "Брунатна сумка хитрощів",
+   "results": {
+    "1nEUEa3WUmsNMDFC": {
+     "name": "Шакал"
+    },
+    "B2uTmg4glLwbt7OE": {
+     "name": "Мавпа"
+    },
+    "kDI3PFkVjvrFOI7G": {
+     "name": "Павіан"
+    },
+    "dGC8E7S2XXliLPjy": {
+     "name": "Сокиродзьоб"
+    },
+    "SEhoRaQ3DYPJpgis": {
+     "name": "Чорний ведмідь"
+    },
+    "aQ0vAp1BNIGLUZa0": {
+     "name": "Гігантська ласиця"
+    },
+    "GlIp7jcoqnfbWWqc": {
+     "name": "Гігантська гієна"
+    },
+    "dQ9za3nwnBnEltRF": {
+     "name": "Тигр"
+    }
+   }
+  },
+  "dmgSlayingAmmuni": {
+   "name": "Смертоносні боєприпаси: тип істоти"
+  },
+  "dmgAmuletOfThePl": {
+   "name": "Амулет планів: місце призначення",
+   "results": {
+    "m2UKvzZf0ZibczrG": {
+     "description": "Випадкове місце на названому вами плані"
+    },
+    "vH6t70BzwrR0dfnM": {
+     "description": "Випадкове місце на Внутрішньому плані, який визначає кидок [[/r 1d6]]: 1 — план Повітря; 2 — план Землі; 3 — план Вогню; 4 — план Води; 5 — Царство фей; 6 — Царство тіней"
+    },
+    "k7P9te8NuEctUdxE": {
+     "description": "Випадкове місце на Зовнішньому плані, який визначає кидок [[/r 1d8]]: 1 — Арборея; 2 — Аркадія; 3 — Звірині Землі; 4 — Бітопія; 5 — Елізій; 6 — Механус; 7 — Гора Целестія; 8 — Ісґард"
+    },
+    "iMtDiN65JNwyr8oG": {
+     "description": "Випадкове місце на Зовнішньому плані, який визначає кидок [[/r 1d8]]: 1 — Безодня; 2 — Ахерон; 3 — Карцері; 4 — Геєнна; 5 — Гадес; 6 — Лімбо; 7 — Дев'ять Пекел; 8 — Пандемоніум"
+    },
+    "nF1GNDH2Vmrg1HM0": {
+     "description": "Випадкове місце на Астральному плані"
+    }
+   }
+  },
+  "dmgArmorOfResist": {
+   "name": "Обладунок опору: вид опору"
+  },
+  "dmgBagOfBeansEff": {
+   "name": "Ефект сумки бобів",
+   "results": {
+    "pzLmgpW1yj3mYwzX": {
+     "description": "Проростає [[/r 5d4#Поганки]] поганок. Якщо істота з'їдає поганку, киньте [[/r 1d2#Дія поганки]]{будь-яку кістку}. Якщо випало непарне число, істота має успішно пройти [[/save ability=con dc=15 format=long]]{рятівний кидок статури КС 15}, інакше зазнає [[/damage 5d6 type=poison]]{5d6 ушкоджень отрутою} й отримує стан &amp;Reference[Poisoned] на 1 годину. Якщо випало парне, істота отримує [[/healing 5d6 type=temphp]]{5d6 тимчасових пунктів здоров'я} на 1 годину."
+    },
+    "Jhz5rfNBanKmcBVS": {
+     "description": "З-під землі виривається гейзер і [[/r 1d4#Тривалість гейзера (хвилини)]] хв б'є на 30 футів угору водою, пивом, майонезом, чаєм, оцтом, вином чи олією (на вибір майстра)."
+    },
+    "U8QzXRMnrYX14lFR": {
+     "description": "Виростає @UUID[Compendium.dnd5e.actors24.Actor.mmTreant00000000]{деревень}. Киньте [[/r 1d2#Світогляд деревня]]{будь-яку кістку}. Якщо випало непарне число, деревень хаотичний злий, якщо парне — хаотичний добрий."
+    },
+    "Y0w1OXdEMe9adHEU": {
+     "description": "З землі підіймається кам'яна статуя — ваша подоба, жива, але нерухома — і сипле на вас погрозами. Якщо ви підете, а поруч з'являться інші, статуя змалює вас наймерзеннішим лиходієм і відправить прибулих знайти вас і напасти. Поки ви на тому самому плані буття, що й статуя, вона знає, де ви. Через 24 години статуя стає неживою."
+    },
+    "uo7H3eT6dBXf1kas": {
+     "description": "Спалахує багаття із зеленим полум'ям і горить 24 години або доки його не загасять."
+    },
+    "2XUZ3pcRsXgZVNUs": {
+     "description": "Виростають три @UUID[Compendium.dnd5e.actors24.Actor.mmShriekerFungus]{гриби-верескуни}."
+    },
+    "mr4qhK4Tkaotu5Lo": {
+     "description": "Виповзають яскраво-рожеві @UUID[Compendium.dnd5e.actors24.Actor.mmFrog0000000000]{ропухи}: [[/r 1d4 + 4#Яскраво-рожеві ропухи]]. Щойно хтось торкається ропухи, вона перетворюється на монстра великого чи меншого розміру на вибір майстра, який діє відповідно до свого світогляду й природи. Монстр існує 1 хвилину, а тоді зникає в хмарці яскраво-рожевого диму."
+    },
+    "udTEwZi4QrPNpiRQ": {
+     "description": "З-під землі вилазить голодний @UUID[Compendium.dnd5e.actors24.Actor.mmBulette0000000]{булет} і нападає."
+    },
+    "aynJXtHJBHMjXmzH": {
+     "description": "Виростає плодове дерево. На ньому [[/r 1d10 + 20#Плоди]] плодів, з яких [[/gmr 1d8#Плоди, що діють як зілля]] діють як випадково визначені зілля. Дерево зникає через 1 годину. Зірвані плоди лишаються й зберігають магію 30 днів."
+    },
+    "0JjaduR8bN32lrRT": {
+     "description": "З'являється гніздо з райдужними яйцями: [[/r 1d4 + 3#Райдужні яйця]]. Істота, яка з'їдає яйце, робить [[/save ability=con dc=20 format=long]]{рятівний кидок статури КС 20}. У разі успіху найнижче значення характеристики істоти назавжди збільшується на 1 (якщо найнижчих кілька, одне з них визначають випадково). У разі провалу внутрішній вибух завдає істоті [[/damage 10d6 type=force]]{10d6 силових ушкоджень}."
+    },
+    "JmBO5EE0A1artKn7": {
+     "description": "З землі виривається піраміда з квадратною основою 60 на 60 футів. Усередині — поховальна камера, а в ній @UUID[Compendium.dnd5e.actors24.Actor.mmMummy000000000]{мумія}, @UUID[Compendium.dnd5e.actors24.Actor.mmMummyLord00000]{володар мумій} або інша невмерла істота на вибір майстра. У саркофазі лежить скарб на вибір майстра."
+    },
+    "1Ki8jM8135BzIQcF": {
+     "description": "Виростає велетенське бобове стебло заввишки на вибір майстра. Куди веде верхівка, вирішує майстер: до чудового краєвиду, до замку хмарного велетня чи на інший план буття."
+    }
+   }
+  },
+  "dmgCandleOfInvoc": {
+   "name": "Свічка заклику: Зовнішній план призначення",
+   "results": {
+    "ag0urHCE1g8iDteP": {
+     "description": "Безодня"
+    },
+    "pCP4ICaQKzln5zTc": {
+     "description": "Геєнна"
+    },
+    "OZ1lU2EWqnzeBQqm": {
+     "description": "Ахерон"
+    },
+    "vXez4BUgXFHAayCM": {
+     "description": "Гадес"
+    },
+    "jCH8BtBFKvOxQKe5": {
+     "description": "Арборея"
+    },
+    "36NsH0b08cWRJ5S3": {
+     "description": "Лімбо"
+    },
+    "hMMK8Z1s2frHXEYN": {
+     "description": "Аркадія"
+    },
+    "q7ketUvAJCoLBkHc": {
+     "description": "Механус"
+    },
+    "vctndF7xPiru2vGe": {
+     "description": "Звірині Землі"
+    },
+    "dmCLeLfvwj5jLDnN": {
+     "description": "Гора Целестія"
+    },
+    "5ajkPx3j34og3PQq": {
+     "description": "Бітопія"
+    },
+    "FNEgnQ7Zo62CbsSo": {
+     "description": "Дев'ять Пекел"
+    },
+    "ToqvjVmLEWuqyXV8": {
+     "description": "Карцері"
+    },
+    "5VNozBp2PgScksuZ": {
+     "description": "Пандемоніум"
+    },
+    "efnExAQ7h5U5JY9c": {
+     "description": "Елізій"
+    },
+    "NPXTuTLfn13GTU2j": {
+     "description": "Ісґард"
+    }
+   }
+  },
+  "dmgCarpetOfFlyin": {
+   "name": "Килим-літак: розмір, вантаж і швидкість",
+   "results": {
+    "NcFzEzCwypsVMRNM": {
+     "description": "3 × 5 футів | вантаж до 200 фунтів | швидкість польоту 80 футів"
+    },
+    "SeuSATVRfn9PNk5i": {
+     "description": "4 × 6 футів | вантаж до 400 фунтів | швидкість польоту 60 футів"
+    },
+    "jmCslHbnZ20wlGo7": {
+     "description": "5 × 7 футів | вантаж до 600 фунтів | швидкість польоту 40 футів"
+    },
+    "uhPivfkjbQ5TGQE5": {
+     "description": "6 × 9 футів | вантаж до 800 фунтів | швидкість польоту 30 футів"
+    }
+   }
+  },
+  "dmgDeckOfIllusio": {
+   "name": "Колода ілюзій",
+   "description": "<p>Блоки характеристик цих істот (крім того, хто тягне карту) — у розділі «Монстри».</p>",
+   "results": {
+    "puCLY8CovjPcAHsR": {
+     "description": "@UUID[Compendium.dnd5e.actors24.Actor.mmAdultRedDragon]{Дорослий червоний дракон}"
+    },
+    "5A0gdVZp1RJ7kHGz": {
+     "description": "@UUID[Compendium.dnd5e.actors24.Actor.mmArchmage000000]{Архімаг}"
+    },
+    "9JjUzTXBg0YpHTV4": {
+     "description": "@UUID[Compendium.dnd5e.actors24.Actor.mmAssassin000000]{Асасин}"
+    },
+    "zzuZN7Cma4EawVwM": {
+     "description": "@UUID[Compendium.dnd5e.actors24.Actor.mmBanditCaptain0]{Ватажок розбійників}"
+    },
+    "3N6LHyqypWCulkAS": {
+     "description": "@UUID[Compendium.dnd5e.actors24.Actor.mmBasilisk000000]{Василіск}"
+    },
+    "aavJ9cIok4gO4dpR": {
+     "description": "@UUID[Compendium.dnd5e.actors24.Actor.mmBerserker00000]{Берсерк}"
+    },
+    "EBzG2RJaf4XU5pY4": {
+     "description": "@UUID[Compendium.dnd5e.actors24.Actor.mmBugbearWarrior]{Багбір-воїн}"
+    },
+    "q9xiE7m5VLdmBR5I": {
+     "description": "@UUID[Compendium.dnd5e.actors24.Actor.mmCloudGiant0000]{Хмарний велетень}"
+    },
+    "rPXPnYkewTkeNGMC": {
+     "description": "@UUID[Compendium.dnd5e.actors24.Actor.mmDruid000000000]{Друїд}"
+    },
+    "6DiPdPHH1udqptb8": {
+     "description": "@UUID[Compendium.dnd5e.actors24.Actor.mmErinyes0000000]{Еринія}"
+    },
+    "ql3nntZZ7VK6ihSL": {
+     "description": "@UUID[Compendium.dnd5e.actors24.Actor.mmEttin000000000]{Етин}"
+    },
+    "sJmnRnsu66XzyZCi": {
+     "description": "@UUID[Compendium.dnd5e.actors24.Actor.mmFireGiant00000]{Вогняний велетень}"
+    },
+    "Jcvm2ZmszPFY2Okl": {
+     "description": "@UUID[Compendium.dnd5e.actors24.Actor.mmFrostGiant0000]{Морозний велетень}"
+    },
+    "El0rFvUPS47tTY3D": {
+     "description": "@UUID[Compendium.dnd5e.actors24.Actor.mmGnollWarrior00]{Гнол-воїн}"
+    },
+    "4NCSDc0ymCJ9Wmkf": {
+     "description": "@UUID[Compendium.dnd5e.actors24.Actor.mmGoblinWarrior0]{Гоблін-воїн}"
+    },
+    "K7uYqee6btAO3aGK": {
+     "description": "@UUID[Compendium.dnd5e.actors24.Actor.mmGuardianNaga00]{Нага-страж}"
+    },
+    "0f0O7u5DRrP2h0de": {
+     "description": "@UUID[Compendium.dnd5e.actors24.Actor.mmHillGiant00000]{Пагорбовий велетень}"
+    },
+    "XndgbB9hILAd946i": {
+     "description": "@UUID[Compendium.dnd5e.actors24.Actor.mmHobgoblinWarri]{Хобгоблін-воїн}"
+    },
+    "lR1wCwCy9IcdW5VY": {
+     "description": "@UUID[Compendium.dnd5e.actors24.Actor.mmIncubus0000000]{Інкуб}"
+    },
+    "PYc4DmzV4Qf9873j": {
+     "description": "@UUID[Compendium.dnd5e.actors24.Actor.mmIronGolem00000]{Залізний голем}"
+    },
+    "F1rP3n27aAUn7ekR": {
+     "description": "@UUID[Compendium.dnd5e.actors24.Actor.mmKnight00000000]{Лицар}"
+    },
+    "dkNG6ImYh80SPas0": {
+     "description": "@UUID[Compendium.dnd5e.actors24.Actor.mmKoboldWarrior0]{Кобольд-воїн}"
+    },
+    "fXuD1hSPLqt3doLb": {
+     "description": "@UUID[Compendium.dnd5e.actors24.Actor.mmLich0000000000]{Ліч}"
+    },
+    "ycJZ5CXizivL1Nbr": {
+     "description": "@UUID[Compendium.dnd5e.actors24.Actor.mmMedusa00000000]{Медуза}"
+    },
+    "YtZUrk6uPcbm36hL": {
+     "description": "@UUID[Compendium.dnd5e.actors24.Actor.mmNightHag000000]{Нічна карга}"
+    },
+    "3Bs89X7k7Ovm5M9O": {
+     "description": "@UUID[Compendium.dnd5e.actors24.Actor.mmOgre0000000000]{Огр}"
+    },
+    "bHClgrl0sIZnTkJk": {
+     "description": "@UUID[Compendium.dnd5e.actors24.Actor.mmOni00000000000]{Оні}"
+    },
+    "LyKKtLVk4RDgX6el": {
+     "description": "@UUID[Compendium.dnd5e.actors24.Actor.mmPriest00000000]{Священник}"
+    },
+    "4qkqLeoZZLXiYqfX": {
+     "description": "@UUID[Compendium.dnd5e.actors24.Actor.mmSuccubus000000]{Сукуб}"
+    },
+    "3kEeBBTlrfUV6aaF": {
+     "description": "@UUID[Compendium.dnd5e.actors24.Actor.mmTroll000000000]{Троль}"
+    },
+    "9e55MWHgCZPcaSNX": {
+     "description": "@UUID[Compendium.dnd5e.actors24.Actor.mmWarriorVeteran]{Воїн-ветеран}"
+    },
+    "2bU5kGh4wXfr8OwT": {
+     "description": "@UUID[Compendium.dnd5e.actors24.Actor.mmWyvern00000000]{Виверна}"
+    },
+    "94rRs4dmQqaF7aGJ": {
+     "description": "Той, хто тягне карту"
+    }
+   }
+  },
+  "dmgEfreetiBottle": {
+   "name": "Пляшка ефріта",
+   "description": "<p>Коли @UUID[Compendium.dnd5e.equipment24.Item.dmgEfreetiBottle]{пляшку} відкривають уперше, майстер кидає за цією таблицею, щоб визначити, що станеться.</p>",
+   "results": {
+    "hIMFk3cFV5DvTi5P": {
+     "description": "Ефріт нападає на вас. Після 5 раундів бою ефріт зникає, а пляшка втрачає магію."
+    },
+    "2Qz1VaCKqhOTnHY0": {
+     "description": "Ефріт розуміє ваші мови й виконує ваші накази впродовж 1 години, а тоді повертається до пляшки, яку закупорює новий корок. Цей корок не можна вийняти 24 години. Наступні два рази, коли пляшку відкриють, станеться те саме. Якщо пляшку відкриють учетверте, ефріт вирветься на волю й зникне, а пляшка втратить магію."
+    },
+    "o1BN0d6UGKqzFWvU": {
+     "description": "Ефріт розуміє ваші мови й може один раз накласти для вас закляття <em>@UUID[Compendium.dnd5e.spells24.Item.phbsplWish000000]{«Бажання»}</em>. Він зникає, щойно виконає бажання або мине 1 година, а пляшка втрачає магію."
+    }
+   }
+  },
+  "dmgQuaalsFeather": {
+   "name": "Чарівні пір'їни",
+   "results": {
+    "6ts9sOOmi8asXRRY": {
+     "description": "@UUID[Compendium.dnd5e.equipment24.Item.dmgAnchorQuaalsF]{Якір (незвичайна)}"
+    },
+    "woWPcAMvykC0hSse": {
+     "description": "@UUID[Compendium.dnd5e.equipment24.Item.dmgBirdQuaalsFea]{Птах (рідкісна)}"
+    },
+    "uN2o6j8HCqjDSxin": {
+     "description": "@UUID[Compendium.dnd5e.equipment24.Item.dmgFanQuaalsFeat]{Віяло (незвичайна)}"
+    },
+    "07qegfRyfFxCLRcu": {
+     "description": "@UUID[Compendium.dnd5e.equipment24.Item.dmgSwanBoatQuaal]{Човен-лебідь (рідкісна)}"
+    },
+    "PfCCS7GgUYI9rf5G": {
+     "description": "@UUID[Compendium.dnd5e.equipment24.Item.dmgTreeQuaalsFea]{Дерево (незвичайна)}"
+    },
+    "PdtTtSFdX9kIcD1O": {
+     "description": "@UUID[Compendium.dnd5e.equipment24.Item.dmgWhipQuaalsFea]{Батіг (рідкісна)}"
+    }
+   }
+  },
+  "dmgHatOfManySpel": {
+   "name": "Капелюх багатьох заклять",
+   "results": {
+    "SEMlrVV4fhfPfPXM": {
+     "description": "Ви накладаєте випадкове закляття, яке визначає кидок [[/r 1d10]]: 1 — @UUID[Compendium.dnd5e.spells24.Item.phbsplEnlargeRed]{«Збільшення/зменшення»} (збільшення); 2 — «Збільшення/зменшення» (зменшення); 3 — @UUID[Compendium.dnd5e.spells24.Item.phbsplFaerieFire]{«Вогонь фей»}; 4 — @UUID[Compendium.dnd5e.spells24.Item.phbsplFireball00]{«Вогняна куля»}; 5 — @UUID[Compendium.dnd5e.spells24.Item.phbsplGustofWind]{«Порив вітру»}; 6 — @UUID[Compendium.dnd5e.spells24.Item.phbsplInvisibili]{«Невидимість»} (на себе); 7 — @UUID[Compendium.dnd5e.spells24.Item.phbsplLightningB]{«Розряд блискавки»}; 8 — @UUID[Compendium.dnd5e.spells24.Item.phbPhantasmalFor]{«Примарна сила»}; 9 — @UUID[Compendium.dnd5e.spells24.Item.phbsplPolymorph0]{«Перевтілення»}; 10 — @UUID[Compendium.dnd5e.spells24.Item.phbsplStinkingCl]{«Смердюча хмара»}."
+    },
+    "rObwGUYoOwdT0zZB": {
+     "description": "Ви отримуєте стан &amp;Reference[Stunned] до кінця свого наступного ходу: ви певні, що сталося щось неймовірне."
+    },
+    "mx2wCNIBI2owZwgT": {
+     "description": "Рій нешкідливих метеликів заповнює 10-футовий куб у межах 30 футів від вас. Через 1 хвилину рій розлітається."
+    },
+    "jcTRxko4j2lpnPag": {
+     "description": "Ви витягаєте з капелюха немагічний предмет. Його визначає кидок [[/r 1d4]]: 1 — флакон @UUID[Compendium.dnd5e.equipment24.Item.phbagAcid0000000]{кислоти}; 2 — @UUID[Compendium.dnd5e.equipment24.Item.phbagAlchemistsF]{фляга алхімічного вогню}; 3 — @UUID[Compendium.dnd5e.equipment24.Item.phbagCrowbar0000]{лом}; 4 — запалений @UUID[Compendium.dnd5e.equipment24.Item.phbagTorch000000]{смолоскип}."
+    },
+    "DgIRZyY9ddEJEJl1": {
+     "description": "Вас охоплює напад «магічної хвороби», і ви отримуєте стан &amp;Reference[Poisoned] на 1 годину."
+    },
+    "7fE5iCFCTVcbkDSL": {
+     "description": "Ви отримуєте стан &amp;Reference[Petrified] до кінця свого наступного ходу."
+    },
+    "0L5mg4Y6U9VJlULX": {
+     "description": "Ви витягаєте з капелюха немагічний предмет. Його визначає кидок [[/r 1d4]]: 1 — @UUID[Compendium.dnd5e.equipment24.Item.phbwepDagger0000]{кинджал}; 2 — @UUID[Compendium.dnd5e.equipment24.Item.phbagRope0000000]{мотузка}, до кінця якої прив'язано @UUID[Compendium.dnd5e.equipment24.Item.phbagGrapplingHo]{абордажний гак}; 3 — торба @UUID[Compendium.dnd5e.equipment24.Item.phbagCaltrops000]{залізних колючок}; 4 — самоцвіт вартістю 50 зм."
+    },
+    "YxqEHizhmvT56Mo8": {
+     "description": "У найближчому до вас незайнятому просторі з'являється істота. Вона вам не підкоряється, діє так, як зазвичай, і зникає через 1 годину або коли її пункти здоров'я знизяться до 0. Істоту визначає кидок [[/r 1d4]]: 1 — @UUID[Compendium.dnd5e.actors24.Actor.mmCamel000000000]{верблюд}; 2 — @UUID[Compendium.dnd5e.actors24.Actor.mmConstrictorSna]{змія-душитель}; 3 — @UUID[Compendium.dnd5e.actors24.Actor.mmElephant000000]{слон}; 4 — @UUID[Compendium.dnd5e.actors24.Actor.mmMule0000000000]{мул}."
+    },
+    "cHmj1WiPWe6BTZns": {
+     "description": "З капелюха вилітає ворожий @UUID[Compendium.dnd5e.actors24.Actor.PcZ0QjIG6bHpffp9]{рій кажанів}, займає ваш простір і нападає на вас."
+    },
+    "rpeeI4CQhukJnIi8": {
+     "description": "У незайнятому просторі в межах 30 футів від вас відкривається вертикальний двобічний портал діаметром 10 футів на інший план буття й лишається відкритим до кінця вашого наступного ходу. Куди він веде, вирішує майстер."
+    },
+    "mJeNkGaZKY4xkHCV": {
+     "description": "Ви витягаєте з капелюха магічний предмет. Його рідкість визначає кидок [[/r 1d6]]: 1–3 — звичайний; 4–5 — незвичайний; 6 — рідкісний. Предмет вибирає майстер. Якщо предмет не вжито чи не знищено раніше, він зникає через 1 годину."
+    }
+   }
+  },
+  "dmgHornOfValhall": {
+   "name": "Ріг Вальгалли: вид і вимога",
+   "results": {
+    "eWS51SY5F1OCOHOT": {
+     "description": "@UUID[Compendium.dnd5e.equipment24.Item.dmgSilverHornOfV]{Срібний} (2 духи); без вимог"
+    },
+    "vsuTVLSnSFqxIfeV": {
+     "description": "@UUID[Compendium.dnd5e.equipment24.Item.dmgBrassHornOfVa]{Латунний} (3 духи); володіння всією простою зброєю"
+    },
+    "IawBPbUJ4QPD80hH": {
+     "description": "@UUID[Compendium.dnd5e.equipment24.Item.dmgBronzeHornOfV]{Бронзовий} (4 духи); вишкіл з усіма середніми обладунками"
+    },
+    "znOdbmKsZl4MZ96Q": {
+     "description": "@UUID[Compendium.dnd5e.equipment24.Item.dmgIronHornOfVal]{Залізний} (5 духів); володіння всією військовою зброєю"
+    }
+   }
+  },
+  "dmgIronFlaskCont": {
+   "name": "Вміст залізної фляги",
+   "results": {
+    "FzxlBkxfevasbrc3": {
+     "description": "Істоти немає"
+    },
+    "W4W6IJNT6teGMK8d": {
+     "description": "Арканалот"
+    },
+    "zpHwjd1YJow38mZB": {
+     "description": "@UUID[Compendium.dnd5e.actors24.Actor.mmBoneDevil00000]{Кістяний диявол}"
+    },
+    "XqZtH1EFDI1q7sSR": {
+     "description": "Камбіон"
+    },
+    "GA2oN1ONYtd2d1oM": {
+     "description": "Дао"
+    },
+    "b4NphZw4kd43WgoD": {
+     "description": "@UUID[Compendium.dnd5e.actors24.Actor.mmDeva0000000000]{Дева}"
+    },
+    "8OiTu5NP3dChxsCJ": {
+     "description": "@UUID[Compendium.dnd5e.actors24.Actor.mmDjinni00000000]{Джин}"
+    },
+    "lrHMKxSlGjCLPuOZ": {
+     "description": "Ефріт@UUID[Compendium.dnd5e.actors24.Actor.mmEfreeti0000000]{Ефріт}"
+    },
+    "kuilN1qOGLjst4Wl": {
+     "description": "@UUID[Compendium.dnd5e.actors24.Actor.mmErinyes0000000]{Еринія}"
+    },
+    "obCOgvqVL9KjwcpP": {
+     "description": "Фоморіан"
+    },
+    "xHh95qbfKFKEq01U": {
+     "description": "Гітьянкі-лицар"
+    },
+    "8FK8zuLGc0tDJm4p": {
+     "description": "Гітцераї-зерт"
+    },
+    "NzMZ2MpPTeoIJi2F": {
+     "description": "@UUID[Compendium.dnd5e.actors24.Actor.mmGlabrezu000000]{Глабрезу}"
+    },
+    "WHHUs8y6pKDZ7uBv": {
+     "description": "@UUID[Compendium.dnd5e.actors24.Actor.mmHezrou00000000]{Гезру}"
+    },
+    "ZOcXFCF42vOPHsbg": {
+     "description": "@UUID[Compendium.dnd5e.actors24.Actor.mmIncubus0000000]{Інкуб}"
+    },
+    "VqMOV26INyDc0A6O": {
+     "description": "@UUID[Compendium.dnd5e.actors24.Actor.mmInvisibleStalk]{Невидимий ловець}"
+    },
+    "zSaswLLoeZtDpkQv": {
+     "description": "Марід"
+    },
+    "kZ8HdRRcmHuMhKkE": {
+     "description": "@UUID[Compendium.dnd5e.actors24.Actor.mmMarilith000000]{Маріліт}"
+    },
+    "znmeCmvYog5uU6lh": {
+     "description": "Меззолот"
+    },
+    "s07bwP0mZ7VjthM5": {
+     "description": "@UUID[Compendium.dnd5e.actors24.Actor.mmNalfeshnee0000]{Нальфешні}"
+    },
+    "yJ7LJnX0RVRAJO63": {
+     "description": "@UUID[Compendium.dnd5e.actors24.Actor.mmNightHag000000]{Нічна карга}"
+    },
+    "qPWo77BQmkdMAG2C": {
+     "description": "Нікалот"
+    },
+    "mk8RnOBZMpdVvsCH": {
+     "description": "@UUID[Compendium.dnd5e.actors24.Actor.mmPlanetar000000]{Планетар}"
+    },
+    "uwaotDWieh3D6R5g": {
+     "description": "Червоний слаад"
+    },
+    "QORMgdB0pFnRQhBA": {
+     "description": "@UUID[Compendium.dnd5e.actors24.Actor.mmSalamander0000]{Саламандра}"
+    },
+    "JdQs70UnIA9AiqbE": {
+     "description": "@UUID[Compendium.dnd5e.actors24.Actor.mmSolar000000000]{Солар}"
+    },
+    "ENAbwd5BuTe2MSlN": {
+     "description": "@UUID[Compendium.dnd5e.actors24.Actor.mmSuccubus000000]{Сукуб}"
+    },
+    "FNCHezQEOJoukpBO": {
+     "description": "Ультролот"
+    },
+    "Rg4S4iYh5EZtrE39": {
+     "description": "@UUID[Compendium.dnd5e.actors24.Actor.mmVrock000000000]{Врок}"
+    },
+    "Q2qN5Nx2eUTi61RL": {
+     "description": "@UUID[Compendium.dnd5e.actors24.Actor.mmXorn0000000000]{Зорн}"
+    }
+   }
+  },
+  "dmgManualOfGolem": {
+   "name": "Посібник із големів: вид, час і вартість",
+   "results": {
+    "7I6vQPv0T86eyaR4": {
+     "description": "<strong>Голем:</strong> глиняний голем<br /><strong>Час:</strong> 30 днів<br /><strong>Вартість:</strong> 65 000 зм"
+    },
+    "OkN7NDendLyIZpeN": {
+     "description": "<strong>Голем:</strong> голем із плоті<br /><strong>Час:</strong> 60 днів<br /><strong>Вартість:</strong> 50 000 зм"
+    },
+    "fDMIU1f5wTvvhGYg": {
+     "description": "<strong>Голем:</strong> залізний голем<br /><strong>Час:</strong> 120 днів<br /><strong>Вартість:</strong> 100 000 зм"
+    },
+    "4Jv2P9MWTX6Hk8kO": {
+     "description": "<strong>Голем:</strong> кам'яний голем<br /><strong>Час:</strong> 90 днів<br /><strong>Вартість:</strong> 80 000 зм"
+    }
+   }
+  },
+  "dmgNecklaceOfPra": {
+   "name": "Види намистин молитовного намиста",
+   "results": {
+    "DGX7VRis7cyeKc3W": {
+     "description": "Намистина благословення: @UUID[Compendium.dnd5e.spells24.Item.phbsplBless00000]{«Благословення»}"
+    },
+    "rO4l6hUX4STCaLnr": {
+     "description": "Намистина лікування: @UUID[Compendium.dnd5e.spells24.Item.phbsplCureWounds]{«Лікування ран»} (версія 2-го рівня)"
+    },
+    "AYyoSc0yTxndZKvK": {
+     "description": "Намистина ласки: @UUID[Compendium.dnd5e.spells24.Item.phbsplGreaterRes]{«Більше відновлення»}"
+    },
+    "rLL2e4XBcPzZ10so": {
+     "description": "Намистина кари: @UUID[Compendium.dnd5e.spells24.Item.phbsplShiningSmi]{«Сяйна кара»}"
+    },
+    "EIMC5cl350CzhRLU": {
+     "description": "Намистина прикликання: @UUID[Compendium.dnd5e.spells24.Item.phbsplGuardianof]{«Страж віри»}"
+    },
+    "b0h1ljFd14vqLQSO": {
+     "description": "Намистина ходи вітру: @UUID[Compendium.dnd5e.spells24.Item.phbsplWindWalk00]{«Хода вітру»}"
+    }
+   }
+  },
+  "dmgPotionOfResis": {
+   "name": "Зілля опору: вид опору",
+   "results": {
+    "jYpzxdXBzoZCjllp": {
+     "description": "Кислота"
+    },
+    "3oIOBK8BgRYfKafk": {
+     "description": "Холод"
+    },
+    "XKHBRiYlsavqLLeO": {
+     "description": "Вогонь"
+    },
+    "RNYLvvsXg3HisLPS": {
+     "description": "Силове"
+    },
+    "yp10YxYVnVXwyUlZ": {
+     "description": "Блискавка"
+    },
+    "TwHkuphOIWzxjrfb": {
+     "description": "Некротика"
+    },
+    "3Kw9mPUhp1uLXn0d": {
+     "description": "Отрута"
+    },
+    "3lYokZU6Ne0J9HkI": {
+     "description": "Психіка"
+    },
+    "Uyak5Ygg0HNnRFiE": {
+     "description": "Сяйво"
+    },
+    "RcsCTzBmpfhAxfuw": {
+     "description": "Грім"
+    }
+   }
+  },
+  "dmgRingOfResista": {
+   "name": "Перстень опору: тип ушкоджень і камінь",
+   "results": {
+    "n5eFVZKGRo6Rxy4a": {
+     "description": "@UUID[Compendium.dnd5e.equipment24.Item.dmgRingOfResista.ActiveEffect.dBl3gfYXWn7YguDb]{Кислота (перлина)}"
+    },
+    "xnFb80dWJtRoNx7k": {
+     "description": "@UUID[Compendium.dnd5e.equipment24.Item.dmgRingOfResista.ActiveEffect.P5fYc9OEg5GKGgkR]{Вогонь (гранат)}"
+    },
+    "e0N3YSm0uveQ1gWw": {
+     "description": "@UUID[Compendium.dnd5e.equipment24.Item.dmgRingOfResista.ActiveEffect.8IIAYzI3gqAJIBYo]{Вогонь (гранат)}"
+    },
+    "97EfeVQ5Nh5wQhtY": {
+     "description": "@UUID[Compendium.dnd5e.equipment24.Item.dmgRingOfResista.ActiveEffect.ivnRnslXhD6UZH0L]{Силове (сапфір)}"
+    },
+    "J3sfMzhF6UTSGgGq": {
+     "description": "@UUID[Compendium.dnd5e.equipment24.Item.dmgRingOfResista.ActiveEffect.96wcenml9tk62g37]{Блискавка (цитрин)}"
+    },
+    "sHcZrNeK31eYvQZC": {
+     "description": "@UUID[Compendium.dnd5e.equipment24.Item.dmgRingOfResista.ActiveEffect.9r8SX6QYbeLa780J]{Некротика (гагат)}"
+    },
+    "W4X3OE4buVrrguLW": {
+     "description": "@UUID[Compendium.dnd5e.equipment24.Item.dmgRingOfResista.ActiveEffect.9r8SX6QYbeLa780J]{Отрута (аметист)}"
+    },
+    "XqDcxMZ5OtPAXIJ6": {
+     "description": "@UUID[Compendium.dnd5e.equipment24.Item.dmgRingOfResista.ActiveEffect.ls5HwdyGS36zGNsf]{Психіка (нефрит)}"
+    },
+    "xw4IIE7xXkMBNDyT": {
+     "description": "@UUID[Compendium.dnd5e.equipment24.Item.dmgRingOfResista.ActiveEffect.zgCVJEc1e9dCj7Ut]{Сяйво (топаз)}"
+    },
+    "UWx3HTlcdQYzQnI0": {
+     "description": "@UUID[Compendium.dnd5e.equipment24.Item.dmgRingOfResista.ActiveEffect.JA9aLSXZ6W3O0W9l]{Грім (шпінель)}"
+    }
+   }
+  },
+  "dmgRobeOfUsefulI": {
+   "name": "Мантія корисних речей",
+   "results": {
+    "OUgwmAmcltOGuJsv": {
+     "description": "Мішечок: [[/award 100GP]]"
+    },
+    "rELmjJyELlRSGiTq": {
+     "description": "Срібна скринька (1 фут завдовжки, 6 дюймів завширшки й завглибшки) вартістю 500 зм"
+    },
+    "BoW7DYNLCYDUNXBh": {
+     "description": "Залізні двері (до 10 футів завширшки й 10 футів заввишки, із засувом з одного боку на ваш вибір), які ви можете поставити в отвір у межах досяжності; двері набувають форми отвору, самі кріпляться й навішуються на завіси"
+    },
+    "OLwbPjkoRICTyupR": {
+     "description": "10 самоцвітів вартістю 100 зм кожен"
+    },
+    "5gwQ3GAy1yILxjoG": {
+     "description": "Дерев'яна драбина (24 фути завдовжки)"
+    },
+    "3WMrqVawmzUN3Mup": {
+     "description": "@UUID[Compendium.dnd5e.actors24.Actor.mmRidingHorse000]{Верховий кінь} із сідлом для верхової їзди"
+    },
+    "af27HCC1qAytgiox": {
+     "description": "Відкрита яма (10-футовий куб), яку ви можете розмістити на землі в межах 10 футів від себе"
+    },
+    "9A6nqy0pMCsnIUhN": {
+     "description": "4 @UUID[Compendium.dnd5e.equipment24.Item.phbagPotionofHea]{зілля зцілення}"
+    },
+    "7hpFhlBHSmTvOXym": {
+     "description": "@UUID[Compendium.dnd5e.actors24.Actor.phbmobRowboat000]{Весловий човен} (12 футів завдовжки)"
+    },
+    "6cvuu0JdRm1kxS3d": {
+     "description": "Сувій закляття з одним закляттям 1-го, 2-го чи 3-го рівня (на ваш вибір)"
+    },
+    "gElJkfuYLWEebRy1": {
+     "description": "2 @UUID[Compendium.dnd5e.actors24.Actor.mmMastiff0000000]{мастифи}"
+    },
+    "0faRhBZEgCVjdAWS": {
+     "description": "Вікно (2 на 4 фути, до 2 футів завглибшки), яке ви можете розмістити на вертикальній поверхні в межах досяжності"
+    }
+   }
+  },
+  "dmgSphereOfAnnih": {
+   "name": "Взаємодія зі сферою знищення: наслідки",
+   "results": {
+    "jcbSwmojW07pbuSR": {
+     "description": "Сферу знищено."
+    },
+    "bjcgoj9e1pNuEgoz": {
+     "description": "Сфера проходить крізь портал або в позавимірний простір."
+    },
+    "Bzi6el4tj31VYJo6": {
+     "description": "Просторовий розлам переносить сферу й кожну істоту та об'єкт у межах 180 футів від неї на випадковий план буття."
+    }
+   }
+  },
+  "dmgWandOfWonderE": {
+   "name": "Ефекти палички чудес",
+   "description": "<p>Таблиця ефектів для @UUID[Compendium.dnd5e.equipment24.Item.dmgWandOfWonder0]{палички чудес}, у якій ефекти, де це можливо, зроблено діями предмета.</p>",
+   "results": {
+    "2I7bZrYZgzKuOSf6": {
+     "description": "Ви накладаєте закляття, що виходить із вибраної точки. Закляття визначає кидок 1d10: 1–2 — @UUID[Compendium.dnd5e.spells24.Item.phbsplDarkness00]{«Темрява»}; 3–4 — @UUID[Compendium.dnd5e.spells24.Item.phbsplFaerieFire]{«Вогонь фей»}; 5–6 — @UUID[Compendium.dnd5e.spells24.Item.phbsplFireball00]{«Вогняна куля»}; 7–8 — @UUID[Compendium.dnd5e.spells24.Item.phbsplSlow000000]{«Сповільнення»}; 9–10 — @UUID[Compendium.dnd5e.spells24.Item.phbsplStinkingCl]{«Смердюча хмара»}."
+    },
+    "MgohXc5L0ALOJ9J1": {
+     "description": "У вибраній точці нічого не стається. Натомість ви отримуєте стан &amp;Reference[Stunned] до початку свого наступного ходу: ви певні, що сталося щось неймовірне."
+    },
+    "NdZZ0RbaqUnMmpsZ": {
+     "description": "Ви накладаєте @UUID[Compendium.dnd5e.spells24.Item.phbsplGustofWind]{«Порив вітру»}. Лінія, яку створює закляття, тягнеться від вас до вибраної точки."
+    },
+    "AOZqEKwIPSsmYlWH": {
+     "description": "У вибраній точці нічого не стається. Натомість ви зазнаєте [[/damage 1d6 type=psychic]]{1d6 ушкоджень психікою}."
+    },
+    "By7IyRJgT1XLmT7p": {
+     "description": "Упродовж 1 хвилини в циліндрі заввишки 120 футів і радіусом 60 футів із центром у вибраній точці періщить злива. Увесь цей час область ефекту — &amp;Reference[Lightly Obscured]{легко затьмарена}."
+    },
+    "VTPznWLFXBljIIpo": {
+     "description": "Хмара з 600 величезних метеликів заповнює циліндр заввишки 60 футів і радіусом 30 футів із центром у вибраній точці. Метелики лишаються на 10 хвилин, і весь цей час область ефекту — &amp;Reference[Heavily Obscured]{сильно затьмарена}."
+    },
+    "tJmickpM5EOCde6g": {
+     "description": "Ви накладаєте @UUID[Compendium.dnd5e.spells24.Item.phbsplLightningB]{«Розряд блискавки»}. Лінія, яку створює закляття, тягнеться від вас до вибраної точки."
+    },
+    "mHnstASeHRgEcEam": {
+     "description": "Найближча до вибраної точки істота збільшується, ніби ви наклали на неї @UUID[Compendium.dnd5e.spells24.Item.phbsplEnlargeRed]{«Збільшення/зменшення»}. Якщо ця ціль — не ви і закляття не може на неї подіяти, ціллю натомість стаєте ви."
+    },
+    "8G9Ky0WzPb8UnJQF": {
+     "description": "У незайнятому просторі якнайближче до вибраної точки з'являється створена магією істота. Вона вам не підкоряється, діє так, як зазвичай, і зникає через 1 годину або коли її пункти здоров'я знизяться до 0. Яка істота з'явиться, визначає кидок [[/r 1d4]]: 1 — носоріг; 2 — слон; 3–4 — щур."
+    },
+    "oHSWbZhRqZmbGK8c": {
+     "description": "Трава вкриває круг землі радіусом 60 футів, центр якого якнайближче до вибраної точки. Трава, що вже росла там, стає вдесятеро вищою, ніж звичайно, і лишається такою 1 хвилину."
+    },
+    "SEbtgSxovGRCQ4Dq": {
+     "description": "Об'єкт на вибір майстра зникає на Ефірному плані. Його ніхто не має носити чи тримати, він має бути в межах 120 футів від вибраної точки й не більшим за 10 футів у жодному вимірі. Якщо таких об'єктів у межах дальності немає, нічого не стається."
+    },
+    "caPlRb51hUbh7kir": {
+     "description": "У вибраній точці нічого не стається. Натомість ви зменшуєтеся, ніби наклали на себе @UUID[Compendium.dnd5e.spells24.Item.phbsplEnlargeRed]{«Збільшення/зменшення»}, і лишаєтеся такими 1 хвилину."
+    },
+    "Fhw5JKvvrZgJOOz7": {
+     "description": "На найближчій до вибраної точки істоті виростає листя. Якщо його не обірвати, через 24 години воно побуріє й опаде."
+    },
+    "ydNv7BubjEfpgVDa": {
+     "description": "У вибраній точці нічого не стається. Натомість від вас 30-футовою еманацією розходиться спалах барвистого мерехтливого світла. Кожна істота в цій області має успішно пройти [[/save con 15]]{рятівний кидок статури КС 15}, інакше отримує стан &amp;Reference[Blinded] на 1 хвилину. Наприкінці кожного свого ходу істота повторює рятівний кидок і в разі успіху звільняється від ефекту."
+    },
+    "AnmrUluiTuPEDidg": {
+     "description": "У вибраній точці нічого не стається. Натомість ви накладаєте @UUID[Compendium.dnd5e.spells24.Item.phbsplInvisibili]{«Невидимість»} на себе."
+    },
+    "A5UAwk4VoCaxFJ5F": {
+     "description": "У вибраній точці нічого не стається. Натомість із кінчика палички до вибраної точки Лінією завдовжки 30 футів і завширшки 5 футів виривається потік самоцвітів вартістю 1 зм кожен: [[/r 1d4*10 #Самоцвіти]]. Кожен самоцвіт завдає [[/damage 1 type=bludgeoning]]{1 ушкодження дробленням}, а загальні ушкодження від самоцвітів діляться порівну між усіма істотами в Лінії."
+    },
+    "0oGFkNQHSlt9HzJY": {
+     "description": "Ви накладаєте @UUID[Compendium.dnd5e.spells24.Item.phbsplPolymorph0]{«Перевтілення»} на найближчу до вибраної точки істоту. Її нову подобу визначає кидок [[/r 1d4]]: 1 — чорний ведмідь; 2 — гігантська оса; 3–4 — жаба."
+    },
+    "4cFS9yfJW2gakbcA": {
+     "description": "Найближча до вибраної точки істота робить [[/save con 15]]{рятівний кидок статури КС 15}. У разі провалу вона отримує стан &amp;Reference[Restrained] і починає кам'яніти. Поки істота так скута, вона повторює рятівний кидок наприкінці свого наступного ходу. У разі успіху ефект закінчується. У разі провалу істота отримує стан &amp;Reference[Petrified] замість стану «Скутий». Скам'яніння триває, доки істоту не звільнить закляття @UUID[Compendium.dnd5e.spells24.Item.phbsplGreaterRes]{«Більше відновлення»} чи схожа магія."
+    }
+   }
+  },
+  "dmg13CardDeckOfM": {
+   "name": "Таємнича колода: 13 карт",
+   "results": {
+    "v5WZsl3D7AcVp8kv": {
+     "name": "Евріала"
+    },
+    "imEKznlZEE0rSsLx": {
+     "name": "Полум'я"
+    },
+    "Tzf8H1DJyFsmBqaN": {
+     "name": "Блазень"
+    },
+    "AEVEm8pwZd8HZEaf": {
+     "name": "Ключ"
+    },
+    "H6PRkRifUyITp5Ph": {
+     "name": "Лицар"
+    },
+    "q7k0kww4KOcCQh8Z": {
+     "name": "Місяць"
+    },
+    "7h9jMXFIxBKzjivk": {
+     "name": "Пройдисвіт"
+    },
+    "EiuOGVBwrd5dzY1O": {
+     "name": "Руїна"
+    },
+    "sT9ULq3ZPnBuh0AY": {
+     "name": "Череп"
+    },
+    "ckQqX5zhGyji2SBo": {
+     "name": "Зірка"
+    },
+    "XoGa3OMCvqVJ1iUS": {
+     "name": "Сонце"
+    },
+    "oRpNqb5LQrTBwcdV": {
+     "name": "Трон"
+    },
+    "xzCuVY29JwIHHgbB": {
+     "name": "Порожнеча"
+    }
+   }
+  },
+  "dmg22CardDeckOfM": {
+   "name": "Таємнича колода: 22 карти",
+   "results": {
+    "5WGqQRDzxKVqIgoI": {
+     "name": "Рівновага"
+    },
+    "k0SXf6JEb7Eairsz": {
+     "name": "Комета"
+    },
+    "APmmNA5Z3jQQG2U0": {
+     "name": "Підземелля"
+    },
+    "JT3pbm7yJ23CiCqT": {
+     "name": "Евріала"
+    },
+    "JIVjZDR7dWYLBJi4": {
+     "name": "Долі"
+    },
+    "kGl8BbIhwg7Ptesu": {
+     "name": "Полум'я"
+    },
+    "dG8deoNGQdNwnJRf": {
+     "name": "Дурень"
+    },
+    "GUJztKPsgSVX7R39": {
+     "name": "Самоцвіт"
+    },
+    "trQNDzdEF19fadQK": {
+     "name": "Блазень"
+    },
+    "D9Z08jw6cnu1UMjo": {
+     "name": "Ключ"
+    },
+    "bEMGelUnEQGCNIch": {
+     "name": "Лицар"
+    },
+    "sxKB8VQEBh0roKnc": {
+     "name": "Місяць"
+    },
+    "1HtTelpxxOAc4vID": {
+     "name": "Головоломка"
+    },
+    "9isSpLlYLL5h2Aoa": {
+     "name": "Пройдисвіт"
+    },
+    "nIAzWt9uXY5U3kSz": {
+     "name": "Руїна"
+    },
+    "nvT66fqxT99k5jKd": {
+     "name": "Мудрець"
+    },
+    "DAzY7u6xTitMeoB6": {
+     "name": "Череп"
+    },
+    "petFp3KELvvag9R3": {
+     "name": "Зірка"
+    },
+    "WN6avNTrKLMyCRVD": {
+     "name": "Сонце"
+    },
+    "xVsjx6HCackwxQ1O": {
+     "name": "Кігті"
+    },
+    "rMJiKI5wApRiSebO": {
+     "name": "Трон"
+    },
+    "93Y3C0JT1dJtoFwW": {
+     "name": "Порожнеча"
+    }
+   }
+  },
+  "dmg14RandomMagic": {
+   "name": "Рівні 1–4",
+   "results": {
+    "Gg7nCEigZCqf4nyB": {
+     "description": "Звичайний"
+    },
+    "sJKMwd6smS2MRi1P": {
+     "description": "Незвичайний"
+    },
+    "MACKprVCqnKad9M3": {
+     "description": "Рідкісний"
+    }
+   }
+  },
+  "dmg1116RandomMag": {
+   "name": "Рівні 11–16",
+   "results": {
+    "61n4jrBVj6TnA0jy": {
+     "description": "Звичайний"
+    },
+    "hAbp3qGIHSaiOHKt": {
+     "description": "Незвичайний"
+    },
+    "TP7sKSXl0vmTmsmz": {
+     "description": "Рідкісний"
+    },
+    "FI2rkXDgk1wOpIXY": {
+     "description": "Дуже рідкісний"
+    },
+    "hG3yZoeUz7ey3Nbz": {
+     "description": "Легендарний"
+    }
+   }
+  },
+  "dmg1720RandomMag": {
+   "name": "Рівні 17–20",
+   "results": {
+    "9KZ1W2N2TeA0Nviv": {
+     "description": "Рідкісний"
+    },
+    "XYaGJR9QsX4QheAN": {
+     "description": "Дуже рідкісний"
+    },
+    "AhqH3sbaz4qji2jI": {
+     "description": "Легендарний"
+    }
+   }
+  },
+  "dmg510RandomMagi": {
+   "name": "Рівні 5–10",
+   "results": {
+    "BfCedvnPTTAwkb1N": {
+     "description": "Звичайний"
+    },
+    "IwfBiK8JLRPOzRVP": {
+     "description": "Незвичайний"
+    },
+    "Y59GJGrOrBcGmIMl": {
+     "description": "Рідкісний"
+    },
+    "rhVTXTughS2Dexzv": {
+     "description": "Дуже рідкісний"
+    }
+   }
+  },
+  "dmgSenAlignment0": {
+   "name": "Світогляд",
+   "results": {
+    "HaGsk3odLNg4sF8C": {
+     "description": "Законно добрий"
+    },
+    "N2puDdiTsMaS2ZVa": {
+     "description": "Нейтрально добрий"
+    },
+    "fO9KQdZ47YlokV5E": {
+     "description": "Хаотично добрий"
+    },
+    "kz8hcyPc2uE3K34P": {
+     "description": "Законно нейтральний"
+    },
+    "OzctcEiStYZZ1HMS": {
+     "description": "Нейтральний"
+    },
+    "pOEQJL67y863YIed": {
+     "description": "Хаотично нейтральний"
+    },
+    "jbBP7ixoJDUANp8i": {
+     "description": "Законно злий"
+    },
+    "v1Pl8lZvAkXB6z6X": {
+     "description": "Нейтрально злий"
+    },
+    "vzBNXh4m46S5Rr1X": {
+     "description": "Хаотично злий"
+    }
+   }
+  },
+  "dmgSenCommunicat": {
+   "name": "Спілкування",
+   "results": {
+    "81Hqjkrnbx1sSwOJ": {
+     "description": "Предмет спілкується, передаючи емоції істоті, яка його носить чи орудує ним."
+    },
+    "mO16jIRjET7lrS3e": {
+     "description": "Предмет розмовляє однією чи кількома мовами."
+    },
+    "CZz643QK97uhNWCX": {
+     "description": "Предмет розмовляє однією чи кількома мовами. Крім того, він може спілкуватися телепатично з будь-якою істотою, яка його носить чи орудує ним."
+    }
+   }
+  },
+  "dmgPotionMiscibi": {
+   "name": "Змішування зілля",
+   "results": {
+    "nzczvt9tOAWk3pcO": {
+     "description": "Обидва зілля втрачають дію, а суміш спричиняє магічний вибух у сфері радіусом 5 футів із центром у собі. Кожна істота в цій області зазнає [[/damage 4d10 type=force]]{4d10 силових ушкоджень}."
+    },
+    "YOg721h1c08NTssm": {
+     "description": "Обидва зілля втрачають дію, а суміш стає отрутою для ковтання на ваш вибір (див. @UUID[Compendium.dnd5e.content24.JournalEntry.dmgDmsToolbox000.JournalEntryPage.UfAEdm3LbTzvQHC5]{«Отрута»})."
+    },
+    "fMSHjSMweAnnZYsn": {
+     "description": "Обидва зілля втрачають дію."
+    },
+    "KxvMJW5a8Nr7wWCg": {
+     "description": "Одне зілля втрачає дію."
+    },
+    "QqB2o1VFtAJmFrCD": {
+     "description": "Обидва зілля діють, але їхні числові ефекти й тривалість зменшено вдвічі. Якщо в зілля немає ні числового ефекту, ні тривалості, воно натомість втрачає дію."
+    },
+    "OuMyVYWmto2IanjY": {
+     "description": "Обидва зілля діють як звичайно."
+    },
+    "bSAO3Vx0LrbFecwI": {
+     "description": "Обидва зілля діють, але числові ефекти й тривалість одного з них <span>подвоєно</span>. Якщо в жодному із зіль нема чого подвоїти, обидва діють як звичайно."
+    },
+    "TsdsAf1A9DydPzVQ": {
+     "description": "Діє лише одне зілля, зате його ефект постійний. Зробіть постійним найпростіший ефект або той, що здається найцікавішим. Наприклад, зілля зцілення може збільшити максимум пунктів здоров'я того, хто випив, на [[/roll 2d4 + 2]], а зілля невидимості — дати стан «Невидимий» безстроково. На ваш розсуд, закляття «Розвіювання магії» чи схожа магія може припинити цей тривалий ефект."
+    }
+   }
+  },
+  "dmgSenSenses0000": {
+   "name": "Чуття",
+   "results": {
+    "Ci8p2gyHULtiT1Uw": {
+     "description": "Слух і звичайний зір на 30 футів"
+    },
+    "ZTU8T3tLr5DEtyUi": {
+     "description": "Слух і звичайний зір на 60 футів"
+    },
+    "GEjkKdxm7q5XvDuM": {
+     "description": "Слух і звичайний зір на 120 футів"
+    },
+    "pOJu9D3HQQlGSpoQ": {
+     "description": "Слух і темний зір на 120 футів"
+    }
+   }
+  },
+  "dmgSenSpecialPur": {
+   "name": "Особлива мета",
+   "results": {
+    "R02Xt6fkm8XdbWLk": {
+     "description": "<strong>Світоглядна.</strong> Предмет прагне перемогти чи знищити тих, чий світогляд цілком протилежний. Такий предмет ніколи не буває нейтральним."
+    },
+    "kRr85em4JParVCQy": {
+     "description": "<strong>Згуба.</strong> Предмет прагне зашкодити істотам певного типу чи знищити їх, наприклад конструктів, погані або невмерлих."
+    },
+    "SskIQAsN9L231Aip": {
+     "description": "<strong>Шукач творця.</strong> Предмет шукає свого творця й хоче зрозуміти, навіщо його створено."
+    },
+    "8DsIidU6KrIK8aA3": {
+     "description": "<strong>Шукач долі.</strong> Предмет вірить, що йому та його носієві судилися ключові ролі в майбутніх подіях."
+    },
+    "XH6KU6wUB5VOaUb6": {
+     "description": "<strong>Руйнівник.</strong> Предмет жадає руйнування й підбурює того, хто ним користується, битися без розбору."
+    },
+    "7JK4YLaze4s1z8ww": {
+     "description": "<strong>Шукач слави.</strong> Предмет прагне уславитися як найвеличніший магічний предмет світу, здобуваючи своєму власникові славу чи лиху славу."
+    },
+    "FbFyLC891jvuiPLY": {
+     "description": "<strong>Шукач знань.</strong> Предмет жадає знань або твердо вирішив розкрити таємницю, дізнатися секрет чи розгадати загадкове пророцтво."
+    },
+    "QKFHYR8MSe1IBVyW": {
+     "description": "<strong>Захисник.</strong> Предмет прагне боронити певний різновид істот, наприклад ельфів чи вовкулак."
+    },
+    "8ymxZZK5xEeJVyR8": {
+     "description": "<strong>Шукач спорідненої душі.</strong> Предмет шукає інший розумний магічний предмет, можливо, схожий на себе."
+    },
+    "m3bxgqbRQWUJCSwh": {
+     "description": "<strong>Храмовник.</strong> Предмет прагне боронити служителів та інтереси певного божества."
+    }
+   }
+  },
+  "phbgenCardinalDi": {
+   "name": "Сторони світу",
+   "results": {
+    "DNSpGtmvbcTFYI70": {
+     "description": "Північ"
+    },
+    "tKlkAqCz2QJZMRaB": {
+     "description": "Схід"
+    },
+    "OkQWirC6VKB68BXa": {
+     "description": "Південь"
+    },
+    "CyJrrodLJ2WzWGqT": {
+     "description": "Захід"
+    }
+   }
+  },
+  "phbsplConfusionB": {
+   "name": "Поведінка в сум'ятті",
+   "description": "<p>Поведінка в цьому ході</p>",
+   "results": {
+    "wOokSBLpTsUWBccD": {
+     "description": "Ціль не виконує дій і використовує все своє переміщення, щоб рухатися. Киньте [[/r 1d4]], щоб визначити напрямок: 1 — північ; 2 — схід; 3 — південь; 4 — захід."
+    },
+    "VTOEaomsUWS6eaCb": {
+     "description": "Ціль не рухається й не виконує дій."
+    },
+    "usPRYhAMow3voSIj": {
+     "description": "Ціль не рухається й виконує дію «Атака», щоб здійснити одну атаку ближнього бою по випадковій істоті в межах досяжності. Якщо в межах досяжності нікого немає, ціль не виконує дії."
+    },
+    "Vk9ifvOs3jxCZhvd": {
+     "description": "Ціль сама вибирає свою поведінку."
+    },
+    "8oHL5jQ0fXbXGpuf": {
+     "name": "Сторони світу"
+    }
+   }
+  },
+  "phbPrismaticLaye": {
+   "name": "Веселкові шари",
+   "results": {
+    "t0CrtbVhYtW3a7Lt": {
+     "name": "Червоний",
+     "description": "<p><em>Провал:</em> [[/damage 12d6 fire]]{12d6 ушкоджень вогнем}.</p><p><em>Успіх:</em> половина цих ушкоджень.</p><p><em>Додаткові ефекти</em>: немагічні атаки дальнього бою не проходять крізь цей шар; він руйнується, якщо зазнає щонайменше 25 ушкоджень холодом.</p>"
+    },
+    "jAjDgUISYpf5GnE5": {
+     "name": "Помаранчевий",
+     "description": "<p><em>Провал:</em> [[/damage 12d6 acid]]{12d6 ушкоджень кислотою}.</p><p><em>Успіх:</em> половина цих ушкоджень.</p><p><em>Додаткові ефекти:</em> магічні атаки дальнього бою не проходять крізь цей шар; його руйнує сильний вітер (наприклад, від закляття <em>«Порив вітру»</em>).</p>"
+    },
+    "6ofDupJRAkCwQL5d": {
+     "name": "Жовтий",
+     "description": "<p><em>Провал:</em> [[/damage 12d6 lightning]]{12d6 ушкоджень блискавкою}.</p><p><em>Успіх:</em> половина цих ушкоджень.</p><p><em>Додаткові ефекти:</em> шар руйнується, якщо зазнає щонайменше 60 силових ушкоджень.</p>"
+    },
+    "uA69bAczU0ATdEt4": {
+     "name": "Зелений",
+     "description": "<p><em>Провал:</em> [[/damage 12d6 poison]]{12d6 ушкоджень отрутою}.</p><p><em>Успіх:</em> половина цих ушкоджень.</p><p><em>Додаткові ефекти:</em> цей шар руйнує закляття <em>«Прохід крізь стіну»</em> або інше закляття такого самого чи вищого рівня, здатне відкрити портал у твердій поверхні.</p>"
+    },
+    "0UVk1kE4Nz7qMSlj": {
+     "name": "Синій",
+     "description": "<p><em>Провал:</em> [[/damage 12d6 cold]]{12d6 ушкоджень холодом}.</p><p><em>Успіх:</em> половина цих ушкоджень.</p><p><em>Додаткові ефекти:</em> шар руйнується, якщо зазнає щонайменше 25 ушкоджень вогнем.</p>"
+    },
+    "b1ryx7FwWLGwgQiQ": {
+     "name": "Індиговий",
+     "description": "<p><em>Провал:</em> ціль отримує стан &amp;Reference[Restrained] і наприкінці кожного свого ходу робить [[/save con]]{рятівний кидок статури}. Після трьох успіхів стан закінчується. Після трьох провалів ціль отримує стан &amp;Reference[Petrified], доки її не звільнить ефект на зразок закляття <em>«Більше відновлення»</em>. Успіхи й провали не мусять іти поспіль; лічіть їх, доки ціль не набере три однакові.</p><p><em>Додаткові ефекти:</em> крізь цей шар не можна накладати закляття; його руйнує яскраве світло від закляття <em>«Денне світло»</em>.</p>"
+    },
+    "cbfHzGC7oLI48i1F": {
+     "name": "Фіолетовий",
+     "description": "<p><em>Провал:</em> ціль отримує стан &amp;Reference[Blinded] і на початку вашого наступного ходу робить [[/save wis]]{рятівний кидок мудрості}. У разі успіху стан закінчується. У разі провалу стан закінчується, а істота телепортується на інший план буття (на вибір майстра).</p><p><em>Додаткові ефекти:</em> цей шар руйнує <em>«Розвіювання магії»</em>.</p>"
+    }
+   }
+  },
+  "phbPrismaticRays": {
+   "name": "Веселкові промені",
+   "results": {
+    "Yh9bG6idhWWwUmdS": {
+     "name": "Червоний",
+     "description": "<p><em>Провал:</em> [[/damage 12d6 fire]]{12d6 ушкоджень вогнем}.</p><p><em>Успіх:</em> половина цих ушкоджень.</p>"
+    },
+    "WtYqe4zm1DJyXmI5": {
+     "name": "Помаранчевий",
+     "description": "<p><em>Провал:</em> [[/damage 12d6]]{12d6 ушкоджень} кислотою.</p><p><em>Успіх:</em> половина цих ушкоджень.</p>"
+    },
+    "DYdvoPQwjzkQAmOz": {
+     "name": "Жовтий",
+     "description": "<p><em>Провал:</em> [[/damage 12d6 lightning]]{12d6 ушкоджень блискавкою}.</p><p><em>Успіх:</em> половина цих ушкоджень.</p>"
+    },
+    "VJ0WNUsuWtNqlr7M": {
+     "name": "Зелений",
+     "description": "<p><em>Провал:</em> [[/damage 12d6 poison]]{12d6 ушкоджень отрутою}.</p><p><em>Успіх:</em> половина цих ушкоджень.</p>"
+    },
+    "xZgEE34Oi8lV3z8S": {
+     "name": "Синій",
+     "description": "<p><em>Провал:</em> [[/damage 12d6 cold]]{12d6 ушкоджень холодом}.</p><p><em>Успіх:</em> половина цих ушкоджень.</p>"
+    },
+    "9roEeqKHIauLWYsP": {
+     "name": "Індиговий",
+     "description": "<p><em>Провал:</em> ціль отримує стан &amp;Reference[Restrained] і наприкінці кожного свого ходу робить [[/save con]]{рятівний кидок статури}. Після трьох успіхів стан закінчується. Після трьох провалів ціль отримує стан &amp;Reference[Petrified], доки її не звільнить ефект на зразок закляття <em>«Більше відновлення»</em>. Успіхи й провали не мусять іти поспіль; лічіть їх, доки ціль не набере три однакові.</p>"
+    },
+    "YRy23VFeS34ZU0kN": {
+     "name": "Фіолетовий",
+     "description": "<p><em>Провал:</em> ціль отримує стан &amp;Reference[Blinded] і на початку вашого наступного ходу робить [[/save wis]]{рятівний кидок мудрості}. У разі успіху стан закінчується. У разі провалу стан закінчується, а істота телепортується на інший план буття (на вибір майстра).</p>"
+    },
+    "w7WNMlR1c0Bmsj1l": {
+     "name": "Особливий",
+     "description": "<p>Ціль уражають два промені. Киньте двічі, перекидаючи кожну 8.</p>"
+    }
+   }
+  },
+  "phbElvenLineage0": {
+   "name": "Ельфійський рід",
+   "description": "<p>Ви належите до роду, що дає вам надприродні можливості.</p>",
+   "results": {
+    "BnLtNGVLIwk3q6Hf": {
+     "name": "Ельф (дроу)"
+    },
+    "fRp61b2M2UirSn1B": {
+     "name": "Ельф (високий)"
+    },
+    "A4xbZelWo8bO7tfV": {
+     "name": "Ельф (лісовий)"
+    }
+   }
+  },
+  "phbFiendishLegac": {
+   "name": "Спадок погані",
+   "description": "<p>Ви отримали спадок, що дає вам надприродні можливості.</p>",
+   "results": {
+    "BDTDezjTIxlDKI0W": {
+     "name": "Тифлінг (безодняний)"
+    },
+    "az5LLssMmXKwVuVN": {
+     "name": "Тифлінг (хтонічний)"
+    },
+    "rgmgNUmrPVv1e7Dz": {
+     "name": "Тифлінг (пекельний)"
+    }
+   }
+  },
+  "phbGnomishLineag": {
+   "name": "Гномський родовід",
+   "description": "<p>Ви належите до роду, що дає вам надприродні можливості.</p>",
+   "results": {
+    "AIWT6lRqac4IYvnv": {
+     "name": "Гном (лісовий)"
+    },
+    "tErs3uTFNYKl3gAu": {
+     "name": "Гном (скельний)"
+    }
+   }
+  },
+  "phbsplReincarnat": {
+   "name": "Вид після реінкарнації",
+   "description": "<p>Киньте [[/r 1d10]] і визначте за таблицею нижче вид нового тіла, або майстер вибирає інший вид, доступний гравцям.</p>",
+   "results": {
+    "DLKTRYgF1vpG4ons": {
+     "description": "Аасімар"
+    },
+    "lCG2E5mLJL43oGk4": {
+     "name": "Драконороджений"
+    },
+    "Ym4LPQm1DMZ3iUBH": {
+     "name": "Дворф"
+    },
+    "9FtTDJCOwnD97SOu": {
+     "name": "Голіаф"
+    },
+    "RI73kNpd5iAababR": {
+     "name": "Півмірок"
+    },
+    "6L3KbE75ugKNdbhg": {
+     "name": "Людина"
+    },
+    "xNcsrma8ucsEEgz3": {
+     "name": "Орк"
+    },
+    "8g4dm4vqB60zPWw5": {
+     "name": "Ельфійський рід"
+    },
+    "PkXN8vlW5cXx8vbB": {
+     "name": "Спадок погані"
+    },
+    "ncs8GLvSuavCJAqf": {
+     "name": "Гномський родовід"
+    }
+   }
+  },
+  "phbsplTeleportMi": {
+   "name": "Результат телепортації",
+   "description": "<p><strong>Ушкодження від халепи:</strong> [[/damage 3d10 type=force]]</p><p><strong>Відстань повз ціль:</strong> [[/r 2d12#Милі]]{2d12 миль} [[/r 1d8#Напрямок]]{Напрямок}</p>",
+   "results": {
+    "RaCnOnLRcJPv11Vf": {
+     "description": "<strong>Постійне коло:</strong> точно в ціль"
+    },
+    "4W9YPHqIIDyt3WbV": {
+     "description": "<strong>Пов'язаний об'єкт:</strong> точно в ціль"
+    },
+    "MgxjepFoJzZqVf1M": {
+     "description": "<strong>Дуже знайоме:</strong> халепа"
+    },
+    "BtifMFAP26aAcDOx": {
+     "description": "<strong>Дуже знайоме:</strong> схоже місце"
+    },
+    "K6jZpSdlRXI1Wg9Q": {
+     "description": "<strong>Дуже знайоме:</strong> повз ціль"
+    },
+    "ZPWjjJxSnyLENM8O": {
+     "description": "<strong>Дуже знайоме:</strong> точно в ціль"
+    },
+    "niANcATD48MDIE5s": {
+     "description": "<strong>Бачене мимохідь:</strong> халепа"
+    },
+    "rPgQoygHRRWRRmIK": {
+     "description": "<strong>Бачене мимохідь:</strong> схоже місце"
+    },
+    "5hV5vL7SYu53EPvb": {
+     "description": "<strong>Бачене мимохідь:</strong> повз ціль"
+    },
+    "KShVQqILsbEKwNQ1": {
+     "description": "<strong>Бачене мимохідь:</strong> повз ціль"
+    },
+    "n7LhrgNZV6rYGYBv": {
+     "description": "<strong>Бачене раз чи описане:</strong> халепа"
+    },
+    "S3FXuqVgRazP23RK": {
+     "description": "<strong>Бачене раз чи описане:</strong> схоже місце"
+    },
+    "LWWefv3FEwkukueE": {
+     "description": "<strong>Бачене раз чи описане:</strong> повз ціль"
+    },
+    "K3Uun9ZfyGTdLNJl": {
+     "description": "<strong>Бачене раз чи описане:</strong> точно в ціль"
+    },
+    "UH8N3zGLSGiLPObv": {
+     "description": "<strong>Хибне місце:</strong> халепа"
+    },
+    "yJ4FhyyZvenG7AJl": {
+     "description": "<strong>Хибне місце:</strong> схоже місце"
+    }
+   }
+  }
+ },
  "folders": {
   "Bag of Tricks": "Мішок хитрощів",
   "Creating a Character": "Створення персонажа",

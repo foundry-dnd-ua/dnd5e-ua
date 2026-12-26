@@ -53,13 +53,22 @@ function postupy(value, translation) {
 // мапі збірника предметів. Add зі «{}» у даних — вада джерела («Magic {} +3»: dnd5e дописав би «Довгий мечMagic {} +3»),
 // тож такій зміні з перекладом зі «{}» конвертер ставить override — «{}» підставляється, як у +1 і +2.
 // Без extract навмисно: оригінальних змін ефектів Babele не запам'ятовує (flags.babele.originalPayload — як і було).
+// Інші тексти, які дописує ефект (2026-12-25): мови («;all spoken or signed languages»), чуття, опис, «на картці чату», назва
+// невпізнаного, особлива ціль — "changeTexts": { "<_id зміни>": "…" }. Ключ — _id, бо ефект дописує в те саме поле й двічі
+// («Бачення невидимого»). Обидва поля мапи ведуть у system.changes, а Babele лишає масив останнього, тож кожен виклик накладає
+// і nameChange, і changeTexts: увесь запис ефекту Babele дає п'ятим аргументом.
 const ЗМІНИ_НАЗВИ = new Set(["override", "add"]);
-function zacharuvannia(value, translation) {
-  if (!Array.isArray(value) || (typeof translation !== "string") || !translation.trim()) return value;
+const єТекст = (т) => (typeof т === "string") && !!т.trim();
+function zacharuvannia(value, translation, _джерело, _збірник, запис) {
+  const назва = запис ? запис.nameChange : translation, тексти = запис?.changeTexts ?? {};
+  if (!Array.isArray(value) || !(єТекст(назва) || Object.values(тексти).some(єТекст))) return value;
   return value.map(зміна => {
-    if ((зміна?.key !== "name") || !ЗМІНИ_НАЗВИ.has(зміна.type)) return зміна;
-    const нова = { ...зміна, value: translation };
-    if ((зміна.type === "add") && translation.includes("{}")) нова.type = "override";
+    const текст = тексти[зміна?._id] ?? (((зміна?.key === "name") && ЗМІНИ_НАЗВИ.has(зміна.type)) ? назва : null);
+    if (!єТекст(текст)) return зміна;
+    // system.target змінюється об'єктом: текст у ньому — лише особлива умова цілі
+    const ціль = (зміна.value !== null) && (typeof зміна.value === "object");
+    const нова = { ...зміна, value: ціль ? { ...зміна.value, affects: { ...зміна.value.affects, special: текст } } : текст };
+    if ((зміна.type === "add") && текст.includes("{}")) нова.type = "override";
     return нова;
   });
 }
@@ -67,6 +76,66 @@ function zacharuvannia(value, translation) {
 Hooks.once("babele.init", (babele) => {
   babele.register({ module: "dnd5e-ua", lang: "uk", dir: "compendium" });
   babele.registerConverters({ "dnd5e-ua.postupy": postupy, "dnd5e-ua.zacharuvannia": zacharuvannia });
+});
+
+// Розбиті ключі dnd5e 6.1.2 (2026-12-24). На 6.0.5 за ключем лежить рядок («DND5E.CHATMESSAGE.Button.rollAttack»), на 6.1.2 —
+// об'єкт (.Full / .Short; у DND5E.Feature.Species — .Label / .LabelLegacy / .Lineage). В одному uk.json обидві форми за тим самим
+// ключем не вмістити, тож рядки лишаються де були, а об'єкти — окремою гілкою DND5EUA_ROZBYTI.<повний ключ>.<частина>.
+// Підставляємо за формою даних, не за номером версії: якщо в англійському запасному (_fallback) за ключем об'єкт, а в нашому
+// перекладі — рядок, кладемо туди наш об'єкт. На 6.0.5 англійський — рядок, тож нічого не міняється; повторний виклик — теж.
+// Порядок у ядрі 14.368: init → завантаження перекладів → i18nInit → setup. Хук dnd5e на i18nInit стоїть раніше за наш і вже
+// переклав підписи CONFIG (preLocalize featureTypes): «Species Feature» у CONFIG.DND5E.featureTypes.race лишився б англійським —
+// його теж міняємо, якщо там саме англійський рядок. Решта 11 ключів читаються під час малювання.
+const РОЗБИТІ = "DND5EUA_ROZBYTI";
+const обєкт = (x) => (x !== null) && (typeof x === "object") && !Array.isArray(x);
+function підставитиРозбиті(i18n = globalThis.game?.i18n, config = globalThis.CONFIG) {
+  if (String(i18n?.lang ?? "").split(".")[0] !== "uk") return 0;
+  const наші = i18n.translations?.[РОЗБИТІ];
+  if (!обєкт(наші)) return 0;
+  const { getProperty, setProperty, deepClone } = foundry.utils;
+  const англ = i18n._fallback ?? {};
+  let підставлено = 0;
+  const обійти = (вузол, шлях) => {
+    for (const [ключ, значення] of Object.entries(вузол)) {
+      if (!обєкт(значення)) continue;
+      const повний = шлях ? `${шлях}.${ключ}` : ключ;
+      if (обєкт(getProperty(англ, повний)) && (typeof getProperty(i18n.translations, повний) === "string")) {
+        setProperty(i18n.translations, повний, deepClone(значення));
+        підставлено++;
+      } else обійти(значення, повний);
+    }
+  };
+  обійти(наші, "");
+  // Підписи виду в CONFIG, які dnd5e уже переклав (на англійську, бо наш рядок не мав .Label): англійське → наше
+  const вид = config?.DND5E?.featureTypes?.race;
+  const англВид = getProperty(англ, "DND5E.Feature.Species"), нашВид = getProperty(i18n.translations, "DND5E.Feature.Species");
+  if (обєкт(вид) && обєкт(англВид) && обєкт(нашВид)) {
+    const замінити = (о) => {
+      for (const [поле, т] of Object.entries(о)) {
+        const частина = Object.keys(англВид).find(ч => (typeof т === "string") && (англВид[ч] === т));
+        if (частина && (typeof нашВид[частина] === "string")) о[поле] = нашВид[частина];
+      }
+    };
+    замінити(вид);
+    if (обєкт(вид.subtypes)) замінити(вид.subtypes);
+  }
+  return підставлено;
+}
+Hooks.once("i18nInit", () => {
+  try { підставитиРозбиті(); }
+  catch (помилка) { console.warn("dnd5e-ua | розбиті ключі dnd5e 6.1.2 не підставлено", помилка); }
+});
+
+// Вікно збірника, відкрите до готовності Babele (2026-12-22). Babele вантажить переклад після входу у світ (хук ready), а
+// бічна панель працює раніше: вікно, відкрите в ці секунди, намальоване зі старим індексом — «Alarm», «Animal Friendship»…
+// Застосувавши переклад, Babele перебудовує індекси й дерева, але перемальовує лише список збірників (ui.compendium), а не
+// відкриті вікна, — тож робимо це тут. Без force закриті вікна лишаються закритими. Заголовок рамки Foundry на повторному
+// малюванні сам не міняє (ApplicationV2#_configureRenderOptions) — передаємо його явно.
+Hooks.once("babele.ready", () => {
+  for (const збірник of game.packs) {
+    try { збірник.render(false, { window: { title: збірник.title } }); }
+    catch (err) { console.error(`dnd5e-ua | вікно збірника «${збірник.collection}» не перемальовано`, err); }   // решта — далі
+  }
 });
 
 // Базові предмети SRD (2026-10-16): у compendium/dnd5e.equipment24.json — ЛИШЕ назви 87 базових предметів (зброя,
@@ -95,11 +164,23 @@ const SRD_КНИГА = {
   "dnd5e.feats24": ["dnd-players-handbook.feats"],
   "dnd5e.origins24": ["dnd-players-handbook.origins"]
 };
+// Здібності монстрів (dnd5e.monsterfeatures24, 2026-12-24) перекладено, але копіям в істотах переклад звідти НЕ дається: там
+// загальний текст із заготовками («{розмір} чи менший»), а в істоти під тим самим id джерела — свій. Babele шукає переклад копії
+// ще й за самим _id джерела, тож «Хвіст» плащовика (опис — лише кидок і ушкодження) дістав би чуже «збитий з ніг». Свій переклад
+// речі істоти — у dnd5e.actors24. Порожній payload — «з цього збірника нічого».
+const ЗДІБНОСТІ_МОНСТРІВ = "dnd5e.monsterfeatures24";
 // id збірника з метаданих: «dnd5e.equipment24»; немає id — як рахує сам Babele (MappedCompendiums#collectionOf)
 const idЗбірника = (м) => м?.id ?? ((м?.packageName && м?.name) ? `${м.packageType === "world" ? "world" : м.packageName}.${м.name}` : null);
 Hooks.on("babele.translateDocumentData", (контекст) => {
   try {
-    const збірникиКниги = SRD_КНИГА[idЗбірника(контекст?.metadata ?? контекст?.pack?.metadata)];
+    const збірник = idЗбірника(контекст?.metadata ?? контекст?.pack?.metadata);
+    if (збірник === ЗДІБНОСТІ_МОНСТРІВ) {
+      // копія — та, що має джерело, або чий _id збірникові невідомий: сам _id не ознака, у 1215 речей істот він той самий, що в здібності
+      const д = контекст.source;
+      if (д?._id && (д._stats?.compendiumSource || !контекст.pack?.translationEntries?.at?.(д._id))) контекст.translated = {};
+      return;
+    }
+    const збірникиКниги = SRD_КНИГА[збірник];
     if (!збірникиКниги) return;
     const джерело = контекст.source;
     if (!джерело?._id || контекст.pack?.translationEntries?.at?.(джерело._id)) return;   // сам запис збірника

@@ -1,13 +1,52 @@
 {
  "label": "Предмети (SRD)",
  "entries": {
+  "0R4VzaAY99facLlm": {
+   "name": "Олія тагіт"
+  },
+  "9HhPykgxpzgHjfak": {
+   "name": "Ефірна есенція"
+  },
+  "9YyfarjYlV1QXvGi": {
+   "name": "Опівнічні сльози"
+  },
+  "Ak7k7JVu0iiI6N8r": {
+   "name": "Кров убивці"
+  },
+  "B018Yhz1M7Np8JCW": {
+   "name": "Слиз падального повзуна"
+  },
+  "BTBhiXNbSnkW8HP3": {
+   "name": "Заціпеніння"
+  },
+  "Neh9udRZHj0Bg9EH": {
+   "name": "Випари паленого отуру"
+  },
+  "PWUGVaKaYHkvNMDr": {
+   "name": "Отрута пурпурового черва"
+  },
+  "TQRezUN0WtdZX5ae": {
+   "name": "Зміїна отрута"
+  },
+  "hmzXexBpLXFhmzEu": {
+   "name": "Бліда настоянка"
+  },
+  "nxGKQlAdf0TMUKNa": {
+   "name": "Злоба"
+  },
+  "rT5Hhe7uISNTZK18": {
+   "name": "Отрута дроу"
+  },
+  "tJC6SG4kAO2Vt4Qd": {
+   "name": "Отрута виверни"
+  },
   "wjHtGnd05SPdURqE": {
    "name": "Ліхтар із заслінкою"
   }
  },
  "folders": {
   "Ammunition": "Боєприпаси",
-  "Armor": "Броня",
+  "Armor": "Обладунки",
   "Container": "Контейнери",
   "Equipment": "Спорядження",
   "Equipment Packs": "Набори спорядження",
